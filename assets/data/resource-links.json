@@ -1,0 +1,356 @@
+{
+  "updated": "2026-10-22",
+  "publications": {
+    "pub-1": {
+      "projects": [
+        "zelpha"
+      ],
+      "materials": [],
+      "links": [
+        {
+          "kind": "paper",
+          "label": "Published article and open full text",
+          "url": "https://ieeexplore.ieee.org/document/11419757/"
+        },
+        {
+          "kind": "code",
+          "label": "ZELPHA author repository",
+          "url": "https://github.com/fader2077/Zelpha"
+        },
+        {
+          "kind": "data",
+          "label": "Pinned experiment CSV",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/results/final_results.csv"
+        }
+      ]
+    },
+    "pub-2": {
+      "projects": [],
+      "materials": [],
+      "links": []
+    },
+    "pub-3": {
+      "projects": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "paper",
+          "label": "JIC publisher record",
+          "url": "https://www.itip-submit.com/index.php/JIC/article/view/161"
+        },
+        {
+          "kind": "paper",
+          "label": "Official full-text PDF",
+          "url": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf"
+        }
+      ]
+    },
+    "pub-4": {
+      "projects": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "paper",
+          "label": "Published DOI record",
+          "url": "https://doi.org/10.4018/JOEUC.361716"
+        }
+      ]
+    },
+    "pub-5": {
+      "projects": [],
+      "materials": [
+        "material-2"
+      ],
+      "links": []
+    },
+    "pub-6": {
+      "projects": [],
+      "materials": [
+        "material-3"
+      ],
+      "links": [
+        {
+          "kind": "paper",
+          "label": "Official proceedings abstract",
+          "url": "https://ieeexplore.ieee.org/document/11550015"
+        }
+      ]
+    },
+    "pub-7": {
+      "projects": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "paper",
+          "label": "Official conference program · paper 89",
+          "url": "https://ncwia.org.tw/resource/datas/NCWIA2025_%E5%A4%A7%E6%9C%83%E8%AD%B0%E7%A8%8B_V5.pdf"
+        }
+      ]
+    },
+    "pub-8": {
+      "projects": [],
+      "materials": [],
+      "links": []
+    },
+    "pub-9": {
+      "projects": [],
+      "materials": [
+        "material-9"
+      ],
+      "links": [
+        {
+          "kind": "paper",
+          "label": "Official proceedings abstract",
+          "url": "https://ieeexplore.ieee.org/document/10853025"
+        }
+      ]
+    },
+    "pub-10": {
+      "projects": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "paper",
+          "label": "ACM published DOI record",
+          "url": "https://doi.org/10.1145/3698263.3698266"
+        }
+      ]
+    },
+    "pub-11": {
+      "projects": [
+        "hydroponics"
+      ],
+      "materials": [
+        "material-11"
+      ],
+      "links": []
+    },
+    "pub-12": {
+      "projects": [
+        "hydroponics"
+      ],
+      "materials": [
+        "material-8"
+      ],
+      "links": []
+    },
+    "pub-13": {
+      "projects": [
+        "smart-nutrition"
+      ],
+      "materials": [
+        "material-6"
+      ],
+      "links": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/smart-nutrition-poster.webp"
+        }
+      ]
+    },
+    "pub-14": {
+      "projects": [
+        "gps-recycling"
+      ],
+      "materials": [
+        "material-5"
+      ],
+      "links": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/gps-recycling-poster.webp"
+        }
+      ]
+    },
+    "pub-15": {
+      "projects": [
+        "bottle-sorter"
+      ],
+      "materials": [],
+      "links": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/bottle-sorter-poster.webp"
+        }
+      ]
+    },
+    "pub-16": {
+      "projects": [],
+      "materials": [],
+      "links": []
+    },
+    "pub-17": {
+      "projects": [],
+      "materials": [],
+      "links": []
+    },
+    "pub-18": {
+      "projects": [
+        "traffic"
+      ],
+      "materials": [],
+      "links": []
+    }
+  },
+  "projects": {
+    "graphrag": {
+      "publications": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "Verifier-guided GraphRAG source",
+          "url": "https://github.com/fader2077/agenticg_raphrag"
+        }
+      ]
+    },
+    "zelpha": {
+      "publications": [
+        "pub-1"
+      ],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "ZELPHA source and experiments",
+          "url": "https://github.com/fader2077/Zelpha"
+        },
+        {
+          "kind": "data",
+          "label": "Pinned experiment CSV",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/results/final_results.csv"
+        }
+      ]
+    },
+    "storytelling": {
+      "publications": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "Scientific Storytelling source",
+          "url": "https://github.com/fader2077/Agentic-Automating-Scientific-Storytelling-into-Presentation-Videos"
+        }
+      ]
+    },
+    "microgrid": {
+      "publications": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "Smart Microgrid source",
+          "url": "https://github.com/fader2077/Smart-Microgrid-System-Based-on-Multi-Agent-Automated-Anomaly-Attribution-and-Decision-Support"
+        }
+      ]
+    },
+    "traffic": {
+      "publications": [
+        "pub-18"
+      ],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "Public forecasting baseline source",
+          "url": "https://github.com/fader2077/Delay_aware_traffic_forecasting"
+        }
+      ]
+    },
+    "hydroponics": {
+      "publications": [
+        "pub-11",
+        "pub-12"
+      ],
+      "materials": [
+        "material-11",
+        "material-8"
+      ],
+      "links": []
+    },
+    "animal-rag": {
+      "publications": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "Animal Medicine RAG source",
+          "url": "https://github.com/fader2077/animal_disease_assistant"
+        },
+        {
+          "kind": "code",
+          "label": "Goat Disease GraphRAG source",
+          "url": "https://github.com/fader2077/llmkbnew"
+        }
+      ]
+    },
+    "lgx-audit": {
+      "publications": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "LGX-Audit source",
+          "url": "https://github.com/fader2077/abs_detect"
+        }
+      ]
+    },
+    "aimooc": {
+      "publications": [],
+      "materials": [],
+      "links": [
+        {
+          "kind": "code",
+          "label": "AIMOOC source",
+          "url": "https://github.com/fader2077/AIMOOC"
+        }
+      ]
+    },
+    "bottle-sorter": {
+      "publications": [
+        "pub-15"
+      ],
+      "materials": [],
+      "links": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/bottle-sorter-poster.webp"
+        }
+      ]
+    },
+    "gps-recycling": {
+      "publications": [
+        "pub-14"
+      ],
+      "materials": [
+        "material-5"
+      ],
+      "links": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/gps-recycling-poster.webp"
+        }
+      ]
+    },
+    "smart-nutrition": {
+      "publications": [
+        "pub-13"
+      ],
+      "materials": [
+        "material-6"
+      ],
+      "links": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/smart-nutrition-poster.webp"
+        }
+      ]
+    }
+  }
+}

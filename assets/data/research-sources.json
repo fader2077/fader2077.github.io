@@ -1,0 +1,148 @@
+{
+  "checked": "2026-10-21",
+  "scope": "Published results, author-copy measurements and DOI metadata are kept distinct.",
+  "records": [
+    {
+      "id": "pub-1",
+      "title": "ZELPHA: A Zoom-Equivariant Lipschitz Prototype Framework for Remote Sensing Aerial Scene Classification",
+      "doi": "10.1109/JSTARS.2026.3669661",
+      "doi_basis": "Crossref registry",
+      "publication_year": 2026,
+      "conference_year": null,
+      "result_basis": "Published aggregate analysis · Author CSV comparison",
+      "sources": [
+        {
+          "label": "Pinned raw experiment CSV",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/results/final_results.csv"
+        },
+        {
+          "label": "Author evaluation report",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/report/Main.md"
+        },
+        {
+          "label": "Published article",
+          "url": "https://doi.org/10.1109/JSTARS.2026.3669661"
+        },
+        {
+          "label": "Article copy · Section IV-B, p. 9420",
+          "url": "https://www.researchgate.net/publication/401534880_ZELPHA_A_Zoom-Equivariant_Lipschitz_Prototype_Framework_for_Remote_Sensing_Aerial_Scene_Classification"
+        }
+      ]
+    },
+    {
+      "id": "pub-3",
+      "title": "Application of Deep Learning Neural Network Architectures in Ocular Disease Classification Models",
+      "doi": "10.30211/JIC.202503.007",
+      "doi_basis": "Printed in official publisher PDF; resolver availability not confirmed",
+      "publication_year": 2025,
+      "conference_year": null,
+      "result_basis": "Published full text · Table 3, p. 20",
+      "sources": [
+        {
+          "label": "Official full text · Table 3",
+          "url": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf"
+        },
+        {
+          "label": "Publisher record and license",
+          "url": "https://www.itip-submit.com/index.php/JIC/article/view/161"
+        }
+      ]
+    },
+    {
+      "id": "pub-4",
+      "title": "Building a Sustainable Development Education System for Large Organizations Based on Artificial Intelligence of Things",
+      "doi": "10.4018/JOEUC.361716",
+      "doi_basis": "Crossref registry",
+      "publication_year": 2024,
+      "conference_year": null,
+      "result_basis": "Published full text · Type A evaluation, Table 3",
+      "sources": [
+        {
+          "label": "Publisher full text · Table 3, p. 16",
+          "url": "https://www.researchgate.net/publication/386342386_Building_a_Sustainable_Development_Education_System_for_Large_Organizations_Based_on_Artificial_Intelligence_of_Things"
+        },
+        {
+          "label": "Published DOI record",
+          "url": "https://doi.org/10.4018/JOEUC.361716"
+        }
+      ]
+    },
+    {
+      "id": "pub-6",
+      "title": "Weakly Supervised Watermark Removal Using Multi-View Visual Models and Inpainting",
+      "doi": "10.1049/icp.2026.1954",
+      "doi_basis": "Crossref registry",
+      "publication_year": 2026,
+      "conference_year": 2025,
+      "result_basis": "No numerical result added",
+      "sources": [
+        {
+          "label": "Source record",
+          "url": "https://chooser.crossref.org/?doi=10.1049%2Ficp.2026.1954"
+        }
+      ]
+    },
+    {
+      "id": "pub-7",
+      "title": "Data Correlation and Machine Learning Applications for Power Usage in the Steel Industry",
+      "doi": null,
+      "doi_basis": "Official conference program",
+      "publication_year": 2025,
+      "conference_year": null,
+      "result_basis": "No numerical result added",
+      "sources": [
+        {
+          "label": "Source record",
+          "url": "https://ncwia.org.tw/resource/datas/NCWIA2025_%E5%A4%A7%E6%9C%83%E8%AD%B0%E7%A8%8B_V5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pub-9",
+      "title": "A Study of Multi-Task Learning Using a VoVNet-OSA Block Enhanced U-Net on the Med++ MNIST Dataset",
+      "doi": "10.1049/icp.2024.4192",
+      "doi_basis": "Crossref registry",
+      "publication_year": 2025,
+      "conference_year": 2024,
+      "result_basis": "Public author copy · Results, p. 2",
+      "sources": [
+        {
+          "label": "Public author PDF · Results, p. 2",
+          "url": "https://openreview.net/pdf/596fb92d3793e2ebf352b0ac6cfb21c1c240bd4b.pdf"
+        },
+        {
+          "label": "Official proceedings DOI",
+          "url": "https://doi.org/10.1049/icp.2024.4192"
+        }
+      ]
+    },
+    {
+      "id": "pub-10",
+      "title": "A Potential Study on the Application of Data Cartography Techniques to Tree-Based Models: A Methodological Approach",
+      "doi": "10.1145/3698263.3698266",
+      "doi_basis": "Crossref registry",
+      "publication_year": 2024,
+      "conference_year": null,
+      "result_basis": "No numerical result added",
+      "sources": [
+        {
+          "label": "Source record",
+          "url": "https://doi.org/10.1145/3698263.3698266"
+        }
+      ]
+    }
+  ],
+  "local_evidence": [
+    {
+      "path": "assets/data/research/zelpha-final-results.csv",
+      "sha256": "4d14e81530ee200e13b3529ddf1bcbd5b25b515b4c8cd95a85b17ffe9f6c9af7",
+      "revision": "2fc13525808d9097bd01b9f3644ad642a1fd14dd"
+    },
+    {
+      "path": "assets/img/paper-results/ocular-table3.png",
+      "source": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf",
+      "locator": "Table 3, printed p.20",
+      "pdf_sha256": "2f701fbdd5ad9e7f62ae7d3f7c5c9784fee73dc08b244b380fc2770d199f4c02"
+    }
+  ]
+}

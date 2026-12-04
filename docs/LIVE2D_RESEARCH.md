@@ -1,0 +1,16 @@
+> Current status — 2026-10-21: Live2D was removed at the user’s request. Only the research guide and Pixel Weaver sprite pet remain. Model assets and runtime dependencies are archived outside the preview directory. The notes below describe historical implementation and validation; see 2026-10-21-PET_ONLY.md for the current configuration.
+
+# Live2D model shortlist for the portfolio
+
+Current implementation (2026-10-15): the optional companion now uses the official Haru runtime model with self-hosted PixiJS/Cubism rendering. Its model bounds, gestures, speech bridge, cleanup, and mobile fit were checked in Chrome. See COMPANION_IMPLEMENTATION.md for exact versions, sources, and behavior. The shortlist below records the prior survey from 2026-10-14.
+
+| Candidate | Editable source | Why choose it | Integration note |
+|---|---|---|---|
+| [Hiyori Momose](https://www.live2d.com/en/learn/sample/momose-hiyori/) | Cubism `.cmo3`, plus runtime files | Best expressive starting point: physics, poses, expressions, and motion; officially marked for Free Plan users. | Use Cubism 3-compatible runtime, not the current Cubism 2 loader. |
+| [Simple model](https://www.live2d.com/en/learn/sample/simple-model/) | `.cmo3`, plus runtime files | Smallest editable demo for learning head, eye, and mouth motion; also marked for Free Plan users. | Less expressive than Hiyori. |
+| [Haru](https://www.live2d.com/en/learn/sample/haru/) | `.cmo3`, plus runtime files | Richer arm, outfit, and audio examples. | The page does not mark it for Free Plan users; check PRO-feature limits before editing. |
+| [Niziiro Mao](https://www.live2d.com/en/learn/sample/niziiro-mao/) | `.cmo3`, plus runtime files | Advanced expressions, physics, and blend shapes for learning a VTuber-style setup. | Targets newer SDK features and is not labeled for Free Plan users. |
+
+**Recommendation:** Use Hiyori to test a more expressive companion locally, or Simple model for the least complicated editable prototype. Both are official sample models, but sample availability is not blanket permission to publish character assets. Read the [Free Material License and sample terms linked from Live2D's sample collection](https://www.live2d.com/en/learn/sample/) for the exact use, redistribution, and character-image conditions before shipping. The [FREE/PRO comparison](https://www.live2d.com/en/cubism/comparison/) also determines whether modifications can be saved in a given editor plan. Edit the `.cmo3` project in Cubism Editor; `.moc3` is runtime output, not an editable source file. See [official format documentation](https://docs.live2d.com/en/cubism-editor-manual/file-type-and-extension/).
+
+The previous `live2d-widgets@1.0.1` loader used `cubism2Path` and a community `fghrsh/live2d_api` model. Official samples here require Cubism 3 or later. The Haru migration replaces that loader rather than swapping model files into it. A proper migration is to use the [official Cubism SDK for Web](https://www.live2d.com/en/sdk/download/web/), locally host the chosen model and motions, use opt-in loading, and verify mobile sizing, motion controls, reduced-motion handling, cleanup, and licensing. The older community repository's code license does not establish redistribution rights for every third-party model it serves. No Honkai: Star Rail character model or character art is included.

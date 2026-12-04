@@ -1,0 +1,140 @@
+{
+  "checked_on": "2026-10-16",
+  "author_h_index": null,
+  "author_h_index_note": "No unambiguously verified public author profile found; no personal value is displayed.",
+  "methodology": "Journal h-index is the OpenAlex source summary_stats.h_index, matched by ISSN. It is cumulative and database-specific, not a personal h-index or Clarivate Journal Impact Factor. Impact Factors are publisher-reported and retain the year or release label stated by the source.",
+  "journals": {
+    "jstars": {
+      "title": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "issns": [
+        "1939-1404",
+        "2151-1535"
+      ],
+      "publication_ids": [
+        "pub-1"
+      ],
+      "impact_factor": {
+        "value": 6.3,
+        "year": null,
+        "label": "Publisher figure",
+        "source_url": "https://www.grss-ieee.org/publications/journal-of-selected-topics-in-applied-earth-observations-and-remote-sensing/",
+        "source_name": "IEEE GRSS",
+        "note": "The official page reports 6.3 without specifying the metric year."
+      },
+      "h_index": {
+        "value": 164,
+        "provider": "OpenAlex",
+        "source_id": "https://openalex.org/S117727964",
+        "source_url": "https://api.openalex.org/sources/issn:1939-1404",
+        "source_updated": "2026-10-15T10:03:22",
+        "as_of": "2026-10-16"
+      }
+    },
+    "ijahuc": {
+      "title": "International Journal of Ad Hoc and Ubiquitous Computing",
+      "issns": [
+        "1743-8225",
+        "1743-8233"
+      ],
+      "publication_ids": [
+        "pub-2"
+      ],
+      "impact_factor": {
+        "value": 0.7,
+        "year": 2025,
+        "label": "2025",
+        "source_url": "https://www.inderscience.com/jhome.php?jcode=IJAHUC",
+        "source_name": "Inderscience",
+        "note": "Publisher labels the figure Impact factor (Clarivate Analytics) 2025."
+      },
+      "h_index": {
+        "value": 32,
+        "provider": "OpenAlex",
+        "source_id": "https://openalex.org/S97070762",
+        "source_url": "https://api.openalex.org/sources/issn:1743-8225",
+        "source_updated": "2026-10-15T10:03:22",
+        "as_of": "2026-10-16"
+      }
+    },
+    "joeuc": {
+      "title": "Journal of Organizational and End User Computing",
+      "issns": [
+        "1546-2234",
+        "1546-5012"
+      ],
+      "publication_ids": [
+        "pub-4"
+      ],
+      "impact_factor": {
+        "value": 5.1,
+        "year": null,
+        "release_year": 2026,
+        "label": "JCR 2026 release",
+        "source_url": "https://www.igi-global.com/newsroom/archive/igi-global-scientific-publishing-open/6779/",
+        "source_name": "IGI Global",
+        "verification_url": "https://listserv.byu.edu/cgi-bin/wa?A3=2606e&B=--_000_MW3PR20MB33537647C8716FF6EFB537BA93F72MW3PR20MB3353namp_&E=quoted-printable&L=OPENCAFE-L&P=8259&T=text%2Fhtml%3B+charset%3DWindows-1252",
+        "note": "Publisher announcement dated 2026-06-30 reports 5.1 in the 2026 JCR release. Release year is explicitly distinguished from metric year."
+      },
+      "h_index": {
+        "value": 58,
+        "provider": "OpenAlex",
+        "source_id": "https://openalex.org/S80285584",
+        "source_url": "https://api.openalex.org/sources/issn:1546-2234",
+        "source_updated": "2026-10-15T10:03:22",
+        "as_of": "2026-10-16"
+      }
+    },
+    "cmc": {
+      "title": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "issns": [
+        "1546-2218",
+        "1546-2226"
+      ],
+      "publication_ids": [
+        "pub-16"
+      ],
+      "impact_factor": {
+        "value": 2.4,
+        "year": 2025,
+        "label": "2025",
+        "source_url": "https://www.techscience.com/cmc/info/journal_overview",
+        "source_name": "Tech Science Press",
+        "note": "Official overview states Current Impact Factor: 2.4 (2025)."
+      },
+      "h_index": {
+        "value": 77,
+        "provider": "OpenAlex",
+        "source_id": "https://openalex.org/S4210191605",
+        "source_url": "https://api.openalex.org/sources/issn:1546-2218",
+        "source_updated": "2026-10-15T10:03:22",
+        "as_of": "2026-10-16"
+      }
+    },
+    "big-data": {
+      "title": "Big Data",
+      "issns": [
+        "2167-6461",
+        "2167-647X"
+      ],
+      "publication_ids": [
+        "pub-17"
+      ],
+      "impact_factor": {
+        "value": 2,
+        "year": null,
+        "label": "Publisher figure",
+        "source_url": "https://services.sagepub.com/journal/big-data/",
+        "source_name": "Sage",
+        "note": "Official Sage page reports Impact Factor: 2 without specifying the metric year."
+      },
+      "h_index": {
+        "value": 55,
+        "provider": "OpenAlex",
+        "source_id": "https://openalex.org/S4210226731",
+        "source_url": "https://api.openalex.org/sources/issn:2167-6461",
+        "source_updated": "2026-10-15T10:03:22",
+        "as_of": "2026-10-16"
+      }
+    }
+  }
+}

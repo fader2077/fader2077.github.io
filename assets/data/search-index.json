@@ -1,0 +1,455 @@
+{
+  "updated": "2026-10-23",
+  "records": [
+    {
+      "id": "pub-1",
+      "kind": "publication",
+      "title": "ZELPHA: A Zoom-Equivariant Lipschitz Prototype Framework for Remote Sensing Aerial Scene Classification",
+      "summary": "A scale-robust aerial-scene classifier designed to keep its predictions stable as remote-sensing images are zoomed in or out.",
+      "text": "Cho, H.-H., Li, S.-H., Li, J.-X., Wu, H.-T. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (J-STARS), Vol. 19, pp. 9409-9424. Remote sensing, deep learning, scale robustness Combines zoom-equivariant feature learning, Lipschitz-constrained feature stabilization, and a prototype-based classifier; tests robustness across controlled scale shifts. The published analysis reports a +5.67 percentage-point mean robust-accuracy gain across all 14 backbones. The author CSV reproduces that aggregate; four InceptionNeXt cases remain near chance and RepVGG-B2 declines. This article proposes zoom-equivariant Lipschitz prototype hypothesis (ZELPHA), a unified framework for robust remote sensing (RS) scene classification under scale variations. The method integrates scale-equivariant representation learning with Lipschitz-constrained stability and prototype-based classification to achieve consistent cross-scale feature representations. Theoretical analysis establishes stability properties, while experiments on benchmark datasets demonstrate improved robustness, especially under small-scale conditions. Compared with single-technique approaches, the joint design provides better cross-scale consistency and generalization across varying imaging resolutions. The results indicate that ZELPHA offers an effective and practical solution for handling scale variability in real-world RS applications. The framework combines scale-equivariant feature extraction, explicit control of feature sensitivity through Lipschitz constraints, and a prototype classifier with margin regularization. Its controlled-scale evaluation checks whether the same image is classified correctly across all prescribed zoom factors; the author repository also supplies backbone-level experiments and raw seed results.",
+      "url": "paper-zelpha.html",
+      "year": 2026
+    },
+    {
+      "id": "pub-2",
+      "kind": "publication",
+      "title": "Development of an Industrial IoT-Based Intelligent Human-Machine Interaction System for Maintenance and Inspection",
+      "summary": "An industrial Internet of Things system for maintenance and inspection tasks with a human-machine interface for operational guidance.",
+      "text": "Wu, H.-T., Chiang, W.-C., Li, S.-H., Li, J.-X. International Journal of Ad Hoc and Ubiquitous Computing (IJAHUC) Industrial IoT, HMI, intelligent systems Connects industrial sensing and system status with an intelligent interaction layer so maintenance information can be inspected and acted on through one interface. Accepted for publication in IJAHUC. A public abstract and final publisher page were not available in the checked materials, so this note describes the documented scope without numerical claims. This contribution concerns an industrial Internet of Things system for maintenance and inspection, with an intelligent human-machine interface intended to help users inspect operational information. The available author record establishes the application area and title; it does not supply a public abstract or a reproducible evaluation. The supplied record identifies Industrial IoT, intelligent interaction, maintenance and inspection as the system scope. The sensor types, communication architecture, language-model component, decision rules and inspection workflow are not documented in the accessible publication record, so a more detailed implementation description is not asserted.",
+      "url": "paper-industrial-maintenance-iot.html",
+      "year": 2026
+    },
+    {
+      "id": "pub-6",
+      "kind": "publication",
+      "title": "Weakly Supervised Watermark Removal Using Multi-View Visual Models and Inpainting",
+      "summary": "A weak-supervision approach to removing visual watermarks while preserving underlying image content.",
+      "text": "Huang, Y.-J., Liu, C.-C., Li, S.-H., Li, J.-X. IET Conference Proceedings, 2025(53), 95–96. ICETA 2025; published online 1 June 2026. Watermark removal, inpainting, weak supervision Combines multiple visual-model views with inpainting to estimate obscured regions when paired clean targets are scarce. A formal proceedings DOI and author list are now verified in Crossref. No accessible experimental table or PSNR/SSIM result was found in the checked sources. This work uses weak supervision to detect watermarked regions without requiring detailed mask annotations, then reconstructs those regions through image inpainting. Its public proceedings abstract describes multiple preprocessed views, model voting and feature-response fusion. The portfolio summarizes that method while keeping unavailable restoration scores unreported. Preprocessing creates several visual representations of each image. Multiple models operate on those views, and an ensemble vote identifies candidate watermark regions. The models' feature-response maps are fused to define the restoration mask, after which an inpainting model reconstructs the affected image content.",
+      "url": "paper-weakly-supervised-watermark-removal.html",
+      "year": 2026
+    },
+    {
+      "id": "pub-16",
+      "kind": "publication",
+      "title": "Lightweight Physics-Informed Self-Supervised Edge Intelligence for Resilient EEG Monitoring under Resource and Signal Constraints",
+      "summary": "An under-review manuscript on resilient EEG monitoring when compute resources and signal quality are constrained.",
+      "text": "Chiang, C.-H., Li, S.-H., Li, J.-X., Wu, H.-T. Computers, Materials & Continua (CMC) EEG, self-supervised learning, edge intelligence The recorded scope combines physics-informed and self-supervised learning with a lightweight edge-intelligence design. Only the title and submission status were available in the checked materials; no specific experiment, dataset, or result is asserted here. This manuscript concerns EEG monitoring under limited compute and degraded signal conditions. Its recorded scope combines physics-informed learning, self-supervision and a lightweight edge-intelligence design. The available material is a title and author record, so the website does not assign a dataset, architecture or numerical robustness result. The title identifies three intended elements: physical constraints or priors, self-supervised representation learning and computation suitable for edge use. The accessible record does not specify the EEG task, physiological constraints, corruption model, hardware target, training objective or evaluation split.",
+      "url": "paper-resilient-eeg-edge-intelligence.html",
+      "year": 2026
+    },
+    {
+      "id": "pub-17",
+      "kind": "publication",
+      "title": "Development of a Generative AI-Based System for Early Childhood Educational Material Creation and Effectiveness Analysis",
+      "summary": "An under-review system study on generating early-childhood educational materials with generative AI.",
+      "text": "Chiang, W.-C., Li, S.-H., Li, J.-X., Wu, H.-T. Big Data Generative AI, education, effectiveness analysis The recorded scope covers both material creation and analysis of educational effectiveness. The supplied materials confirm the manuscript listing but do not include a public abstract or measured learning outcomes. This manuscript studies a generative-AI system for creating early-childhood educational material and examining its effectiveness. The author record identifies both production and evaluation as its scope. A public abstract, classroom protocol and results were not available, so the website keeps its description at the documented topic level. The record supports a system that creates educational content and includes an effectiveness-analysis component. It does not identify the generation model, source curriculum, age range, educator review process, comparison condition or assessment instrument, so those implementation and study details are not inferred.",
+      "url": "paper-generative-early-childhood-materials.html",
+      "year": 2026
+    },
+    {
+      "id": "pub-18",
+      "kind": "publication",
+      "title": "MHTR-DGWN: Multi-Hypothesis Temporal Routing with Delay-Aware Graph WaveNet for Traffic Forecasting",
+      "summary": "A traffic-forecasting manuscript that learns when to trust a neural forecast, the latest reading, or periodic historical values.",
+      "text": "Li, J.-X.*, Li, J.-Y., Hsiao, Y.-T. IET-ICETA 2026 Traffic forecasting, temporal graphs Adds raw flow, first-order increments, and road-graph features to Graph WaveNet; a node- and horizon-specific router combines neural, latest, previous-day, and previous-week candidates after held-out calibration. In the supplied abstract, three-seed PEMS08 60-minute MAE is 14.49±0.03 versus 16.69±0.06 for DC-DGWN; peak-hour MAE is 18.19 versus 21.96. These are manuscript results, not peer-reviewed publication claims. Traffic flow exhibits sensor- and horizon-specific spatio-temporal patterns, causing a single forecasting model to make recurring errors at particular nodes and longer horizons. MHTR-DGWN addresses this issue with a delay-aware Graph WaveNet backbone that uses raw flow, first-order traffic increments, and local road-graph features. It constructs four interpretable candidates: the neural forecast, the latest observation, and the corresponding values from the previous day and week. A lightweight router learns node- and horizon-specific combination weights on a held-out calibration split and is frozen during testing. On PEMS08, which contains 170 sensors sampled every five minutes, the model uses the previous 12 steps to predict the next 12 steps. Across seeds 42, 43, and 44, MHTR-DGWN achieves a 60-minute MAE of 14.49±0.03 versus 16.69±0.06 for DC-DGWN; peak-hour MAE decreases from 21.96 to 18.19, while high-demand F1 increases from 0.702 to 0.741. Ablation results show that the previous-week candidate provides most of the non-neural correction, whereas the daily candidate contributes little. The full router adds only 8,160 trainable parameters, indicating that node-horizon temporal routing can improve multi-step traffic forecasting without introducing another large expert model. A delay-aware Graph WaveNet processes raw flow, increments and local road features. A compact calibration layer learns separate weights for each node and horizon over neural, persistence, previous-day and previous-week candidates. The router is fitted on held-out calibration data and frozen before the test split; it is not an input-dependent gating network.",
+      "url": "paper-mhtr-dgwn-traffic-forecasting.html",
+      "year": 2026
+    },
+    {
+      "id": "pub-3",
+      "kind": "publication",
+      "title": "Application of Deep Learning Neural Network Architectures in Ocular Disease Classification Models",
+      "summary": "A five-model comparison of accuracy and training cost for ten-class ocular-image classification.",
+      "text": "Jie-Xin Li, Syuan-Hao Li, Po-Sen Tsou Journal of Information and Computing, 3(2), 14-22. Published August 5, 2025. Medical imaging, transfer learning, EfficientNet/MobileNet Transfer learning on approximately 15,328 Kaggle fundus images, with augmentation and class weighting. Full-text Table 3 reports EfficientNet-B7 at 87.16% accuracy and EVA-02_large at 79.83%, correcting the earlier abstract-only description. Early diagnosis of ocular diseases is critical to prevent vision impairment, yet traditional methods rely heavily on specialists' expertise and face resource allocation challenges. This study systematically evaluates the performance of diverse deep learning architectures (including CNNs, Transformers, and lightweight models) for multi-class ocular disease classification. Utilizing public ocular image datasets with transfer learning and data augmentation to address class imbalance, our experiments demonstrate that self-attention-based models achieve superior accuracy for complex conditions (e.g., diabetic retinopathy), while lightweight architectures significantly improve computational efficiency. The findings provide empirical guidelines for clinical decision-support systems and propose optimization strategies for architecture design, contributing to practical AI-driven healthcare solutions. The study compares EfficientNet-B7, MobileNetV3, DenseNet121, GhostNet_100 and EVA-02_large on a ten-class ocular-image task. Transfer learning, image augmentation and class weighting address limited and imbalanced data. The reported image split, input size and training hardware accompany the unchanged published comparison table.",
+      "url": "paper-ocular-disease-classification.html",
+      "year": 2025
+    },
+    {
+      "id": "pub-5",
+      "kind": "publication",
+      "title": "Deep Learning-Based Ocular Disease Classification: Multi-Model Comparison and Optimization",
+      "summary": "A conference comparison of deep-learning approaches for ocular disease classification and model optimization.",
+      "text": "李捷新、李軒豪、吳信德、張耀中、賴盈勳 ITAOI 2025 Medical imaging, model comparison Studies how architecture choices and optimization affect disease recognition from ocular imagery, in the same research line as the published journal comparison. The available résumé records the ITAOI 2025 contribution and paper award; no complete conference abstract or numerical table was available locally. This conference contribution examines deep-learning model choices and optimization for ocular disease classification. The author record and paper-award evidence identify the ITAOI work. An accessible conference manuscript was not found, so the website does not substitute the related JIC journal paper's abstract or results for this contribution. The record supports a comparison-and-optimization study of ocular-image classification architectures. It does not provide the conference dataset, model roster, loss function, data split or training schedule. The related journal comparison offers context for the research line, but is not treated as this paper's experimental protocol.",
+      "url": "paper-ocular-model-optimization.html",
+      "year": 2025
+    },
+    {
+      "id": "pub-7",
+      "kind": "publication",
+      "title": "Data Correlation and Machine Learning Applications for Power Usage in the Steel Industry",
+      "summary": "A study of how correlated industrial data can support machine-learning analysis of electricity use in steel production.",
+      "text": "Huang, Y.-J., Huang, C.-H., Li, S.-H., Li, J.-X. NCWIA 2025 Machine learning, energy management, smart manufacturing Examines relationships among power-usage variables and applies machine-learning analysis to the industrial energy-management setting. Listed as an NCWIA 2025 conference contribution; the checked materials do not contain a full abstract or validated prediction metrics. This conference study concerns relationships among steel-industry electricity-use data and their use in machine learning. The official program matches the title and authors. Because the program contains scheduling metadata rather than the paper, the website describes the application scope without assigning a prediction model or reported accuracy. The title identifies data correlation and machine-learning analysis of industrial electricity use. The available program does not specify whether the task is forecasting, classification or explanatory analysis, nor does it identify features, model families, train/test splits or a deployment setting.",
+      "url": "paper-steel-power-machine-learning.html",
+      "year": 2025
+    },
+    {
+      "id": "pub-8",
+      "kind": "publication",
+      "title": "A Multi-Task Deep Learning Framework for Medical Image Analysis Based on Global and Local Feature Extraction",
+      "summary": "A medical-image framework that combines global context with local detail for more than one analysis task.",
+      "text": "Li, J.-X., Li, S.-H., Tsou, B.-S. ITIPTW 2025 Multi-task learning, MobileViT, U-Net The recorded method joins MobileViT-style global features with U-Net-style local and dense image features in a multi-task setting. The ITIPTW 2025 contribution is recorded in the résumé; dataset-specific performance figures were not available in the checked materials. This medical-image research line combines global representations with local image detail in a multi-task architecture. The author records associate it with MobileViT and U-Net. A related local research plan explains the intended feature-sharing design, but it does not establish the completed conference paper's numerical performance. The related author plan places MobileViT-style modules in the downsampling and upsampling paths of a U-Net architecture, with classification and dense image-analysis tasks sharing extracted features. It proposes evaluation on Med++ MNIST; those planning details are contextual evidence, not confirmation of a final conference implementation.",
+      "url": "paper-global-local-medical-imaging.html",
+      "year": 2025
+    },
+    {
+      "id": "pub-9",
+      "kind": "publication",
+      "title": "A Study of Multi-Task Learning Using a VoVNet-OSA Block Enhanced U-Net on the Med++ MNIST Dataset",
+      "summary": "A multi-task medical-image study using a U-Net augmented with VoVNet one-shot aggregation blocks.",
+      "text": "Li, S.-H., Li, J.-X., Ting, J.-Y. IET Conference Proceedings, 2024(22), 94–95. ICETA 2024; Crossref publication date November 2025. Multi-task learning, VoVNet, U-Net VovUnet_Var shares VoVNet-OSA features between classification and reconstruction heads; the author copy reports 224×224 inputs and ten training epochs. The author copy reports 98.77% BloodMNIST and 95.19% PneumoniaMNIST classification accuracy. RetinaMNIST is 57.25%, below the U-Net_VAR comparison at 58.25%. VovUnet_Var extends a U-Net with VoVNet one-shot aggregation blocks and a classification head for a multi-task medical-image study. The official proceedings abstract explains its hierarchical feature extraction and upsampling path. The existing numerical table remains attributed to the previously audited author copy rather than to a newly retrieved full publisher paper. DownOsa blocks extract hierarchical features and UpOsa blocks restore spatial resolution. Adaptive average pooling followed by a fully connected layer provides the classification output. The official abstract describes a second dense output branch, while the earlier author-copy audit provides the conditions for the classification comparison shown below.",
+      "url": "paper-vovnet-osa-unet.html",
+      "year": 2025
+    },
+    {
+      "id": "pub-4",
+      "kind": "publication",
+      "title": "Building a Sustainable Development Education System for Large Organizations Based on Artificial Intelligence of Things",
+      "summary": "An AIoT sustainability system demonstrated through an intelligent hydroponic prototype and an operational-question evaluation.",
+      "text": "Wu, H.-T., Li, J.-X., Chen, M.-Y. Journal of Organizational and End User Computing (JOEUC), 36(1). AIoT, sustainable development education, system integration Connects environmental sensors, weather information, an LLM/GraphRAG interface and automation; compares responses with web-search-supported operation. The full paper reports continuous monitoring beyond 24 hours and significant response-choice differences for Type A Q2–Q4. These are preference tests, not measured carbon savings. This paper proposes building a sustainable development computing system for large organizations based on AI and IoT. The system leverages AI to calculate the carbon emissions caused by large organizations' activities and utilizes IoT devices to monitor and compute environmental coefficients. The system also employs automated devices to achieve net-zero carbon emissions. By integrating weather forecast information from meteorological agencies to understand external environmental conditions, and by consulting a knowledge database to devise appropriate response strategies, the AI system can activate relevant equipment to improve both the organization's living environment and carbon emission processes. The feasibility and practical application of this system will be demonstrated through actual simulations to enhance its viability and effectiveness. The system connects environmental sensing, weather information, an agricultural knowledge layer and automated equipment. The documented hydroponic prototype provides monitoring and natural-language interaction, and the evaluation separates technical-operation, management-decision and system-state questions when comparing LLM plus GraphRAG responses with web-search-supported operation.",
+      "url": "paper-sustainable-aiot-education.html",
+      "year": 2024
+    },
+    {
+      "id": "pub-10",
+      "kind": "publication",
+      "title": "A Potential Study on the Application of Data Cartography Techniques to Tree-Based Models: A Methodological Approach",
+      "summary": "A methodological study of applying data cartography to tree-based machine-learning models.",
+      "text": "Li, S.-H., Huang, Y.-J., Li, J.-X., Ting, J.-Y. ACM MLPR 2024. Data cartography, tree-based models Explores training-dynamics and example-difficulty analysis in the context of random forests and related tree-based learners. The ACM MLPR 2024 proceedings record and DOI verify publication. The available author documents identify the method but do not support a numeric improvement claim. This methodological conference paper explores extending data cartography to tree-based learners. The ACM DOI establishes the published title and authors. The author résumé identifies random forests and example-difficulty analysis as the research context, while the inaccessible full text limits what can be said about the exact construction and results. The documented scope is to study example-level training behavior or difficulty for tree-based learning, including random forests. The accessible sources do not show the cartography coordinates, ensemble-training procedure, sampling strategy or benchmark protocol, so a neural-network training-dynamics algorithm is not assumed.",
+      "url": "paper-tree-model-data-cartography.html",
+      "year": 2024
+    },
+    {
+      "id": "pub-11",
+      "kind": "publication",
+      "title": "Natural Language-Driven Hydroponic Farm Management: Interactive Problem Solving and Control System",
+      "summary": "A natural-language interface for monitoring and controlling a hydroponic farm, with agricultural question answering.",
+      "text": "李捷新、李軒豪、潘宥延、凃勝文、吳信德 TANET 2024 LLM, NLP, IoT, smart agriculture Integrates IoT sensors and actuators, environmental records, an LLM agent, and retrieval from agricultural knowledge so users can query farm state and issue control requests. The project report describes a physical prototype, continuous monitoring, and a question-type comparison of LLM + GraphRAG against web search; some complex operation questions showed significant preference differences. This hydroponic-management contribution connects natural-language problem solving with farm monitoring and physical control. The author report describes agricultural retrieval, sensor-state queries and operational instructions in a working prototype. Its question-type comparison motivates a system that can combine domain knowledge with current environmental information. An LLM-based interface retrieves agricultural knowledge and consults farm data before responding to requests. The documented system joins sensors, actuators, environmental records and a knowledge database. Its evaluation separates technical operation, management decisions and system-state queries to compare LLM plus GraphRAG interaction with online information search.",
+      "url": "paper-natural-language-hydroponics.html",
+      "year": 2024
+    },
+    {
+      "id": "pub-12",
+      "kind": "publication",
+      "title": "A Knowledge Graph- and PEFT-Based Agricultural Expert System",
+      "summary": "An agricultural question-answering system that combines structured knowledge with parameter-efficient adaptation.",
+      "text": "李軒豪、李捷新、潘宥延、凃勝文、吳信德 ITAOI 2024 Knowledge graph, PEFT, RAG Uses a knowledge graph to organize domain relationships and PEFT to adapt the language-model component for agricultural advice. The ITAOI 2024 presentation and poster support the system concept. The available text does not include a reliable numerical comparison. This agricultural expert system organizes crop knowledge as a graph and explores language models for natural-language management of a hydroponic environment. The author poster documents its physical platform, sensing and domain-knowledge structure. The title names PEFT, but the available poster text does not disclose a reproducible fine-tuning comparison. The poster uses crop-growth stages as graph nodes linked to nutrient needs, disease-management knowledge, climate conditions and cultivation practices. A Raspberry Pi platform collects environmental information, with pH sensing and camera monitoring. Gemma, OLMo and Mixtral are identified as candidate language models for the agricultural interface.",
+      "url": "paper-agricultural-knowledge-graph-peft.html",
+      "year": 2024
+    },
+    {
+      "id": "pub-13",
+      "kind": "publication",
+      "title": "Design and Research of a Smart Nutrition Management System Based on Large Language Models and YOLOv5",
+      "summary": "A food-recognition and nutrition interface that pairs computer vision with a conversational advice component.",
+      "text": "Li, J.-X. TWSC2 2024 LLM, YOLOv5, nutrition management Uses YOLOv5 for food detection, SQLite for nutrition records, Streamlit for intake visualizations, and a Llama 2 / LangChain assistant for questions. The 2024 TWSC2 poster documents the system design and prototype; it does not establish clinical efficacy. As global health consciousness continues to rise, there is an increasing focus on the scientific and precise intake of nutrients. In response to this demand, this study developed an innovative nutrition management system that utilizes YOLOv5 image recognition capabilities to rapidly and accurately identify food and its nutritional components, and to visualize these data for users. Moreover, this research developed a specialized language model agent capable of analyzing users' dietary habits and providing customized nutritional advice based on their nutritional needs, thereby further optimizing nutrition management. The experimental results of this study demonstrate that this system provides an innovative method of nutrition management, enabling users to comprehensively understand and control their dietary health, significantly enhancing their control and understanding of their own dietary nutrition health. The poster connects YOLOv5 food detection with SQLite nutrition records, Streamlit visualizations and a Llama 2 agent built with LangChain. The interface supports queries over dated dietary records, and illustrated outputs combine food labels, nutrient summaries and conversational responses.",
+      "url": "paper-smart-nutrition-llm-yolo.html",
+      "year": 2024
+    },
+    {
+      "id": "pub-14",
+      "kind": "publication",
+      "title": "Lightweight GPS-Aided Recycling Analysis System in Edge Computing Based on Green Computing",
+      "summary": "A lightweight edge-computing workflow that records recycling events alongside GPS position for later analysis.",
+      "text": "Huang, Y.-J., Li, J.-X., Li, S.-H. TWSC2 2024 Edge computing, GPS, ResNet18, recycling analytics Combines Raspberry Pi image classification, location capture, Socket messaging, SQLite storage, and Streamlit map and recycling charts. The poster and prototype demonstrate the edge-to-dashboard pipeline; carbon estimates shown in the interface are system outputs, not independently verified savings. As the demand for environmental protection and industrial automation grows, smart recycling machines are evolving to meet modern needs for environmental awareness and efficiency. This study proposes a lightweight, GPS-aided recycling analysis system based on green computing to reduce costs and enhance environmental awareness. The system includes carbon emissions calculation and visualization to evaluate and analyze regional recycling conditions. This data will help develop more effective recycling strategies and reduce carbon footprints. The lightweight design ensures high performance and low power consumption, adhering to green computing principles. By implementing bottle and can classification, data storage, and public carbon emissions analysis through edge computing, this research offers a cost-effective, open solution for smart recycling. The goal is to enhance system intelligence and applicability, promoting environmental awareness. A ResNet18 classifier runs on a Raspberry Pi and associates detected recyclable items with GPS coordinates. Socket messaging transfers events to a central SQLite store. Streamlit and Matplotlib display maps, collection counts and calculated carbon-impact indicators, while a printed device houses the edge components.",
+      "url": "paper-gps-edge-recycling.html",
+      "year": 2024
+    },
+    {
+      "id": "pub-15",
+      "kind": "publication",
+      "title": "Design of an AI-Assisted Bottle Classification and Visualization System with 3D Printing",
+      "summary": "A bottle-and-can sorting prototype that links visual recognition to a 3D-printed mechanism and live collection statistics.",
+      "text": "李軒豪、黃奕睿、李捷新、丁敬原 AI Forum 2024 Computer vision, 3D printing, green computing Uses ResNet18 classification, Raspberry Pi/IoT control, SQLite event records, and a Streamlit interface for counts and visualization. The AI Forum 2024 poster documents the prototype architecture and device; the available materials do not establish deployment-scale performance. This bottle-and-can sorting prototype combines image classification, a printed mechanism and an inspectable collection dashboard. The author poster connects ResNet18 recognition to Raspberry Pi and IoT control, stores events in SQLite and visualizes collection activity through Streamlit. Its contribution is an integrated device-to-data workflow. The poster divides the work into image preparation, model training, device design, recognition-and-device integration and data visualization. The validation-selected ResNet18 model supports classification, an Autodesk-designed printed structure provides the physical sorter, and SQLite plus Streamlit tracks daily and monthly bottle and can counts.",
+      "url": "paper-ai-bottle-sorting.html",
+      "year": 2024
+    },
+    {
+      "id": "graphrag",
+      "kind": "project",
+      "title": "Verifier-Guided Agentic GraphRAG",
+      "summary": "An auditable retrieval pipeline that checks evidence sufficiency before generating answers.",
+      "text": "Agentic AI Master thesis · Graduate Researcher The local demo runs query planning, hybrid retrieval, graph-path exploration, evidence-sufficiency checks, and verifier-guided synthesis. The repository includes trace logging and reproducible benchmarks and ablations. The full Neo4j pipeline still depends on its original service configuration. Multi-hop answers need enough relevant evidence and an inspectable trail back to the sources. Master thesis research: designed the modular retrieval, evidence-building and verification pipeline; implemented Neo4j retrieval, trace tooling and reproducible evaluation. Query planning, hybrid vector/full-text/graph retrieval, path exploration, evidence selection, sufficiency checks and grounded answer verification. Repository traces, benchmarks and ablations; the supplied thesis record describes retrieval and generation failure analysis. The displayed evidence-admission diagram is a research concept. Full Neo4j/model services and broad benchmark reproduction require the original environment.",
+      "url": "projects.html#dialog-graphrag",
+      "year": "2025–2026"
+    },
+    {
+      "id": "zelpha",
+      "kind": "project",
+      "title": "ZELPHA: Scale-Robust Aerial Classification",
+      "summary": "Zoom-equivariant prototypes and Lipschitz regularization test robustness to changes in aerial-image scale.",
+      "text": "Computer Vision Co-author · IEEE J-STARS Reviewed the public repository scale-consistency figure and per-backbone robust-accuracy results. The 2026 IEEE J-STARS article has a verified DOI. The figure shown here is the repository result; no additional experiment is implied. Aerial-scene predictions can change when the same scene is shown at different zoom levels. Co-author of the 2026 IEEE J-STARS article. Zoom-equivariant feature learning, Lipschitz stabilization and prototype-based classification, evaluated across controlled scale changes. Published DOI record and repository robust-accuracy and scale-consistency figures. The figures are the documented repository results; this portfolio does not claim a new training run or an undocumented individual division of work.",
+      "url": "projects.html#dialog-zelpha",
+      "year": "2026"
+    },
+    {
+      "id": "storytelling",
+      "kind": "project",
+      "title": "Scientific Storytelling",
+      "summary": "Convert scientific papers into inspectable presentation videos.",
+      "text": "Agentic AI System design & full-stack implementation Ran the FastAPI Control Room. Its interface covers PDF and archive upload, Ollama settings, agent workflows, slide styles, and artifact controls. The pipeline covers PDF-to-video stages: OCR, local LLM planning, slide generation, visual grounding, script and speech, subtitles, cursor routing, TTS, and FFmpeg composition. The repository exposes LangGraph handoffs, traces, repair loops, and artifact checks. Final video generation depends on local model and GPU services. Turning a research paper into a presentation video involves multiple stages that must remain inspectable and correctable. Built the PDF-to-video pipeline and inspectable LangGraph handoffs, with tool traces, repair cycles and artifact verification. OCR, local LLM planning, visual grounding, slides, script/speech, subtitles, cursor routing, TTS and FFmpeg video composition. The FastAPI Control Room was opened locally; the repository exposes workflow, artifact and trace controls. A complete video render requires configured model, media and GPU services. A working control interface alone is not an end-to-end render benchmark.",
+      "url": "projects.html#dialog-storytelling",
+      "year": "2026"
+    },
+    {
+      "id": "microgrid",
+      "kind": "project",
+      "title": "Smart Microgrid AI System",
+      "summary": "A local language model supports anomaly detection, root-cause analysis, and energy decisions.",
+      "text": "AI Systems Enterprise prototype · AI / Backend Engineer The repository loads 72,960 records and 61 derived features dated 2021-01-01 through 2025-02-28. Combined Z-score and 49.8 Hz rules mark 11,628 anomalies. FastAPI, Chainlit, and the Streamlit dashboard run locally. LLM-based root-cause analysis requires a connected local Ollama model. Energy operations need a clear path from abnormal measurements to root-cause analysis and operational decisions. Built the FastAPI, Chainlit and local-model system; implemented REST APIs, asynchronous I/O, caching and WebSocket interaction. Analyze 72,960 records and 61 derived features; combine statistical/rule-based detection with local-LLM assistance and dashboards. Repository data and locally running API, chat and Streamlit interfaces; the rule combination flags 11,628 records. Rule-flagged records are not independently validated anomaly labels. Model-based explanations require the local Ollama service.",
+      "url": "projects.html#dialog-microgrid",
+      "year": "2026"
+    },
+    {
+      "id": "traffic",
+      "kind": "project",
+      "title": "MHTR-DGWN: Reproducible Traffic Forecasting Baselines",
+      "summary": "Multi-hypothesis temporal routing addresses delays and spatial-temporal change in traffic graphs.",
+      "text": "Machine Learning First / corresponding author · Submission The reproducible public baseline uses 170 PEMS08 sensors, a 12-step input, a 12-step forecast horizon, and chronological 60/20/20 splits. The public TopK GraphGRU baseline reports MAE 19.43. The three-seed MHTR-DGWN figures are from the submitted manuscript record and are not mixed with this baseline chart. Traffic forecasting must handle temporal delays and changes in the relationships between sensors. Developed the PEMS08 forecasting pipeline; first/corresponding author of the recorded IET-ICETA 2026 submission. 170 sensors, 12-step history and forecast horizon, chronological 60/20/20 split, delay-aware graphs and multi-hypothesis temporal routing. Public baseline files report TopK GraphGRU MAE 19.43. The manuscript separately reports three-seed 60-minute MAE 14.49±0.03 versus 16.69±0.06. Manuscript results remain under review. The baseline figure and manuscript comparison use distinct records and must not be treated as the same experiment.",
+      "url": "projects.html#dialog-traffic",
+      "year": "2026"
+    },
+    {
+      "id": "lgx-audit",
+      "kind": "project",
+      "title": "LGX-Audit: Loss-Guided Label-Flip Auditing",
+      "summary": "Rank suspicious labels from training-loss dynamics, then measure the effect of clean retraining.",
+      "text": "Trustworthy ML Research implementation · ICETA-oriented submission Audits randomly flipped CIFAR-10 labels with ResNet18 temporal-loss probing and clean-and-retrain evaluation. The repository reports AUROC 0.9902 (about 0.987 across seeds). Removing suspicious samples adds about 0.0006, so the audit score is not presented as model recovery. LIME supports case review only. The manuscript remains a submission and is not listed as accepted. Label-flipped training data can be hard to identify, and successful detection does not automatically recover model quality. Built temporal-loss probing, suspicious-sample ranking, clean-and-retrain evaluation and LIME-assisted case review, with per-seed and protocol analysis. Probe ResNet18 loss dynamics on label-flipped CIFAR-10, rank top-k suspicious samples, then evaluate retraining and model sensitivity. Repository results report AUROC 0.9902 (about 0.987 across seeds); removing suspicious samples adds about 0.0006 in the recorded setting. A strong audit score is not evidence of strong recovery. LIME is used for case review; the manuscript is not recorded as accepted.",
+      "url": "projects.html#dialog-lgx-audit",
+      "year": "2026"
+    },
+    {
+      "id": "aimooc",
+      "kind": "project",
+      "title": "AIMOOC: Multi-Source Course Generation",
+      "summary": "Plan lessons, quizzes, revisions, and educational video packages from multiple source types.",
+      "text": "Learning Agents Full-stack AI system implementation The system covers source roles and course/module/lesson planning, quiz creation, feedback mapping, versioned revisions, avatar modes, manifests, and video packaging. The implementation combines a React/Tailwind interface, SQLite project state, and selectable LangGraph, Hermes, and OpenClaw adapter traces. A complete video render requires the configured model and media services. Multi-source teaching material needs coherent lesson plans, quizzes, revisions and traceable final media. Extended the scientific-storytelling stack to course generation; implemented the React/Tailwind interface, SQLite project state and selectable adapter traces. Assign source roles, plan course/module/lesson structure, generate quizzes, map feedback, track revisions and package video artifacts. Locally opened course-generation interface and repository workflow, manifest and trace implementations. A complete media render requires the configured model and media services; interface screenshots do not measure educational effectiveness.",
+      "url": "projects.html#dialog-aimooc",
+      "year": "2026"
+    },
+    {
+      "id": "hydroponics",
+      "kind": "project",
+      "title": "AIoT Hydroponics & Food-Education System",
+      "summary": "Connect natural-language interaction with sensors, knowledge graphs, and physical control.",
+      "text": "AIoT & Edge Industry-academia collaboration · System integration The physical prototype combines sensors and actuators with Raspberry Pi monitoring, weather data, MQTT messaging, a Svelte HMI, Cassandra, and LLM/GraphRAG services for natural-language interaction. Contributed to an industry-academia project. Related research was presented at ITAOI 2024 and TANET 2024. Farm monitoring and physical controls need to be understandable through natural-language interaction. Integrated weather data, sensors and actuators, MQTT, Raspberry Pi, Svelte HMI, Cassandra and language-model/GraphRAG services in an industry-academia project. Connect sensor monitoring and actuator control with an agricultural knowledge layer and a natural-language interface. Physical prototype, controller photographs and poster/interface evidence; related ITAOI 2024 and TANET 2024 research contributions. The portfolio shows documented hardware and study materials; it does not establish long-term deployment reliability or rerun the complete physical installation.",
+      "url": "projects.html#dialog-hydroponics",
+      "year": "2023–2025"
+    },
+    {
+      "id": "animal-rag",
+      "kind": "project",
+      "title": "Animal Medicine RAG & Goat GraphRAG",
+      "summary": "Animal-medicine retrieval, reranking, and tool-using agents, extended to a goat-disease knowledge graph.",
+      "text": "Animal RAG Open-source research prototypes Animal Medicine RAG uses LangChain chunks (256 tokens, 32-token overlap), nomic-embed-text embeddings, FAISS, FastAPI, and a reranker. The repository also includes web-search, calculator, and voice-interface agents. Goat GraphRAG explores Neo4j graph/vector retrieval with Ollama and Nomic embeddings, including indexing and retrieval ablations. The interface loads locally. Ollama, the vector store, and the complete API were not started for this preview, so the screenshot is not a backend test. Animal-medicine questions benefit from retrieval over domain material and explicit links among diseases and treatments. Developed open-source animal-medicine RAG and goat-disease GraphRAG prototypes documented in the project record. 256-token chunks with 32-token overlap, Nomic embeddings, FAISS, reranking, FastAPI and tool-using agents; Neo4j graph/vector retrieval for goat diseases. Public source code, indexing/retrieval ablations and a locally opened frontend. The local preview did not run Ollama, the vector database, API or voice services. This prototype is not a validated veterinary decision service.",
+      "url": "projects.html#dialog-animal-rag",
+      "year": "2024–2025"
+    },
+    {
+      "id": "bottle-sorter",
+      "kind": "project",
+      "title": "AI & 3D-Printed Bottle Sorter",
+      "summary": "Image classification linked to a physical recycling device and collection dashboard.",
+      "text": "AIoT & Edge Research project · 26th Taiwan AI Forum The 2024 AI Forum poster documents ResNet18 bottle/can image classification, a 3D-printed sorting mechanism, Raspberry Pi/IoT integration, SQLite collection records, and a Streamlit visualization interface. The poster documents the device and dashboard; the local preview does not rerun the hardware prototype. A recycling classifier needs to connect its predictions to a physical sorting mechanism and inspectable collection records. Research project contributor; the AI Forum 2024 materials document the classification, device and visualization work. ResNet18 bottle/can recognition, Raspberry Pi/IoT integration, a 3D-printed sorting mechanism, SQLite records and Streamlit charts. Poster excerpts show CAD, the physical device and the collection dashboard. Hardware was not rerun for this preview. The available record does not quantify deployment-scale accuracy or isolate each contributor’s implementation.",
+      "url": "projects.html#dialog-bottle-sorter",
+      "year": "2024"
+    },
+    {
+      "id": "gps-recycling",
+      "kind": "project",
+      "title": "GPS-Aided Recycling Analysis",
+      "summary": "Connect edge classification, location data, and carbon-impact visualization.",
+      "text": "AIoT & Edge Research contribution · TWSC2 2024 The poster describes a ResNet18 classifier on Raspberry Pi, GPS coordinates, Socket messaging, SQLite storage, and a Streamlit dashboard for location, recycling counts, and estimated carbon reduction. The figures are poster evidence of the research contribution; no live GPS or hardware demonstration is claimed for this preview. Recycling events need location context and an accessible view of collection patterns. TWSC2 2024 research contributor on the documented edge-to-dashboard recycling workflow. Raspberry Pi/ResNet18 classification, GPS coordinates, Socket messaging, SQLite storage and Streamlit maps and counts. TWSC2 poster, device photograph and map/dashboard excerpts. Carbon-impact figures are system estimates rather than independently verified savings; no live GPS demonstration is claimed.",
+      "url": "projects.html#dialog-gps-recycling",
+      "year": "2024"
+    },
+    {
+      "id": "smart-nutrition",
+      "kind": "project",
+      "title": "Smart Nutrition Management",
+      "summary": "Food-object detection feeds a nutrition database and a language-model assistant.",
+      "text": "Computer Vision Research project · TWSC2 2024 The poster documents a YOLOv5 food detector, SQLite nutrition records, Streamlit data visualization, and a Llama 2/LangChain assistant that answers questions over stored dietary data. The pictured food detections and chat output are project poster examples, not a medical or nutritional validation claim. Food recognition and stored nutrition data need to be connected to an understandable query and visualization interface. TWSC2 2024 research project contributor on the documented food-recognition and nutrition-assistant prototype. YOLOv5 food detection, SQLite nutrition records, Streamlit visualizations and a Llama 2/LangChain question-answering assistant. Project poster examples show food detections, nutrition visualizations and conversational output. The examples do not establish medical or nutritional efficacy; the source record does not assign every component to an individual contributor.",
+      "url": "projects.html#dialog-smart-nutrition",
+      "year": "2024"
+    },
+    {
+      "id": "material-1",
+      "kind": "material",
+      "title": "NYCU Outstanding Student Award · Fall 2025",
+      "summary": "Official e-certificate excerpt; student identifiers and validation code are redacted.",
+      "text": "Award",
+      "url": "evidence.html#material-1",
+      "year": "2026"
+    },
+    {
+      "id": "material-2",
+      "kind": "material",
+      "title": "ITAOI 2025 Honorable Mention Paper Award",
+      "summary": "Award for research on ocular-disease image classification.",
+      "text": "Award",
+      "url": "evidence.html#material-2",
+      "year": "2025"
+    },
+    {
+      "id": "material-3",
+      "kind": "material",
+      "title": "IET ICETA 2025 Paper Presentation",
+      "summary": "Paper 59. Cropped to retain the title and presentation details; signatures are excluded.",
+      "text": "Presentation",
+      "url": "evidence.html#material-3",
+      "year": "2025"
+    },
+    {
+      "id": "material-4",
+      "kind": "material",
+      "title": "Health App Design Competition",
+      "summary": "Excellence Award · Best Programming · Best User Interface.",
+      "text": "Competition",
+      "url": "evidence.html#material-4",
+      "year": "2024"
+    },
+    {
+      "id": "material-5",
+      "kind": "material",
+      "title": "TWSC2 2024 Poster · GPS-Aided Recycling Analysis",
+      "summary": "Lightweight GPS-Aided Recycling Analysis System in Edge Computing Based on Green Computing.",
+      "text": "Poster",
+      "url": "evidence.html#material-5",
+      "year": "2024"
+    },
+    {
+      "id": "material-6",
+      "kind": "material",
+      "title": "TWSC2 2024 Poster · Smart Nutrition Management",
+      "summary": "Design and Research of a Smart Nutrition Management System Based on Large Language Models and YOLOv5.",
+      "text": "Poster",
+      "url": "evidence.html#material-6",
+      "year": "2024"
+    },
+    {
+      "id": "material-7",
+      "kind": "material",
+      "title": "26th Taiwan AI Forum Presentation",
+      "summary": "Research presentation at the 26th Taiwan AI Forum.",
+      "text": "Research presentation",
+      "url": "evidence.html#material-7",
+      "year": "2024"
+    },
+    {
+      "id": "material-8",
+      "kind": "material",
+      "title": "ITAOI 2024 · Agricultural Expert System",
+      "summary": "Oral presentation of “A Knowledge Graph- and PEFT-Based Agricultural Expert System.”",
+      "text": "Oral presentation",
+      "url": "evidence.html#material-8",
+      "year": "2024"
+    },
+    {
+      "id": "material-9",
+      "kind": "material",
+      "title": "IET ICETA 2024 Acceptance Notice",
+      "summary": "Acceptance notice excerpt with the private email header removed.",
+      "text": "Acceptance notice",
+      "url": "evidence.html#material-9",
+      "year": "2024"
+    },
+    {
+      "id": "material-10",
+      "kind": "material",
+      "title": "ACM MLPR 2024 Acceptance Notice",
+      "summary": "Acceptance notice excerpt; sender and recipient details are removed.",
+      "text": "Acceptance notice",
+      "url": "evidence.html#material-10",
+      "year": "2024"
+    },
+    {
+      "id": "material-11",
+      "kind": "material",
+      "title": "TANET 2024 Oral Presentation Acceptance",
+      "summary": "Hydroponic farm-management research; private email headers are removed.",
+      "text": "Acceptance notice",
+      "url": "evidence.html#material-11",
+      "year": "2024"
+    },
+    {
+      "id": "material-12",
+      "kind": "material",
+      "title": "Undergraduate Academic Record Summary",
+      "summary": "Class rank 3/53 · Department rank 6/101 · GPA 3.85/4.0 · Cumulative average 91.36/100.",
+      "text": "Academic record",
+      "url": "evidence.html#material-12",
+      "year": "2021–2025"
+    },
+    {
+      "id": "material-13",
+      "kind": "material",
+      "title": "NTTU Book Award · 2022",
+      "summary": "One of three Book Awards earned during undergraduate study.",
+      "text": "Book Award",
+      "url": "evidence.html#material-13",
+      "year": "2022"
+    },
+    {
+      "id": "material-14",
+      "kind": "material",
+      "title": "NTTU Book Award · 2023",
+      "summary": "One of three Book Awards earned during undergraduate study.",
+      "text": "Book Award",
+      "url": "evidence.html#material-14",
+      "year": "2023"
+    },
+    {
+      "id": "material-15",
+      "kind": "material",
+      "title": "NTTU Book Award · 2024",
+      "summary": "One of three Book Awards earned during undergraduate study.",
+      "text": "Book Award",
+      "url": "evidence.html#material-15",
+      "year": "2024"
+    },
+    {
+      "id": "material-16",
+      "kind": "material",
+      "title": "Kaggle ISIC 2024 · Rank 86 of 2,740",
+      "summary": "Competition leaderboard record; unrelated personal details are excluded.",
+      "text": "Competition result",
+      "url": "evidence.html#material-16",
+      "year": "2024"
+    },
+    {
+      "id": "material-17",
+      "kind": "material",
+      "title": "TOEIC Listening & Reading · 655",
+      "summary": "2021 score report; portrait, birth date, registration number, and address are redacted.",
+      "text": "Language score",
+      "url": "evidence.html#material-17",
+      "year": "2021"
+    },
+    {
+      "id": "material-18",
+      "kind": "material",
+      "title": "Fortinet Certified Associate in Cybersecurity",
+      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
+      "text": "Certification",
+      "url": "evidence.html#material-18",
+      "year": "2023–2025"
+    },
+    {
+      "id": "material-19",
+      "kind": "material",
+      "title": "Fortinet Certified Fundamentals in Cybersecurity",
+      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
+      "text": "Certification",
+      "url": "evidence.html#material-19",
+      "year": "2023–2025"
+    },
+    {
+      "id": "material-20",
+      "kind": "material",
+      "title": "IET Autumn School · Intelligent Computing and IoT Applications",
+      "summary": "Six-hour training certificate excerpt; personal student identifiers are excluded.",
+      "text": "Training",
+      "url": "evidence.html#material-20",
+      "year": "2021"
+    }
+  ]
+}

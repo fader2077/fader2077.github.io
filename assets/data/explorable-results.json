@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-10-21",
+  "datasets": [
+    {
+      "id": "pub-1",
+      "title": "ZELPHA",
+      "rowLabel": "Backbone",
+      "checked": "2026-10-21",
+      "scope": "All 14 backbones are retained. Across all 14, mean robust accuracy changes by +5.670 percentage points; 9 improve, 4 remain near chance, and RepVGG-B2 declines.",
+      "conditions": "UC Merced; 60/20/20 stratified image split (split seed 42); 224 px evaluation. Robust accuracy counts an image only when its classification is correct at all five scales: 0.70, 0.85, 1.00, 1.15, 1.30. This is a pinned author-repository snapshot, not a new experiment.",
+      "notes": [
+        "The five experiment seeds are 222, 333, 444, 555 and 666. Each plotted value is the arithmetic mean across those five runs. Source fractions are multiplied by 100 once; gains are differences of unrounded percentage means. Values are displayed to three decimal places, reflecting CSV precision after aggregation, not confidence intervals.",
+        "Vanilla uses Zelpha=N; ZELPHA uses Zelpha=Y. Fine-tuning duration and some hyperparameters differ between configurations, so this comparison does not isolate one component.",
+        "All four InceptionNeXt configurations have robust accuracy 4.760% in both settings, near 1/21-class chance. The reported robust field is used as supplied; per-scale measurements are separate source fields. RepVGG-B2 changes from 43.286% to 28.288% (-14.998 pp).",
+        "The article reports +5.67 pp over all 14 backbones. Its +7.94 pp conditional average excludes the four InceptionNeXt configurations. This explorer defaults to all 14, without an exclusion filter."
+      ],
+      "chartNote": "The four near-chance configurations and the RepVGG-B2 decline are included.",
+      "source": {
+        "label": "Pinned author experiment CSV",
+        "basis": "Author CSV",
+        "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/results/final_results.csv",
+        "revision": "2fc13525808d9097bd01b9f3644ad642a1fd14dd",
+        "sha256": "4d14e81530ee200e13b3529ddf1bcbd5b25b515b4c8cd95a85b17ffe9f6c9af7",
+        "locator": "docs/results/final_results.csv; author report sections 1, 3, 4 and 5"
+      },
+      "download": {
+        "href": "assets/data/downloads/zelpha-results.csv",
+        "label": "Original 140-row author CSV ↓"
+      },
+      "aggregation": {
+        "method": "Arithmetic mean per backbone and Zelpha configuration; source fractions × 100",
+        "seeds": [
+          222,
+          333,
+          444,
+          555,
+          666
+        ],
+        "rowCount": 140,
+        "shortLabel": "Mean of five seeds",
+        "description": "140 source rows = 14 backbones × 2 configurations × 5 paired seeds. Each configuration has all five seeds; no runs or backbones are discarded. Raw CSV SHA-256: 4d14e81530ee200e13b3529ddf1bcbd5b25b515b4c8cd95a85b17ffe9f6c9af7"
+      },
+      "metrics": [
+        {
+          "id": "robust",
+          "label": "Robust accuracy",
+          "unit": "%",
+          "kind": "value",
+          "decimals": 3,
+          "description": "Correct classification at all five test scales; arithmetic mean across five seeds. Shared 0–100% axis.",
+          "series": [
+            {
+              "key": "baseline_robust_accuracy",
+              "label": "Vanilla"
+            },
+            {
+              "key": "zelpha_robust_accuracy",
+              "label": "ZELPHA"
+            }
+          ]
+        },
+        {
+          "id": "scale1",
+          "label": "Scale 1.00 top-1 accuracy",
+          "unit": "%",
+          "kind": "value",
+          "decimals": 3,
+          "description": "Reported scale_1.0_acc1 at the unscaled test condition; arithmetic mean across the same five seeds. This is distinct from five-scale robust accuracy.",
+          "series": [
+            {
+              "key": "baseline_scale1_accuracy",
+              "label": "Vanilla"
+            },
+            {
+              "key": "zelpha_scale1_accuracy",
+              "label": "ZELPHA"
+            }
+          ]
+        },
+        {
+          "id": "gain",
+          "label": "Robust accuracy gain",
+          "unit": "pp",
+          "kind": "difference",
+          "decimals": 3,
+          "description": "Difference between five-seed mean robust accuracies. Percentage points, with a shared zero-centered origin; negative values indicate a decline.",
+          "series": [
+            {
+              "key": "robust_gain",
+              "label": "ZELPHA minus Vanilla"
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "convnext_atto_ols.a2_in1k",
+          "label": "convnext_atto_ols.a2_in1k",
+          "values": {
+            "baseline_robust_accuracy": 82.952,
+            "zelpha_robust_accuracy": 87.762,
+            "robust_gain": 4.81,
+            "baseline_scale1_accuracy": 98.078,
+            "zelpha_scale1_accuracy": 98.482
+          }
+        },
+        {
+          "id": "deit3_small_patch16_224.fb_in1k",
+          "label": "deit3_small_patch16_224.fb_in1k",
+          "values": {
+            "baseline_robust_accuracy": 44.954,
+            "zelpha_robust_accuracy": 53.046,
+            "robust_gain": 8.092,
+            "baseline_scale1_accuracy": 94.794,
+            "zelpha_scale1_accuracy": 96.984
+          }
+        },
+        {
+          "id": "densenetblur121d.ra_in1k",
+          "label": "densenetblur121d.ra_in1k",
+          "values": {
+            "baseline_robust_accuracy": 56.764,
+            "zelpha_robust_accuracy": 74.096,
+            "robust_gain": 17.332,
+            "baseline_scale1_accuracy": 95.958,
+            "zelpha_scale1_accuracy": 97.876
+          }
+        },
+        {
+          "id": "inception_next_atto.sail_in1k",
+          "label": "inception_next_atto.sail_in1k",
+          "values": {
+            "baseline_robust_accuracy": 4.76,
+            "zelpha_robust_accuracy": 4.76,
+            "robust_gain": 0.0,
+            "baseline_scale1_accuracy": 4.46,
+            "zelpha_scale1_accuracy": 4.812
+          }
+        },
+        {
+          "id": "inception_next_base.sail_in1k",
+          "label": "inception_next_base.sail_in1k",
+          "values": {
+            "baseline_robust_accuracy": 4.76,
+            "zelpha_robust_accuracy": 4.76,
+            "robust_gain": 0.0,
+            "baseline_scale1_accuracy": 4.46,
+            "zelpha_scale1_accuracy": 4.812
+          }
+        },
+        {
+          "id": "inception_next_small.sail_in1k",
+          "label": "inception_next_small.sail_in1k",
+          "values": {
+            "baseline_robust_accuracy": 4.76,
+            "zelpha_robust_accuracy": 4.76,
+            "robust_gain": 0.0,
+            "baseline_scale1_accuracy": 4.46,
+            "zelpha_scale1_accuracy": 4.674
+          }
+        },
+        {
+          "id": "inception_next_tiny.sail_in1k",
+          "label": "inception_next_tiny.sail_in1k",
+          "values": {
+            "baseline_robust_accuracy": 4.76,
+            "zelpha_robust_accuracy": 4.76,
+            "robust_gain": 0.0,
+            "baseline_scale1_accuracy": 4.46,
+            "zelpha_scale1_accuracy": 4.778
+          }
+        },
+        {
+          "id": "regnetz_c16_evos.ch_in1k",
+          "label": "regnetz_c16_evos.ch_in1k",
+          "values": {
+            "baseline_robust_accuracy": 40.19,
+            "zelpha_robust_accuracy": 44.478,
+            "robust_gain": 4.288,
+            "baseline_scale1_accuracy": 96.92,
+            "zelpha_scale1_accuracy": 97.992
+          }
+        },
+        {
+          "id": "repvgg_a0.rvgg_in1k",
+          "label": "repvgg_a0.rvgg_in1k",
+          "values": {
+            "baseline_robust_accuracy": 41.668,
+            "zelpha_robust_accuracy": 62.382,
+            "robust_gain": 20.714,
+            "baseline_scale1_accuracy": 93.042,
+            "zelpha_scale1_accuracy": 96.298
+          }
+        },
+        {
+          "id": "repvgg_a1.rvgg_in1k",
+          "label": "repvgg_a1.rvgg_in1k",
+          "values": {
+            "baseline_robust_accuracy": 53.67,
+            "zelpha_robust_accuracy": 62.382,
+            "robust_gain": 8.712,
+            "baseline_scale1_accuracy": 92.446,
+            "zelpha_scale1_accuracy": 96.056
+          }
+        },
+        {
+          "id": "repvgg_a2.rvgg_in1k",
+          "label": "repvgg_a2.rvgg_in1k",
+          "values": {
+            "baseline_robust_accuracy": 50.144,
+            "zelpha_robust_accuracy": 63.238,
+            "robust_gain": 13.094,
+            "baseline_scale1_accuracy": 92.446,
+            "zelpha_scale1_accuracy": 96.1
+          }
+        },
+        {
+          "id": "repvgg_b0.rvgg_in1k",
+          "label": "repvgg_b0.rvgg_in1k",
+          "values": {
+            "baseline_robust_accuracy": 54.714,
+            "zelpha_robust_accuracy": 68.144,
+            "robust_gain": 13.43,
+            "baseline_scale1_accuracy": 92.956,
+            "zelpha_scale1_accuracy": 96.19
+          }
+        },
+        {
+          "id": "repvgg_b1.rvgg_in1k",
+          "label": "repvgg_b1.rvgg_in1k",
+          "values": {
+            "baseline_robust_accuracy": 48.762,
+            "zelpha_robust_accuracy": 52.668,
+            "robust_gain": 3.906,
+            "baseline_scale1_accuracy": 80.872,
+            "zelpha_scale1_accuracy": 84.724
+          }
+        },
+        {
+          "id": "repvgg_b2.rvgg_in1k",
+          "label": "repvgg_b2.rvgg_in1k",
+          "values": {
+            "baseline_robust_accuracy": 43.286,
+            "zelpha_robust_accuracy": 28.288,
+            "robust_gain": -14.998,
+            "baseline_scale1_accuracy": 76.202,
+            "zelpha_scale1_accuracy": 54.796
+          }
+        }
+      ]
+    },
+    {
+      "id": "pub-3",
+      "title": "Ocular disease classification",
+      "rowLabel": "Model",
+      "checked": "2026-10-21",
+      "scope": "EfficientNet-B7 has the highest accuracy in this comparison.",
+      "conditions": "Reported 7:2:1 image split; 224×224 inputs; batch 16; RTX 4070.",
+      "notes": [
+        "Table values are reproduced as printed; its timing entries differ from the narrative speed-up claim. Patient-independent external validation is not established here.",
+        "Values are transcribed from the source table and retained without cross-study normalization. No repeated-seed uncertainty is supplied for these rows."
+      ],
+      "chartNote": "",
+      "source": {
+        "label": "Official publisher PDF · Table 3, printed p.20",
+        "basis": "Published Table 3",
+        "url": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf",
+        "sha256": "58730351b0acef9c3d1de99d32da9335b95c2f790e82ed552cab43503188db0d",
+        "locator": "Official publisher PDF · Table 3, printed p.20"
+      },
+      "download": {
+        "href": "assets/data/downloads/ocular-results.csv",
+        "label": "Download complete transcribed table CSV ↓"
+      },
+      "aggregation": {
+        "method": "None: table transcription",
+        "rowCount": 5,
+        "shortLabel": "Source table transcription",
+        "description": "One row per original source-table entry. Values and units match the existing cited results table; the CSV is a local transcription, not an original publisher data export."
+      },
+      "metrics": [
+        {
+          "id": "accuracy",
+          "label": "Classification accuracy",
+          "unit": "%",
+          "kind": "value",
+          "decimals": 2,
+          "description": "All five models from published Table 3. Shared 0–100% accuracy axis.",
+          "series": [
+            {
+              "key": "accuracy",
+              "label": "Reported model"
+            }
+          ]
+        },
+        {
+          "id": "f1",
+          "label": "F1 score",
+          "unit": "%",
+          "kind": "value",
+          "decimals": 2,
+          "description": "F1 values as printed in Table 3, expressed as percentages.",
+          "series": [
+            {
+              "key": "f1",
+              "label": "Reported model"
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "label": "Time per epoch",
+          "unit": "s",
+          "kind": "value",
+          "decimals": 0,
+          "description": "Table 3 training time per epoch in seconds. Lower values indicate less reported time; its timing entries differ from the narrative speed-up claim.",
+          "series": [
+            {
+              "key": "epoch_seconds",
+              "label": "Reported model"
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "pub-3-row-1",
+          "label": "EfficientNet-B7",
+          "values": {
+            "accuracy": 87.16,
+            "f1": 86.03,
+            "epoch_seconds": 650.0
+          }
+        },
+        {
+          "id": "pub-3-row-2",
+          "label": "MobileNetV3",
+          "values": {
+            "accuracy": 85.82,
+            "f1": 84.51,
+            "epoch_seconds": 350.0
+          }
+        },
+        {
+          "id": "pub-3-row-3",
+          "label": "DenseNet121",
+          "values": {
+            "accuracy": 85.96,
+            "f1": 84.71,
+            "epoch_seconds": 340.0
+          }
+        },
+        {
+          "id": "pub-3-row-4",
+          "label": "GhostNet_100",
+          "values": {
+            "accuracy": 82.41,
+            "f1": 80.95,
+            "epoch_seconds": 440.0
+          }
+        },
+        {
+          "id": "pub-3-row-5",
+          "label": "EVA-02_large",
+          "values": {
+            "accuracy": 79.83,
+            "f1": 78.23,
+            "epoch_seconds": 720.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "pub-4",
+      "title": "Sustainable AIoT education",
+      "rowLabel": "Question",
+      "checked": "2026-10-21",
+      "scope": "Technical-operation questions Q2–Q4 have reported p-values below 0.05.",
+      "conditions": "Chi-square goodness-of-fit over answer-option counts, assuming equally likely choices. Type A covers five technical-operation questions.",
+      "notes": [
+        "These p-values describe answer-option distributions, not a direct accuracy effect size. Type B Table 4 contains an inconsistent significance label; no conclusion is drawn from it.",
+        "Values are transcribed from the source table and retained without cross-study normalization. No repeated-seed uncertainty is supplied for these rows."
+      ],
+      "chartNote": "",
+      "source": {
+        "label": "Publisher-supplied full text · Table 3, p.16",
+        "basis": "Published Table 3",
+        "url": "https://www.researchgate.net/publication/386342386_Building_a_Sustainable_Development_Education_System_for_Large_Organizations_Based_on_Artificial_Intelligence_of_Things",
+        "sha256": "c250af3fea4eeef89e89c3f0c3c26eea75d354753ad83b62f323cfddd2ee6606",
+        "locator": "Publisher-supplied full text · Table 3, p.16"
+      },
+      "download": {
+        "href": "assets/data/downloads/aiot-results.csv",
+        "label": "Download complete transcribed table CSV ↓"
+      },
+      "aggregation": {
+        "method": "None: table transcription",
+        "rowCount": 5,
+        "shortLabel": "Source table transcription",
+        "description": "One row per original source-table entry. Values and units match the existing cited results table; the CSV is a local transcription, not an original publisher data export."
+      },
+      "metrics": [
+        {
+          "id": "p",
+          "label": "Reported p-value",
+          "unit": "p-value",
+          "kind": "value",
+          "decimals": 5,
+          "description": "Chi-square goodness-of-fit p-values for answer-option counts, assuming equally likely choices. These are not accuracy or effect-size measurements.",
+          "series": [
+            {
+              "key": "p_value",
+              "label": "Type A question"
+            }
+          ]
+        },
+        {
+          "id": "chi",
+          "label": "Chi-square statistic",
+          "unit": "χ²",
+          "kind": "value",
+          "decimals": 2,
+          "description": "Reported Type A chi-square goodness-of-fit statistics. The statistic alone does not measure learning improvement or carbon savings.",
+          "series": [
+            {
+              "key": "chi_square",
+              "label": "Type A question"
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "pub-4-row-1",
+          "label": "A / Q1",
+          "values": {
+            "chi_square": 2.55,
+            "p_value": 0.279
+          }
+        },
+        {
+          "id": "pub-4-row-2",
+          "label": "A / Q2",
+          "values": {
+            "chi_square": 14.34,
+            "p_value": 0.00077
+          }
+        },
+        {
+          "id": "pub-4-row-3",
+          "label": "A / Q3",
+          "values": {
+            "chi_square": 6.12,
+            "p_value": 0.047
+          }
+        },
+        {
+          "id": "pub-4-row-4",
+          "label": "A / Q4",
+          "values": {
+            "chi_square": 8.37,
+            "p_value": 0.015
+          }
+        },
+        {
+          "id": "pub-4-row-5",
+          "label": "A / Q5",
+          "values": {
+            "chi_square": 2.19,
+            "p_value": 0.335
+          }
+        }
+      ]
+    },
+    {
+      "id": "pub-9",
+      "title": "VoVNet-OSA U-Net",
+      "rowLabel": "Dataset",
+      "checked": "2026-10-21",
+      "scope": "Classification accuracy across all nine sub-datasets listed in the author copy.",
+      "conditions": "224×224 inputs; batch 16; Adam at 1e-4; ten epochs. Values below are percentages.",
+      "notes": [
+        "RetinaMNIST favors the U-Net comparison. This short author copy does not establish segmentation Dice/IoU gains, repeated-seed uncertainty or clinical validation.",
+        "Values are transcribed from the source table and retained without cross-study normalization. No repeated-seed uncertainty is supplied for these rows."
+      ],
+      "chartNote": "",
+      "source": {
+        "label": "Public author copy · Results, p.2",
+        "basis": "Public author copy",
+        "url": "https://openreview.net/pdf/596fb92d3793e2ebf352b0ac6cfb21c1c240bd4b.pdf",
+        "sha256": "428cc998e1b583fd4ee15a65064059a0b9b4e7edafe1e9bae03a6e5e66ff76c9",
+        "locator": "Public author copy · Results, p.2"
+      },
+      "download": {
+        "href": "assets/data/downloads/vovunet-results.csv",
+        "label": "Download complete transcribed table CSV ↓"
+      },
+      "aggregation": {
+        "method": "None: table transcription",
+        "rowCount": 9,
+        "shortLabel": "Source table transcription",
+        "description": "One row per original source-table entry. Values and units match the existing cited results table; the CSV is a local transcription, not an original publisher data export."
+      },
+      "metrics": [
+        {
+          "id": "accuracy",
+          "label": "Classification accuracy",
+          "unit": "%",
+          "kind": "value",
+          "decimals": 2,
+          "description": "All nine classification datasets in the public author copy. Shared 0–100% axis; RetinaMNIST favors UNet_VAR.",
+          "series": [
+            {
+              "key": "vovunet_accuracy",
+              "label": "VovUnet_Var"
+            },
+            {
+              "key": "unet_accuracy",
+              "label": "UNet_VAR"
+            }
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "id": "pub-9-row-1",
+          "label": "BloodMNIST",
+          "values": {
+            "vovunet_accuracy": 98.77,
+            "unet_accuracy": 97.95
+          }
+        },
+        {
+          "id": "pub-9-row-2",
+          "label": "BreastMNIST",
+          "values": {
+            "vovunet_accuracy": 88.46,
+            "unet_accuracy": 85.26
+          }
+        },
+        {
+          "id": "pub-9-row-3",
+          "label": "DermaMNIST",
+          "values": {
+            "vovunet_accuracy": 77.06,
+            "unet_accuracy": 74.81
+          }
+        },
+        {
+          "id": "pub-9-row-4",
+          "label": "OrganAMNIST",
+          "values": {
+            "vovunet_accuracy": 96.2,
+            "unet_accuracy": 95.89
+          }
+        },
+        {
+          "id": "pub-9-row-5",
+          "label": "OrganCMNIST",
+          "values": {
+            "vovunet_accuracy": 93.4,
+            "unet_accuracy": 92.55
+          }
+        },
+        {
+          "id": "pub-9-row-6",
+          "label": "OrganSMNIST",
+          "values": {
+            "vovunet_accuracy": 81.82,
+            "unet_accuracy": 81.38
+          }
+        },
+        {
+          "id": "pub-9-row-7",
+          "label": "PathMNIST",
+          "values": {
+            "vovunet_accuracy": 95.0,
+            "unet_accuracy": 94.87
+          }
+        },
+        {
+          "id": "pub-9-row-8",
+          "label": "PneumoniaMNIST",
+          "values": {
+            "vovunet_accuracy": 95.19,
+            "unet_accuracy": 94.87
+          }
+        },
+        {
+          "id": "pub-9-row-9",
+          "label": "RetinaMNIST",
+          "values": {
+            "vovunet_accuracy": 57.25,
+            "unet_accuracy": 58.25
+          }
+        }
+      ]
+    }
+  ]
+}

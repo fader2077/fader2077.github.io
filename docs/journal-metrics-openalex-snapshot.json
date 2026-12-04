@@ -1,0 +1,90 @@
+{
+  "retrieved_on": "2026-10-16",
+  "records": [
+    {
+      "key": "jstars",
+      "status": 200,
+      "id": "https://openalex.org/S117727964",
+      "title": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+      "issns": [
+        "1939-1404",
+        "2151-1535"
+      ],
+      "stats": {
+        "2yr_mean_citedness": 5.16931118163151,
+        "h_index": 164,
+        "i10_index": 5955
+      },
+      "updated": "2026-10-15T10:03:22",
+      "url": "https://api.openalex.org/sources/issn:1939-1404"
+    },
+    {
+      "key": "ijahuc",
+      "status": 200,
+      "id": "https://openalex.org/S97070762",
+      "title": "International Journal of Ad Hoc and Ubiquitous Computing",
+      "issns": [
+        "1743-8225",
+        "1743-8233"
+      ],
+      "stats": {
+        "2yr_mean_citedness": 0.3916913946587537,
+        "h_index": 32,
+        "i10_index": 163
+      },
+      "updated": "2026-10-15T10:03:22",
+      "url": "https://api.openalex.org/sources/issn:1743-8225"
+    },
+    {
+      "key": "joeuc",
+      "status": 200,
+      "id": "https://openalex.org/S80285584",
+      "title": "Journal of Organizational and End User Computing",
+      "issns": [
+        "1546-2234",
+        "1546-5012"
+      ],
+      "stats": {
+        "2yr_mean_citedness": 4.631799163179917,
+        "h_index": 58,
+        "i10_index": 450
+      },
+      "updated": "2026-10-15T10:03:22",
+      "url": "https://api.openalex.org/sources/issn:1546-2234"
+    },
+    {
+      "key": "cmc",
+      "status": 200,
+      "id": "https://openalex.org/S4210191605",
+      "title": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "issns": [
+        "1546-2218",
+        "1546-2226"
+      ],
+      "stats": {
+        "2yr_mean_citedness": 3.2252570694087406,
+        "h_index": 77,
+        "i10_index": 1939
+      },
+      "updated": "2026-10-15T10:03:22",
+      "url": "https://api.openalex.org/sources/issn:1546-2218"
+    },
+    {
+      "key": "big-data",
+      "status": 200,
+      "id": "https://openalex.org/S4210226731",
+      "title": "Big Data",
+      "issns": [
+        "2167-6461",
+        "2167-647X"
+      ],
+      "stats": {
+        "2yr_mean_citedness": 1.26,
+        "h_index": 55,
+        "i10_index": 234
+      },
+      "updated": "2026-10-15T10:03:22",
+      "url": "https://api.openalex.org/sources/issn:2167-6461"
+    }
+  ]
+}

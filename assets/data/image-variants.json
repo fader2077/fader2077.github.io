@@ -1,0 +1,804 @@
+{
+  "aimooc-real-ui.png": {
+    "sha256": "70730bf0488f6ce3af240c77398537564cd155da41b162dd96d3a138d7450706",
+    "width": 1440,
+    "height": 1100,
+    "original_bytes": 96661,
+    "variants": [
+      {
+        "path": "thumbs/aimooc-real-ui-70730bf048-480.webp",
+        "width": 480,
+        "height": 367,
+        "bytes": 11172
+      },
+      {
+        "path": "thumbs/aimooc-real-ui-70730bf048-960.webp",
+        "width": 960,
+        "height": 733,
+        "bytes": 37818
+      }
+    ]
+  },
+  "bottle-sorter-device.webp": {
+    "sha256": "7e362f8047fa30a36d83c355e9451cfd488498ec69d04250917d337671c662c8",
+    "width": 1200,
+    "height": 675,
+    "original_bytes": 66294,
+    "variants": [
+      {
+        "path": "thumbs/bottle-sorter-device-7e362f8047-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 18996
+      },
+      {
+        "path": "thumbs/bottle-sorter-device-7e362f8047-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 44496
+      }
+    ]
+  },
+  "bottle-sorter-poster.webp": {
+    "sha256": "4ed19cf265031d065ebb90cfdf86d96bf5cc016905455b77613b5d16747caa3a",
+    "width": 1500,
+    "height": 2124,
+    "original_bytes": 337316,
+    "variants": [
+      {
+        "path": "thumbs/bottle-sorter-poster-4ed19cf265-480.webp",
+        "width": 480,
+        "height": 680,
+        "bytes": 67466
+      },
+      {
+        "path": "thumbs/bottle-sorter-poster-4ed19cf265-960.webp",
+        "width": 960,
+        "height": 1359,
+        "bytes": 189454
+      }
+    ]
+  },
+  "evidence/ai-forum-2024.png": {
+    "sha256": "1de3f848f14fa6895c9d85772e35e21525a35b897b4b316750f1f335f74ed1fc",
+    "width": 1777,
+    "height": 1263,
+    "original_bytes": 497418,
+    "variants": [
+      {
+        "path": "thumbs/ai-forum-2024-1de3f848f1-480.webp",
+        "width": 480,
+        "height": 341,
+        "bytes": 17966
+      },
+      {
+        "path": "thumbs/ai-forum-2024-1de3f848f1-960.webp",
+        "width": 960,
+        "height": 682,
+        "bytes": 47266
+      }
+    ]
+  },
+  "evidence/animal-rag-ui.png": {
+    "sha256": "38ff71d95ce6a4aa4b44ccb8bb0a7ad054e788b2b38a115156ae30059e25d695",
+    "width": 1440,
+    "height": 1000,
+    "original_bytes": 148775,
+    "variants": [
+      {
+        "path": "thumbs/animal-rag-ui-38ff71d95c-480.webp",
+        "width": 480,
+        "height": 333,
+        "bytes": 8500
+      },
+      {
+        "path": "thumbs/animal-rag-ui-38ff71d95c-960.webp",
+        "width": 960,
+        "height": 667,
+        "bytes": 24636
+      }
+    ]
+  },
+  "evidence/app-competition-2024.jpg": {
+    "sha256": "17ba4af16c59e39d22ea7f436b8a7a51b0a07f03696e4ab51e4ab7e08210f164",
+    "width": 496,
+    "height": 686,
+    "original_bytes": 50880,
+    "variants": [
+      {
+        "path": "thumbs/app-competition-2024-17ba4af16c-480.webp",
+        "width": 480,
+        "height": 664,
+        "bytes": 23154
+      },
+      {
+        "path": "thumbs/app-competition-2024-17ba4af16c-960.webp",
+        "width": 496,
+        "height": 686,
+        "bytes": 24552
+      }
+    ]
+  },
+  "evidence/book-award-2022.png": {
+    "sha256": "557086e2d6c0aa203108f49dbbac4639430e890b2defe64064cfa8cd03349fbb",
+    "width": 222,
+    "height": 304,
+    "original_bytes": 54075,
+    "variants": [
+      {
+        "path": "thumbs/book-award-2022-557086e2d6-480.webp",
+        "width": 222,
+        "height": 304,
+        "bytes": 8240
+      }
+    ]
+  },
+  "evidence/book-award-2023.png": {
+    "sha256": "6308269b225c4331a3d9a068ddd3ff1671a8da3971ea17f01fa0b7b5bfd55e21",
+    "width": 211,
+    "height": 286,
+    "original_bytes": 52508,
+    "variants": [
+      {
+        "path": "thumbs/book-award-2023-6308269b22-480.webp",
+        "width": 211,
+        "height": 286,
+        "bytes": 7898
+      }
+    ]
+  },
+  "evidence/book-award-2024.png": {
+    "sha256": "6b56bf073cf1a749a2521d15c176014fda04858acb8ead612d0e7ed16defd8b7",
+    "width": 221,
+    "height": 286,
+    "original_bytes": 53427,
+    "variants": [
+      {
+        "path": "thumbs/book-award-2024-6b56bf073c-480.webp",
+        "width": 221,
+        "height": 286,
+        "bytes": 7376
+      }
+    ]
+  },
+  "evidence/evidence-admission-proposal.png": {
+    "sha256": "6df9738f5915f1381f29c16694e4f7f80b1a9af82707ea94d8f0c9e59775e5b3",
+    "width": 1672,
+    "height": 941,
+    "original_bytes": 1768448,
+    "variants": [
+      {
+        "path": "thumbs/evidence-admission-proposal-6df9738f59-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 21298
+      },
+      {
+        "path": "thumbs/evidence-admission-proposal-6df9738f59-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 58718
+      }
+    ]
+  },
+  "evidence/fortinet-associate-expired-redacted.png": {
+    "sha256": "286098078fe2e6265ee2a70310e0376a5e58925201c529044a006b97ee7cd3ee",
+    "width": 1206,
+    "height": 863,
+    "original_bytes": 109953,
+    "variants": [
+      {
+        "path": "thumbs/fortinet-associate-expired-redacted-286098078f-480.webp",
+        "width": 480,
+        "height": 343,
+        "bytes": 14440
+      },
+      {
+        "path": "thumbs/fortinet-associate-expired-redacted-286098078f-960.webp",
+        "width": 960,
+        "height": 687,
+        "bytes": 36952
+      }
+    ]
+  },
+  "evidence/fortinet-fundamentals-expired-redacted.png": {
+    "sha256": "f33f5890b4219e0c68b63a7a77af66c6ddfd6c4a321704f492ad5629c9e25d46",
+    "width": 1221,
+    "height": 865,
+    "original_bytes": 108801,
+    "variants": [
+      {
+        "path": "thumbs/fortinet-fundamentals-expired-redacted-f33f5890b4-480.webp",
+        "width": 480,
+        "height": 340,
+        "bytes": 14762
+      },
+      {
+        "path": "thumbs/fortinet-fundamentals-expired-redacted-f33f5890b4-960.webp",
+        "width": 960,
+        "height": 680,
+        "bytes": 36774
+      }
+    ]
+  },
+  "evidence/iet-autumn-school.png": {
+    "sha256": "7273f8d95f14a00bef2f3fd9783331d89c59269c550852deb31763702d432f76",
+    "width": 667,
+    "height": 965,
+    "original_bytes": 222643,
+    "variants": [
+      {
+        "path": "thumbs/iet-autumn-school-7273f8d95f-480.webp",
+        "width": 480,
+        "height": 694,
+        "bytes": 26104
+      },
+      {
+        "path": "thumbs/iet-autumn-school-7273f8d95f-960.webp",
+        "width": 667,
+        "height": 965,
+        "bytes": 43322
+      }
+    ]
+  },
+  "evidence/iet-iceta-acceptance-2024.png": {
+    "sha256": "5fd2a8a395b8e1bc1a22346ae0dee72896e51af7959016da6e8165ac5f26bf81",
+    "width": 1791,
+    "height": 864,
+    "original_bytes": 206405,
+    "variants": [
+      {
+        "path": "thumbs/iet-iceta-acceptance-2024-5fd2a8a395-480.webp",
+        "width": 480,
+        "height": 232,
+        "bytes": 17886
+      },
+      {
+        "path": "thumbs/iet-iceta-acceptance-2024-5fd2a8a395-960.webp",
+        "width": 960,
+        "height": 463,
+        "bytes": 53786
+      }
+    ]
+  },
+  "evidence/iet-iceta-presentation-2025.png": {
+    "sha256": "490336d9834d8dbf5a9ad57a521691bd960d420f87c80c6761d6661a611d59d5",
+    "width": 1705,
+    "height": 905,
+    "original_bytes": 1008129,
+    "variants": [
+      {
+        "path": "thumbs/iet-iceta-presentation-2025-490336d983-480.webp",
+        "width": 480,
+        "height": 255,
+        "bytes": 23878
+      },
+      {
+        "path": "thumbs/iet-iceta-presentation-2025-490336d983-960.webp",
+        "width": 960,
+        "height": 510,
+        "bytes": 74010
+      }
+    ]
+  },
+  "evidence/itaoi-2025-award.jpg": {
+    "sha256": "5c7319379fe2a6cb6da4d18d4b34c2afd17a79e8629b90d427e25940f30a495a",
+    "width": 642,
+    "height": 450,
+    "original_bytes": 61030,
+    "variants": [
+      {
+        "path": "thumbs/itaoi-2025-award-5c7319379f-480.webp",
+        "width": 480,
+        "height": 336,
+        "bytes": 17534
+      },
+      {
+        "path": "thumbs/itaoi-2025-award-5c7319379f-960.webp",
+        "width": 642,
+        "height": 450,
+        "bytes": 28250
+      }
+    ]
+  },
+  "evidence/itaoi-presentation-2024.png": {
+    "sha256": "d5ba1bd0146e2719b49c0b9614e846e90b70e020339cd00490d7ba00c9fb03a5",
+    "width": 489,
+    "height": 689,
+    "original_bytes": 349905,
+    "variants": [
+      {
+        "path": "thumbs/itaoi-presentation-2024-d5ba1bd014-480.webp",
+        "width": 480,
+        "height": 676,
+        "bytes": 32938
+      },
+      {
+        "path": "thumbs/itaoi-presentation-2024-d5ba1bd014-960.webp",
+        "width": 489,
+        "height": 689,
+        "bytes": 33970
+      }
+    ]
+  },
+  "evidence/kaggle-rank-86-2740.png": {
+    "sha256": "d64f9597b2bfb44bc4b6b04b8abe20b34f8048a41058cb4f555e005257c08010",
+    "width": 730,
+    "height": 458,
+    "original_bytes": 72450,
+    "variants": [
+      {
+        "path": "thumbs/kaggle-rank-86-2740-d64f9597b2-480.webp",
+        "width": 480,
+        "height": 301,
+        "bytes": 9242
+      },
+      {
+        "path": "thumbs/kaggle-rank-86-2740-d64f9597b2-960.webp",
+        "width": 730,
+        "height": 458,
+        "bytes": 15496
+      }
+    ]
+  },
+  "evidence/lgx-audit-results.png": {
+    "sha256": "3b3f69b1a9527180833d808d4bb826b6004e5d5653e0017dc958a0b943084d50",
+    "width": 897,
+    "height": 1209,
+    "original_bytes": 69239,
+    "variants": [
+      {
+        "path": "thumbs/lgx-audit-results-3b3f69b1a9-480.webp",
+        "width": 480,
+        "height": 647,
+        "bytes": 14118
+      },
+      {
+        "path": "thumbs/lgx-audit-results-3b3f69b1a9-960.webp",
+        "width": 897,
+        "height": 1209,
+        "bytes": 27334
+      }
+    ]
+  },
+  "evidence/mlpr-acceptance-2024.png": {
+    "sha256": "7a4eb407e7266fd903b8186e7f9d69e80cecda73ccb7646bdc0e2696cd320d7c",
+    "width": 1728,
+    "height": 1008,
+    "original_bytes": 158732,
+    "variants": [
+      {
+        "path": "thumbs/mlpr-acceptance-2024-7a4eb407e7-480.webp",
+        "width": 480,
+        "height": 280,
+        "bytes": 16364
+      },
+      {
+        "path": "thumbs/mlpr-acceptance-2024-7a4eb407e7-960.webp",
+        "width": 960,
+        "height": 560,
+        "bytes": 44012
+      }
+    ]
+  },
+  "evidence/nycu-honor-certificate.png": {
+    "sha256": "607542f83f61d1c49bd97796b7c4db74cc9f5a3e26969517a051906a4e24f913",
+    "width": 893,
+    "height": 1264,
+    "original_bytes": 584637,
+    "variants": [
+      {
+        "path": "thumbs/nycu-honor-certificate-607542f83f-480.webp",
+        "width": 480,
+        "height": 679,
+        "bytes": 40346
+      },
+      {
+        "path": "thumbs/nycu-honor-certificate-607542f83f-960.webp",
+        "width": 893,
+        "height": 1264,
+        "bytes": 101368
+      }
+    ]
+  },
+  "evidence/research-talk.webp": {
+    "sha256": "13b1502ae442a96440ec8174c2edf311accac4b90f647b488030ef0fd49f6f61",
+    "width": 578,
+    "height": 768,
+    "original_bytes": 31304,
+    "variants": [
+      {
+        "path": "thumbs/research-talk-13b1502ae4-480.webp",
+        "width": 480,
+        "height": 638,
+        "bytes": 22182
+      },
+      {
+        "path": "thumbs/research-talk-13b1502ae4-960.webp",
+        "width": 578,
+        "height": 768,
+        "bytes": 29784
+      }
+    ]
+  },
+  "evidence/tanet-acceptance-2024.png": {
+    "sha256": "ab41837838547624d21fdd9b4e8186cac757f0d667923b9e69bd8bfa0ec1fd2d",
+    "width": 882,
+    "height": 578,
+    "original_bytes": 142059,
+    "variants": [
+      {
+        "path": "thumbs/tanet-acceptance-2024-ab41837838-480.webp",
+        "width": 480,
+        "height": 315,
+        "bytes": 14422
+      },
+      {
+        "path": "thumbs/tanet-acceptance-2024-ab41837838-960.webp",
+        "width": 882,
+        "height": 578,
+        "bytes": 34014
+      }
+    ]
+  },
+  "evidence/toeic-2021-redacted.png": {
+    "sha256": "657e0e12ede6e14effbf01bf28790448dec3d9cf1c8570ae9a72bdb926ad8164",
+    "width": 783,
+    "height": 350,
+    "original_bytes": 182538,
+    "variants": [
+      {
+        "path": "thumbs/toeic-2021-redacted-657e0e12ed-480.webp",
+        "width": 480,
+        "height": 215,
+        "bytes": 10464
+      },
+      {
+        "path": "thumbs/toeic-2021-redacted-657e0e12ed-960.webp",
+        "width": 783,
+        "height": 350,
+        "bytes": 20690
+      }
+    ]
+  },
+  "evidence/twsc2-gps-recycling-2024.png": {
+    "sha256": "6e6ff2cae81758f954f8e6540a036b821a83cbe7409072772b7acdf78d2362f0",
+    "width": 1001,
+    "height": 650,
+    "original_bytes": 704895,
+    "variants": [
+      {
+        "path": "thumbs/twsc2-gps-recycling-2024-6e6ff2cae8-480.webp",
+        "width": 480,
+        "height": 312,
+        "bytes": 16650
+      },
+      {
+        "path": "thumbs/twsc2-gps-recycling-2024-6e6ff2cae8-960.webp",
+        "width": 960,
+        "height": 623,
+        "bytes": 46868
+      }
+    ]
+  },
+  "evidence/twsc2-smart-nutrition-2024.png": {
+    "sha256": "497edd93ba159b5a4cf5cf5eea8de571dfe0df7ba96adaec792917da1f7f103c",
+    "width": 1016,
+    "height": 718,
+    "original_bytes": 1082208,
+    "variants": [
+      {
+        "path": "thumbs/twsc2-smart-nutrition-2024-497edd93ba-480.webp",
+        "width": 480,
+        "height": 339,
+        "bytes": 20376
+      },
+      {
+        "path": "thumbs/twsc2-smart-nutrition-2024-497edd93ba-960.webp",
+        "width": 960,
+        "height": 678,
+        "bytes": 66492
+      }
+    ]
+  },
+  "gps-recycling-dashboard.webp": {
+    "sha256": "4c7ba87b0763f2d326c9ffb3032a99075c8c3ada6ac6308ced774097d9928030",
+    "width": 1200,
+    "height": 675,
+    "original_bytes": 21618,
+    "variants": [
+      {
+        "path": "thumbs/gps-recycling-dashboard-4c7ba87b07-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 6600
+      },
+      {
+        "path": "thumbs/gps-recycling-dashboard-4c7ba87b07-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 14994
+      }
+    ]
+  },
+  "gps-recycling-device.webp": {
+    "sha256": "4104cf4735e4a58328f128b0436246d5c61069ba1a9a4a6ae538a6f33112e1af",
+    "width": 1200,
+    "height": 675,
+    "original_bytes": 21290,
+    "variants": [
+      {
+        "path": "thumbs/gps-recycling-device-4104cf4735-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 6986
+      },
+      {
+        "path": "thumbs/gps-recycling-device-4104cf4735-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 14958
+      }
+    ]
+  },
+  "gps-recycling-poster.webp": {
+    "sha256": "76d250a9de31eb6d822f4ae528feb7bd3d6e579a194b81433ba066f625a14282",
+    "width": 1500,
+    "height": 2125,
+    "original_bytes": 377466,
+    "variants": [
+      {
+        "path": "thumbs/gps-recycling-poster-76d250a9de-480.webp",
+        "width": 480,
+        "height": 680,
+        "bytes": 76902
+      },
+      {
+        "path": "thumbs/gps-recycling-poster-76d250a9de-960.webp",
+        "width": 960,
+        "height": 1360,
+        "bytes": 211640
+      }
+    ]
+  },
+  "graphrag-flow.webp": {
+    "sha256": "d593db44919fb76aaa361235bf75bc60fd96f58d99d991decb7511a37abe6426",
+    "width": 1300,
+    "height": 726,
+    "original_bytes": 120090,
+    "variants": [
+      {
+        "path": "thumbs/graphrag-flow-d593db4491-480.webp",
+        "width": 480,
+        "height": 268,
+        "bytes": 24340
+      },
+      {
+        "path": "thumbs/graphrag-flow-d593db4491-960.webp",
+        "width": 960,
+        "height": 536,
+        "bytes": 65422
+      }
+    ]
+  },
+  "hydroponic-architecture.webp": {
+    "sha256": "3b9132e90c037b9c8e38d610af55efb7646b4aeba82461bfde616bc1ed77cd68",
+    "width": 1300,
+    "height": 849,
+    "original_bytes": 44102,
+    "variants": [
+      {
+        "path": "thumbs/hydroponic-architecture-3b9132e90c-480.webp",
+        "width": 480,
+        "height": 313,
+        "bytes": 10786
+      },
+      {
+        "path": "thumbs/hydroponic-architecture-3b9132e90c-960.webp",
+        "width": 960,
+        "height": 627,
+        "bytes": 24302
+      }
+    ]
+  },
+  "hydroponic-prototype.webp": {
+    "sha256": "e8e90d5343d8b46e31a54c15a48de1cf67776dc6f1ea2dd0f8103eaa5b87b410",
+    "width": 904,
+    "height": 1200,
+    "original_bytes": 99104,
+    "variants": [
+      {
+        "path": "thumbs/hydroponic-prototype-e8e90d5343-480.webp",
+        "width": 480,
+        "height": 637,
+        "bytes": 36522
+      },
+      {
+        "path": "thumbs/hydroponic-prototype-e8e90d5343-960.webp",
+        "width": 904,
+        "height": 1200,
+        "bytes": 87334
+      }
+    ]
+  },
+  "hydroponic-ui.webp": {
+    "sha256": "b358b96095cc73909f425bc08b8e66538cddd12a6504d876bbe73d7b8bfbffdc",
+    "width": 1146,
+    "height": 536,
+    "original_bytes": 33718,
+    "variants": [
+      {
+        "path": "thumbs/hydroponic-ui-b358b96095-480.webp",
+        "width": 480,
+        "height": 225,
+        "bytes": 7246
+      },
+      {
+        "path": "thumbs/hydroponic-ui-b358b96095-960.webp",
+        "width": 960,
+        "height": 449,
+        "bytes": 21082
+      }
+    ]
+  },
+  "jie-xin-taipei-station.webp": {
+    "sha256": "53a497edc1b935ba7fd9f2c241ca6c7889fac37f9c2a8720d694134711b5e3e1",
+    "width": 678,
+    "height": 752,
+    "original_bytes": 98300,
+    "variants": [
+      {
+        "path": "thumbs/jie-xin-taipei-station-53a497edc1-480.webp",
+        "width": 480,
+        "height": 532,
+        "bytes": 46448
+      },
+      {
+        "path": "thumbs/jie-xin-taipei-station-53a497edc1-960.webp",
+        "width": 678,
+        "height": 752,
+        "bytes": 82120
+      }
+    ]
+  },
+  "paper-details/mhtr-author-architecture.png": {
+    "sha256": "b5d86c0ccc37e4374d83ef2637d5452e07ab80723ee066611a480647c764e92c",
+    "width": 2550,
+    "height": 1130,
+    "original_bytes": 388390,
+    "variants": [
+      {
+        "path": "thumbs/mhtr-author-architecture-b5d86c0ccc-480.webp",
+        "width": 480,
+        "height": 213,
+        "bytes": 12614
+      },
+      {
+        "path": "thumbs/mhtr-author-architecture-b5d86c0ccc-960.webp",
+        "width": 960,
+        "height": 425,
+        "bytes": 30788
+      }
+    ]
+  },
+  "paper-results/ocular-table3.png": {
+    "sha256": "d5aafba247c3928ce842fa0139d110f307164f0cacb3a741bcd3f154a9c946d5",
+    "width": 1350,
+    "height": 405,
+    "original_bytes": 66167,
+    "variants": [
+      {
+        "path": "thumbs/ocular-table3-d5aafba247-480.webp",
+        "width": 480,
+        "height": 144,
+        "bytes": 10062
+      },
+      {
+        "path": "thumbs/ocular-table3-d5aafba247-960.webp",
+        "width": 960,
+        "height": 288,
+        "bytes": 24574
+      }
+    ]
+  },
+  "smart-nutrition-agent.webp": {
+    "sha256": "e463ee2d406e24c87826a28787ceaf95cde4f5c11c9912b8d88d12a156bcebae",
+    "width": 1200,
+    "height": 675,
+    "original_bytes": 70308,
+    "variants": [
+      {
+        "path": "thumbs/smart-nutrition-agent-e463ee2d40-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 17218
+      },
+      {
+        "path": "thumbs/smart-nutrition-agent-e463ee2d40-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 44630
+      }
+    ]
+  },
+  "smart-nutrition-demo.webp": {
+    "sha256": "8ed2d771ab2a44e8f75325036ff7e7fa7337b94b33605e4409b1e7ad1219498e",
+    "width": 1200,
+    "height": 675,
+    "original_bytes": 87686,
+    "variants": [
+      {
+        "path": "thumbs/smart-nutrition-demo-8ed2d771ab-480.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 19114
+      },
+      {
+        "path": "thumbs/smart-nutrition-demo-8ed2d771ab-960.webp",
+        "width": 960,
+        "height": 540,
+        "bytes": 55110
+      }
+    ]
+  },
+  "smart-nutrition-poster.webp": {
+    "sha256": "cf9f05c2e87de7901504447084e42263b5bd23004c246bc854232f9670c58c47",
+    "width": 1500,
+    "height": 2124,
+    "original_bytes": 440094,
+    "variants": [
+      {
+        "path": "thumbs/smart-nutrition-poster-cf9f05c2e8-480.webp",
+        "width": 480,
+        "height": 680,
+        "bytes": 83484
+      },
+      {
+        "path": "thumbs/smart-nutrition-poster-cf9f05c2e8-960.webp",
+        "width": 960,
+        "height": 1359,
+        "bytes": 240712
+      }
+    ]
+  },
+  "storytelling-real-ui.png": {
+    "sha256": "3f970e0e307ea69cc3f47322050bbf2e356ae71638469db22e38099dc0a7de9e",
+    "width": 1440,
+    "height": 1100,
+    "original_bytes": 286788,
+    "variants": [
+      {
+        "path": "thumbs/storytelling-real-ui-3f970e0e30-480.webp",
+        "width": 480,
+        "height": 367,
+        "bytes": 11280
+      },
+      {
+        "path": "thumbs/storytelling-real-ui-3f970e0e30-960.webp",
+        "width": 960,
+        "height": 733,
+        "bytes": 37858
+      }
+    ]
+  },
+  "zelpha-robust-accuracy.png": {
+    "sha256": "b2e8bf906b350f39561d9db5c6dfe84a5e2acb5bc660057e58511f548e2e7af3",
+    "width": 2400,
+    "height": 1440,
+    "original_bytes": 199887,
+    "variants": [
+      {
+        "path": "thumbs/zelpha-robust-accuracy-b2e8bf906b-480.webp",
+        "width": 480,
+        "height": 288,
+        "bytes": 8440
+      },
+      {
+        "path": "thumbs/zelpha-robust-accuracy-b2e8bf906b-960.webp",
+        "width": 960,
+        "height": 576,
+        "bytes": 19288
+      }
+    ]
+  }
+}

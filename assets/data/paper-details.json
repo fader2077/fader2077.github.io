@@ -1,0 +1,428 @@
+{
+  "updated": "2026-10-23",
+  "papers": {
+    "pub-1": {
+      "abstract": {
+        "kind": "source-abstract",
+        "text": "This article proposes zoom-equivariant Lipschitz prototype hypothesis (ZELPHA), a unified framework for robust remote sensing (RS) scene classification under scale variations. The method integrates scale-equivariant representation learning with Lipschitz-constrained stability and prototype-based classification to achieve consistent cross-scale feature representations. Theoretical analysis establishes stability properties, while experiments on benchmark datasets demonstrate improved robustness, especially under small-scale conditions. Compared with single-technique approaches, the joint design provides better cross-scale consistency and generalization across varying imaging resolutions. The results indicate that ZELPHA offers an effective and practical solution for handling scale variability in real-world RS applications.",
+        "source_url": "https://ieeexplore.ieee.org/document/11419757/",
+        "source_label": "IEEE Xplore article and original abstract · CC BY 4.0",
+        "checked": "2026-10-22",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Hsin-Hung Cho, Syuan-Hao Li, Jie-Xin Li and Hsin-Te Wu, IEEE J-STARS (2026); abstract reproduced without substantive changes."
+      },
+      "method": "The framework combines scale-equivariant feature extraction, explicit control of feature sensitivity through Lipschitz constraints, and a prototype classifier with margin regularization. Its controlled-scale evaluation checks whether the same image is classified correctly across all prescribed zoom factors; the author repository also supplies backbone-level experiments and raw seed results.",
+      "findings": "The published aggregate analysis and pinned author CSV agree on the overall robust-accuracy improvement. The existing results table retains every backbone, including the near-chance InceptionNeXt configurations and the RepVGG-B2 regression, so the evidence supports an average gain under this protocol rather than improvement for every model.",
+      "limitations": "Evaluation uses controlled, discrete scale changes. The paper identifies continuous-scale modeling and broader dataset validation as future work. Backbone configurations differ in fine-tuning duration and settings, and the portfolio reproduces documented measurements without rerunning training.",
+      "sources": [
+        {
+          "label": "IEEE Xplore article and original abstract · CC BY 4.0",
+          "url": "https://ieeexplore.ieee.org/document/11419757/"
+        },
+        {
+          "label": "Pinned author evaluation report",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/report/Main.md"
+        },
+        {
+          "label": "Pinned experiment CSV",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/results/final_results.csv"
+        }
+      ]
+    },
+    "pub-2": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This contribution concerns an industrial Internet of Things system for maintenance and inspection, with an intelligent human-machine interface intended to help users inspect operational information. The available author record establishes the application area and title; it does not supply a public abstract or a reproducible evaluation.",
+        "source_url": "",
+        "source_label": "Author-supplied résumé: publication title and research scope",
+        "checked": "2026-10-22",
+        "local_source": "resume.docx"
+      },
+      "method": "The supplied record identifies Industrial IoT, intelligent interaction, maintenance and inspection as the system scope. The sensor types, communication architecture, language-model component, decision rules and inspection workflow are not documented in the accessible publication record, so a more detailed implementation description is not asserted.",
+      "findings": "No accessible manuscript or publisher results table was located during this check. The source supports the research topic, while maintenance efficiency, inspection accuracy and operational reliability remain unquantified in the portfolio.",
+      "limitations": "The full abstract, evaluation protocol and final publisher page were unavailable. This editorial summary describes the title-level scope and does not infer hardware details or numerical outcomes from the journal or manuscript title.",
+      "sources": [
+        {
+          "label": "Author-supplied résumé: publication title and research scope",
+          "url": "",
+          "local_source": "resume.docx"
+        }
+      ]
+    },
+    "pub-3": {
+      "abstract": {
+        "kind": "source-abstract",
+        "text": "Early diagnosis of ocular diseases is critical to prevent vision impairment, yet traditional methods rely heavily on specialists' expertise and face resource allocation challenges. This study systematically evaluates the performance of diverse deep learning architectures (including CNNs, Transformers, and lightweight models) for multi-class ocular disease classification. Utilizing public ocular image datasets with transfer learning and data augmentation to address class imbalance, our experiments demonstrate that self-attention-based models achieve superior accuracy for complex conditions (e.g., diabetic retinopathy), while lightweight architectures significantly improve computational efficiency. The findings provide empirical guidelines for clinical decision-support systems and propose optimization strategies for architecture design, contributing to practical AI-driven healthcare solutions.",
+        "source_url": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf",
+        "source_label": "JIC official full text · original abstract, p. 14",
+        "checked": "2026-10-22",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "attribution": "Jie-Xin Li, Syuan-Hao Li and Po Sen Tsou, Journal of Information and Computing (2025), p. 14; original abstract reproduced, line breaks and line-end hyphenation normalized."
+      },
+      "method": "The study compares EfficientNet-B7, MobileNetV3, DenseNet121, GhostNet_100 and EVA-02_large on a ten-class ocular-image task. Transfer learning, image augmentation and class weighting address limited and imbalanced data. The reported image split, input size and training hardware accompany the unchanged published comparison table.",
+      "findings": "The full-text comparison favors EfficientNet-B7 for accuracy, while DenseNet121 and MobileNetV3 have shorter reported epoch times. This table is more specific than the original abstract's broad statement about self-attention models; the original wording is preserved above as a source quotation, while the website interpretation follows Table 3.",
+      "limitations": "The paper's narrative speed-up description does not align cleanly with its printed epoch times. The available evaluation does not establish patient-independent external validation, prospective screening performance or clinical benefit; the abstract's clinical motivation should not be read as such validation.",
+      "sources": [
+        {
+          "label": "JIC official full text · original abstract, p. 14",
+          "url": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf"
+        },
+        {
+          "label": "Publisher record and reuse license",
+          "url": "https://www.itip-submit.com/index.php/JIC/article/view/161"
+        }
+      ]
+    },
+    "pub-4": {
+      "abstract": {
+        "kind": "source-abstract",
+        "text": "This paper proposes building a sustainable development computing system for large organizations based on AI and IoT. The system leverages AI to calculate the carbon emissions caused by large organizations' activities and utilizes IoT devices to monitor and compute environmental coefficients. The system also employs automated devices to achieve net-zero carbon emissions. By integrating weather forecast information from meteorological agencies to understand external environmental conditions, and by consulting a knowledge database to devise appropriate response strategies, the AI system can activate relevant equipment to improve both the organization's living environment and carbon emission processes. The feasibility and practical application of this system will be demonstrated through actual simulations to enhance its viability and effectiveness.",
+        "source_url": "https://api.crossref.org/works/10.4018%2FJOEUC.361716",
+        "source_label": "Publisher-deposited Crossref abstract · CC BY 3.0",
+        "checked": "2026-10-22",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "attribution": "Hsin-Te Wu, Jie-Xin Li and Mu-Yen Chen, JOEUC (2024); publisher-deposited abstract reproduced from Crossref, XML paragraph markup removed."
+      },
+      "method": "The system connects environmental sensing, weather information, an agricultural knowledge layer and automated equipment. The documented hydroponic prototype provides monitoring and natural-language interaction, and the evaluation separates technical-operation, management-decision and system-state questions when comparing LLM plus GraphRAG responses with web-search-supported operation.",
+      "findings": "The existing results section reproduces the published Type A answer-choice tests. Some technical-operation questions show a difference in response preferences. The local author project report describes the same categories and prototype, but those observations do not measure carbon savings, net-zero operation or an educational learning effect.",
+      "limitations": "The formal abstract describes intended sustainability benefits. Its net-zero language is not supported here as a measured outcome. The reported chi-square tests concern answer-option distributions, and an inconsistent Type B significance label prevents a stronger interpretation of that comparison.",
+      "sources": [
+        {
+          "label": "Publisher-deposited Crossref abstract · CC BY 3.0",
+          "url": "https://api.crossref.org/works/10.4018%2FJOEUC.361716"
+        },
+        {
+          "label": "Published article DOI",
+          "url": "https://doi.org/10.4018/JOEUC.361716"
+        },
+        {
+          "label": "Article full-text source used by the prior results audit",
+          "url": "https://www.researchgate.net/publication/386342386_Building_a_Sustainable_Development_Education_System_for_Large_Organizations_Based_on_Artificial_Intelligence_of_Things"
+        },
+        {
+          "label": "Author-supplied hydroponic research report",
+          "url": "",
+          "local_source": "Downloads/專題研究成果.docx"
+        }
+      ]
+    },
+    "pub-5": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This conference contribution examines deep-learning model choices and optimization for ocular disease classification. The author record and paper-award evidence identify the ITAOI work. An accessible conference manuscript was not found, so the website does not substitute the related JIC journal paper's abstract or results for this contribution.",
+        "source_url": "",
+        "source_label": "Author-supplied résumé: publication title and research scope",
+        "checked": "2026-10-22",
+        "local_source": "resume.docx"
+      },
+      "method": "The record supports a comparison-and-optimization study of ocular-image classification architectures. It does not provide the conference dataset, model roster, loss function, data split or training schedule. The related journal comparison offers context for the research line, but is not treated as this paper's experimental protocol.",
+      "findings": "The supplied ITAOI award certificate corroborates the ocular-classification contribution and recognition. It does not supply a conference results table; architecture rankings or improvement figures cannot be independently attached to this record.",
+      "limitations": "The title and award establish the contribution, while its formal abstract and paper-specific numerical findings remain unavailable. Similar subject matter is insufficient to assume that the conference and journal experiments are identical.",
+      "sources": [
+        {
+          "label": "Author-supplied résumé: publication title and research scope",
+          "url": "",
+          "local_source": "resume.docx"
+        },
+        {
+          "label": "ITAOI award evidence",
+          "url": "assets/img/evidence/itaoi-2025-award.jpg"
+        }
+      ]
+    },
+    "pub-6": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This work uses weak supervision to detect watermarked regions without requiring detailed mask annotations, then reconstructs those regions through image inpainting. Its public proceedings abstract describes multiple preprocessed views, model voting and feature-response fusion. The portfolio summarizes that method while keeping unavailable restoration scores unreported.",
+        "source_url": "https://ieeexplore.ieee.org/document/11550015",
+        "source_label": "IEEE Xplore proceedings record and abstract",
+        "checked": "2026-10-22"
+      },
+      "method": "Preprocessing creates several visual representations of each image. Multiple models operate on those views, and an ensemble vote identifies candidate watermark regions. The models' feature-response maps are fused to define the restoration mask, after which an inpainting model reconstructs the affected image content.",
+      "findings": "The accessible abstract describes a complete detection-to-restoration workflow and presents it as a way to reduce annotation work. It provides no PSNR, SSIM, mask-quality table or quantitative baseline comparison, so the claimed visual naturalness is retained only as the authors' qualitative description.",
+      "limitations": "Model identities, datasets, mask-generation thresholds and restoration metrics are not exposed in the accessible abstract. The proceedings record verifies the work, but does not establish robustness to every watermark style or a measured reduction in annotation cost.",
+      "sources": [
+        {
+          "label": "IEEE Xplore proceedings record and abstract",
+          "url": "https://ieeexplore.ieee.org/document/11550015"
+        },
+        {
+          "label": "Proceedings DOI",
+          "url": "https://doi.org/10.1049/icp.2026.1954"
+        }
+      ]
+    },
+    "pub-7": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This conference study concerns relationships among steel-industry electricity-use data and their use in machine learning. The official program matches the title and authors. Because the program contains scheduling metadata rather than the paper, the website describes the application scope without assigning a prediction model or reported accuracy.",
+        "source_url": "https://ncwia.org.tw/resource/datas/NCWIA2025_%E5%A4%A7%E6%9C%83%E8%AD%B0%E7%A8%8B_V5.pdf",
+        "source_label": "NCWIA 2025 official program · paper 89",
+        "checked": "2026-10-22"
+      },
+      "method": "The title identifies data correlation and machine-learning analysis of industrial electricity use. The available program does not specify whether the task is forecasting, classification or explanatory analysis, nor does it identify features, model families, train/test splits or a deployment setting.",
+      "findings": "The official conference program corroborates the contribution and author list. It supplies no predictive errors, energy-savings measurement, statistical correlation coefficients or comparative results that could substantiate an outcome claim.",
+      "limitations": "A program entry is bibliographic evidence rather than an experimental source. Without the manuscript, conclusions about forecasting quality, variable importance or realized electricity savings would exceed the evidence.",
+      "sources": [
+        {
+          "label": "NCWIA 2025 official program · paper 89",
+          "url": "https://ncwia.org.tw/resource/datas/NCWIA2025_%E5%A4%A7%E6%9C%83%E8%AD%B0%E7%A8%8B_V5.pdf"
+        }
+      ]
+    },
+    "pub-8": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This medical-image research line combines global representations with local image detail in a multi-task architecture. The author records associate it with MobileViT and U-Net. A related local research plan explains the intended feature-sharing design, but it does not establish the completed conference paper's numerical performance.",
+        "source_url": "",
+        "source_label": "Author-supplied résumé: publication title and research scope",
+        "checked": "2026-10-22",
+        "local_source": "resume.docx"
+      },
+      "method": "The related author plan places MobileViT-style modules in the downsampling and upsampling paths of a U-Net architecture, with classification and dense image-analysis tasks sharing extracted features. It proposes evaluation on Med++ MNIST; those planning details are contextual evidence, not confirmation of a final conference implementation.",
+      "findings": "No accessible full conference paper or final results table was found. The local plan expresses expected accuracy and efficiency benefits, so these are described as research aims rather than achieved reductions in computation or measured segmentation gains.",
+      "limitations": "The available local document is a research proposal with prospective language. Its proposed dataset, metrics and architecture should not be treated as a completed experiment, and results from the separate VoVNet-OSA paper are not transferred to this entry.",
+      "sources": [
+        {
+          "label": "Author-supplied résumé: publication title and research scope",
+          "url": "",
+          "local_source": "resume.docx"
+        },
+        {
+          "label": "Related author MobileViT/U-Net research plan, pp. 6–8",
+          "url": "",
+          "local_source": "Downloads/中正114成績專題.pdf"
+        }
+      ]
+    },
+    "pub-9": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "VovUnet_Var extends a U-Net with VoVNet one-shot aggregation blocks and a classification head for a multi-task medical-image study. The official proceedings abstract explains its hierarchical feature extraction and upsampling path. The existing numerical table remains attributed to the previously audited author copy rather than to a newly retrieved full publisher paper.",
+        "source_url": "https://ieeexplore.ieee.org/document/10853025",
+        "source_label": "IEEE Xplore proceedings record and abstract",
+        "checked": "2026-10-22"
+      },
+      "method": "DownOsa blocks extract hierarchical features and UpOsa blocks restore spatial resolution. Adaptive average pooling followed by a fully connected layer provides the classification output. The official abstract describes a second dense output branch, while the earlier author-copy audit provides the conditions for the classification comparison shown below.",
+      "findings": "The preserved author-copy comparison shows a classification advantage on most listed subsets, with RetinaMNIST favoring the U-Net comparison. The newly accessible official abstract confirms the architecture but provides no numerical segmentation evaluation or independent uncertainty analysis.",
+      "limitations": "The cached OpenReview PDF currently contains an access-error page, so the prior numerical extraction could not be freshly repeated from that cache. The table is retained unchanged with its original provenance. Segmentation Dice/IoU gains, repeated-seed uncertainty and clinical validity are not established.",
+      "sources": [
+        {
+          "label": "IEEE Xplore proceedings record and abstract",
+          "url": "https://ieeexplore.ieee.org/document/10853025"
+        },
+        {
+          "label": "Official proceedings DOI",
+          "url": "https://doi.org/10.1049/icp.2024.4192"
+        },
+        {
+          "label": "Author-copy URL from the prior results audit · access restricted during recheck",
+          "url": "https://openreview.net/pdf/596fb92d3793e2ebf352b0ac6cfb21c1c240bd4b.pdf"
+        }
+      ]
+    },
+    "pub-10": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This methodological conference paper explores extending data cartography to tree-based learners. The ACM DOI establishes the published title and authors. The author résumé identifies random forests and example-difficulty analysis as the research context, while the inaccessible full text limits what can be said about the exact construction and results.",
+        "source_url": "https://doi.org/10.1145/3698263.3698266",
+        "source_label": "ACM proceedings DOI record",
+        "checked": "2026-10-22"
+      },
+      "method": "The documented scope is to study example-level training behavior or difficulty for tree-based learning, including random forests. The accessible sources do not show the cartography coordinates, ensemble-training procedure, sampling strategy or benchmark protocol, so a neural-network training-dynamics algorithm is not assumed.",
+      "findings": "The publication metadata corroborates a methodological contribution. Neither a numerical accuracy improvement nor a data-selection gain was available from the accessible sources, and no such outcome is added to this entry.",
+      "limitations": "The ACM page and full text were blocked during this recheck, and the local related description is incomplete. An MLPR acceptance notice uses an alternate title; without an explicit version bridge it is not linked as an exact-title supporting material.",
+      "sources": [
+        {
+          "label": "ACM proceedings DOI record",
+          "url": "https://doi.org/10.1145/3698263.3698266"
+        },
+        {
+          "label": "Author-supplied résumé: publication title and research scope",
+          "url": "",
+          "local_source": "resume.docx"
+        }
+      ]
+    },
+    "pub-11": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This hydroponic-management contribution connects natural-language problem solving with farm monitoring and physical control. The author report describes agricultural retrieval, sensor-state queries and operational instructions in a working prototype. Its question-type comparison motivates a system that can combine domain knowledge with current environmental information.",
+        "source_url": "",
+        "source_label": "Author-supplied hydroponic research report",
+        "checked": "2026-10-22",
+        "local_source": "Downloads/專題研究成果.docx"
+      },
+      "method": "An LLM-based interface retrieves agricultural knowledge and consults farm data before responding to requests. The documented system joins sensors, actuators, environmental records and a knowledge database. Its evaluation separates technical operation, management decisions and system-state queries to compare LLM plus GraphRAG interaction with online information search.",
+      "findings": "The local report documents a physical hydroponic prototype, continuous monitoring and example natural-language interactions. Some technical-operation questions show response-preference differences; the report does not isolate a measured crop-yield improvement or establish that every question type benefits equally.",
+      "limitations": "The local report supports the project and research direction, while the exact TANET paper text is unavailable. The observed answer-choice differences should not be interpreted as a direct accuracy effect size, proof of long-term farm reliability or measured agricultural resource savings.",
+      "sources": [
+        {
+          "label": "Author-supplied hydroponic research report",
+          "url": "",
+          "local_source": "Downloads/專題研究成果.docx"
+        },
+        {
+          "label": "TANET presentation acceptance evidence",
+          "url": "assets/img/evidence/tanet-acceptance-2024.png"
+        }
+      ]
+    },
+    "pub-12": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This agricultural expert system organizes crop knowledge as a graph and explores language models for natural-language management of a hydroponic environment. The author poster documents its physical platform, sensing and domain-knowledge structure. The title names PEFT, but the available poster text does not disclose a reproducible fine-tuning comparison.",
+        "source_url": "assets/img/hydroponic-architecture.webp",
+        "source_label": "Author-supplied ITAOI agricultural expert-system poster",
+        "checked": "2026-10-22",
+        "local_source": ".sources/hydroponic-poster.pptx"
+      },
+      "method": "The poster uses crop-growth stages as graph nodes linked to nutrient needs, disease-management knowledge, climate conditions and cultivation practices. A Raspberry Pi platform collects environmental information, with pH sensing and camera monitoring. Gemma, OLMo and Mixtral are identified as candidate language models for the agricultural interface.",
+      "findings": "The poster documents system architecture, the experimental platform and an agricultural interaction concept. It does not provide a quantitative comparison among the named models, retrieval strategies or parameter-efficient tuning configurations.",
+      "limitations": "PEFT settings, training data, baseline questions and numerical model comparisons are absent from the available poster text. Its claims about improved farm productivity and labor reduction describe intended application benefits rather than independently measured outcomes.",
+      "sources": [
+        {
+          "label": "Author-supplied ITAOI agricultural expert-system poster",
+          "url": "assets/img/hydroponic-architecture.webp",
+          "local_source": ".sources/hydroponic-poster.pptx"
+        }
+      ]
+    },
+    "pub-13": {
+      "abstract": {
+        "kind": "source-abstract",
+        "text": "As global health consciousness continues to rise, there is an increasing focus on the scientific and precise intake of nutrients. In response to this demand, this study developed an innovative nutrition management system that utilizes YOLOv5 image recognition capabilities to rapidly and accurately identify food and its nutritional components, and to visualize these data for users. Moreover, this research developed a specialized language model agent capable of analyzing users' dietary habits and providing customized nutritional advice based on their nutritional needs, thereby further optimizing nutrition management. The experimental results of this study demonstrate that this system provides an innovative method of nutrition management, enabling users to comprehensively understand and control their dietary health, significantly enhancing their control and understanding of their own dietary nutrition health.",
+        "source_url": "assets/img/smart-nutrition-poster.webp",
+        "source_label": "Author-supplied TWSC2 smart-nutrition poster",
+        "checked": "2026-10-22",
+        "local_source": "Author-supplied TWSC2 2024 poster, reproduced in portfolio assets",
+        "attribution": "Jie-Xin Li, TWSC2 2024 smart-nutrition poster; English abstract transcribed from the author-supplied poster, line breaks normalized."
+      },
+      "method": "The poster connects YOLOv5 food detection with SQLite nutrition records, Streamlit visualizations and a Llama 2 agent built with LangChain. The interface supports queries over dated dietary records, and illustrated outputs combine food labels, nutrient summaries and conversational responses.",
+      "findings": "The poster demonstrates an integrated food-recognition, record-querying and visualization workflow through interface examples. It does not report a controlled change in dietary behavior, health outcomes or nutrition knowledge, so the original abstract's benefit language remains an author claim rather than a measured clinical effect.",
+      "limitations": "Food-detection scores, portion-size error, nutrient-estimation error and a user-study protocol are not supplied. Moving computation to a Raspberry Pi is described as future work in the poster, so an evaluated edge deployment is not claimed.",
+      "sources": [
+        {
+          "label": "Author-supplied TWSC2 smart-nutrition poster",
+          "url": "assets/img/smart-nutrition-poster.webp"
+        }
+      ]
+    },
+    "pub-14": {
+      "abstract": {
+        "kind": "source-abstract",
+        "text": "As the demand for environmental protection and industrial automation grows, smart recycling machines are evolving to meet modern needs for environmental awareness and efficiency. This study proposes a lightweight, GPS-aided recycling analysis system based on green computing to reduce costs and enhance environmental awareness. The system includes carbon emissions calculation and visualization to evaluate and analyze regional recycling conditions. This data will help develop more effective recycling strategies and reduce carbon footprints. The lightweight design ensures high performance and low power consumption, adhering to green computing principles. By implementing bottle and can classification, data storage, and public carbon emissions analysis through edge computing, this research offers a cost-effective, open solution for smart recycling. The goal is to enhance system intelligence and applicability, promoting environmental awareness.",
+        "source_url": "assets/img/gps-recycling-poster.webp",
+        "source_label": "Author-supplied TWSC2 GPS-recycling poster",
+        "checked": "2026-10-22",
+        "local_source": "Author-supplied TWSC2 2024 poster, reproduced in portfolio assets",
+        "attribution": "Yi-Jui Huang, Syuan-Hao Li and Jie-Xin Li, TWSC2 2024 GPS-recycling poster; English abstract transcribed from the author-supplied poster, line breaks normalized."
+      },
+      "method": "A ResNet18 classifier runs on a Raspberry Pi and associates detected recyclable items with GPS coordinates. Socket messaging transfers events to a central SQLite store. Streamlit and Matplotlib display maps, collection counts and calculated carbon-impact indicators, while a printed device houses the edge components.",
+      "findings": "The poster shows the device concept and a functioning data-display example that combines position and recycling activity. Its carbon chart represents calculated system outputs; the material does not provide independently validated emissions reductions or a measured power-consumption benchmark.",
+      "limitations": "The original abstract's claims about performance, energy use and reduced carbon footprints are not accompanied by controlled measurements. Classification accuracy, GPS error, communications reliability and deployment-scale testing remain unquantified in the available poster.",
+      "sources": [
+        {
+          "label": "Author-supplied TWSC2 GPS-recycling poster",
+          "url": "assets/img/gps-recycling-poster.webp"
+        }
+      ]
+    },
+    "pub-15": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This bottle-and-can sorting prototype combines image classification, a printed mechanism and an inspectable collection dashboard. The author poster connects ResNet18 recognition to Raspberry Pi and IoT control, stores events in SQLite and visualizes collection activity through Streamlit. Its contribution is an integrated device-to-data workflow.",
+        "source_url": "assets/img/bottle-sorter-poster.webp",
+        "source_label": "Author-supplied AI Forum bottle-sorting poster",
+        "checked": "2026-10-22"
+      },
+      "method": "The poster divides the work into image preparation, model training, device design, recognition-and-device integration and data visualization. The validation-selected ResNet18 model supports classification, an Autodesk-designed printed structure provides the physical sorter, and SQLite plus Streamlit tracks daily and monthly bottle and can counts.",
+      "findings": "The poster includes CAD and device photographs together with collection charts, documenting that the classification and visualization workflow was assembled. It provides no confusion matrix, throughput test or deployment-scale accuracy result, so the prototype evidence supports integration rather than a quantified performance advantage.",
+      "limitations": "Dataset descriptions in the poster text and table require care, and no new dataset total is inferred. Mechanical reliability, sorting accuracy, energy use and cost savings are not validated by the available charts or device photographs.",
+      "sources": [
+        {
+          "label": "Author-supplied AI Forum bottle-sorting poster",
+          "url": "assets/img/bottle-sorter-poster.webp"
+        }
+      ]
+    },
+    "pub-16": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This manuscript concerns EEG monitoring under limited compute and degraded signal conditions. Its recorded scope combines physics-informed learning, self-supervision and a lightweight edge-intelligence design. The available material is a title and author record, so the website does not assign a dataset, architecture or numerical robustness result.",
+        "source_url": "",
+        "source_label": "Author-supplied résumé: publication title and research scope",
+        "checked": "2026-10-22",
+        "local_source": "resume.docx"
+      },
+      "method": "The title identifies three intended elements: physical constraints or priors, self-supervised representation learning and computation suitable for edge use. The accessible record does not specify the EEG task, physiological constraints, corruption model, hardware target, training objective or evaluation split.",
+      "findings": "No public manuscript, formal abstract or experiment table was available for this check. Signal resilience and resource efficiency are the research questions expressed by the title, rather than quantified conclusions in the accessible evidence.",
+      "limitations": "Specific EEG findings cannot be verified without the manuscript and protocol. The portfolio therefore avoids inferring seizure-detection performance, clinical monitoring validity, latency or power savings from the general research scope.",
+      "sources": [
+        {
+          "label": "Author-supplied résumé: publication title and research scope",
+          "url": "",
+          "local_source": "resume.docx"
+        }
+      ]
+    },
+    "pub-17": {
+      "abstract": {
+        "kind": "editorial-summary",
+        "text": "This manuscript studies a generative-AI system for creating early-childhood educational material and examining its effectiveness. The author record identifies both production and evaluation as its scope. A public abstract, classroom protocol and results were not available, so the website keeps its description at the documented topic level.",
+        "source_url": "",
+        "source_label": "Author-supplied résumé: publication title and research scope",
+        "checked": "2026-10-22",
+        "local_source": "resume.docx"
+      },
+      "method": "The record supports a system that creates educational content and includes an effectiveness-analysis component. It does not identify the generation model, source curriculum, age range, educator review process, comparison condition or assessment instrument, so those implementation and study details are not inferred.",
+      "findings": "The supplied record corroborates the manuscript topic. It does not expose learning scores, engagement measures, educator ratings or a controlled study from which an educational benefit could be stated.",
+      "limitations": "Without the manuscript and evaluation protocol, generated-material quality and learning effectiveness cannot be assessed. Other portfolio course-generation projects are not linked to this manuscript because their content and target setting do not establish the same work.",
+      "sources": [
+        {
+          "label": "Author-supplied résumé: publication title and research scope",
+          "url": "",
+          "local_source": "resume.docx"
+        }
+      ]
+    },
+    "pub-18": {
+      "abstract": {
+        "kind": "source-abstract",
+        "text": "Traffic flow exhibits sensor- and horizon-specific spatio-temporal patterns, causing a single forecasting model to make recurring errors at particular nodes and longer horizons. MHTR-DGWN addresses this issue with a delay-aware Graph WaveNet backbone that uses raw flow, first-order traffic increments, and local road-graph features. It constructs four interpretable candidates: the neural forecast, the latest observation, and the corresponding values from the previous day and week. A lightweight router learns node- and horizon-specific combination weights on a held-out calibration split and is frozen during testing. On PEMS08, which contains 170 sensors sampled every five minutes, the model uses the previous 12 steps to predict the next 12 steps. Across seeds 42, 43, and 44, MHTR-DGWN achieves a 60-minute MAE of 14.49±0.03 versus 16.69±0.06 for DC-DGWN; peak-hour MAE decreases from 21.96 to 18.19, while high-demand F1 increases from 0.702 to 0.741. Ablation results show that the previous-week candidate provides most of the non-neural correction, whereas the daily candidate contributes little. The full router adds only 8,160 trainable parameters, indicating that node-horizon temporal routing can improve multi-step traffic forecasting without introducing another large expert model.",
+        "source_url": "",
+        "source_label": "Author-supplied English manuscript abstract · three-author version",
+        "checked": "2026-10-22",
+        "local_source": "Downloads/MHTR-DGWN_TANET2026_English_Abstract_3Authors.docx",
+        "attribution": "Jie-Xin Li, Jun-Yi Li and Yu-Tsun Hsiao; original English abstract from the author-supplied three-author document. This local source is not hosted on the website."
+      },
+      "method": "A delay-aware Graph WaveNet processes raw flow, increments and local road features. A compact calibration layer learns separate weights for each node and horizon over neural, persistence, previous-day and previous-week candidates. The router is fitted on held-out calibration data and frozen before the test split; it is not an input-dependent gating network.",
+      "findings": "The local three-author abstract reports improved forecasting and peak-demand metrics on PEMS08, and the local manuscript's candidate-removal analysis attributes much of the correction to the previous-week candidate. These remain author manuscript results; the public baseline chart is a distinct experiment and is not used as corroboration of the routed model.",
+      "limitations": "The source file identifies a TANET abstract version, while the portfolio's submission record names IET-ICETA; version/venue identity was not resolved in this task. Evaluation is limited to the supplied PEMS08 record, with Taiwan traffic validation and real missing-sensor conditions left for future work.",
+      "sources": [
+        {
+          "label": "Author-supplied English manuscript abstract · three-author version",
+          "url": "",
+          "local_source": "Downloads/MHTR-DGWN_TANET2026_English_Abstract_3Authors.docx"
+        },
+        {
+          "label": "Author-supplied method and evaluation manuscript",
+          "url": "",
+          "local_source": "ICETA2026_MHTR_DGWN_Delivery_20260917/main_mhtr_with_router_fig.tex"
+        }
+      ],
+      "figures": [
+        {
+          "image": "paper-details/mhtr-author-architecture.png",
+          "alt": "MHTR-DGWN architecture: graph forecasting and a node-horizon router over forecast, last, day and week candidates.",
+          "caption": "Architecture from the author-provided poster draft. The node-horizon router combines four candidates; this illustration is not a published experimental result.",
+          "source_label": "Author-provided TANET 2026 poster, three-author version, Paper 2026-P-0141.",
+          "local_source": "MHTR_DGWN_TANET2026_Poster_v3_official_compliant.pptx, slide 1, ppt/media/image1.png"
+        }
+      ]
+    }
+  }
+}

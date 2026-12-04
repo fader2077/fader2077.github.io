@@ -1,0 +1,347 @@
+{
+  "graph-hero.webp": {
+    "source": "GraphRAG_Technical_Blueprint.pptx, image1",
+    "drive": "1ACMj3ctkaTgrHzbwfqfKYEMHZukPYdgE",
+    "treatment": "Crop of a conceptual graph diagram; not the latest thesis architecture"
+  },
+  "graphrag-flow.webp": {
+    "source": "GraphRAG_Technical_Blueprint.pptx, image7",
+    "drive": "1ACMj3ctkaTgrHzbwfqfKYEMHZukPYdgE",
+    "treatment": "Technical-note indexing diagram"
+  },
+  "hydroponic-ui.webp": {
+    "source": "離島海報.pptx, image4",
+    "drive": "1cvkpSbtbqbzKrqM7E7k1jOtrFt9QgitD",
+    "treatment": "Actual agriculture-assistant web interface"
+  },
+  "hydroponic-architecture.webp": {
+    "source": "離島海報.pptx, image2",
+    "drive": "1cvkpSbtbqbzKrqM7E7k1jOtrFt9QgitD",
+    "treatment": "Original system architecture figure"
+  },
+  "nycu-award.webp": {
+    "source": "Local student-award supporting document, image19",
+    "treatment": "Excerpt excludes student ID and signatures"
+  },
+  "itaoi-award.webp": {
+    "source": "Local student-award supporting document, image20",
+    "treatment": "Award excerpt excludes signatures"
+  },
+  "storytelling.svg": {
+    "source": "resume.tex, Scientific Storytelling / AIMOOC entries",
+    "treatment": "New schematic; not a UI screenshot"
+  },
+  "microgrid.svg": {
+    "source": "resume.tex, Smart Microgrid entry",
+    "treatment": "New schematic; no fabricated metrics"
+  },
+  "traffic.svg": {
+    "source": "resume.tex, MHTR-DGWN entry",
+    "treatment": "New schematic; no fabricated result curve"
+  },
+  "zelpha-robust-accuracy.png": {
+    "source": "fader2077/Zelpha, docs/results/robust_acc_bar_by_backbone.png",
+    "treatment": "Copied from the checked-out public repository; plotted result retained"
+  },
+  "zelpha-scale-consistency.png": {
+    "source": "fader2077/Zelpha, docs/imgs/convnext_atto_ols.a2_in1k/scale_consistency_2.png",
+    "treatment": "Copied from the checked-out public repository; figure retained"
+  },
+  "storytelling-real-ui.png": {
+    "source": "Local run of fader2077/Agentic-Automating-Scientific-Storytelling-into-Presentation-Videos at localhost:8008",
+    "treatment": "Headless screenshot of the actual Control Room UI"
+  },
+  "aimooc-real-ui.png": {
+    "source": "Local run of fader2077/AIMOOC at localhost:8008/aimooc",
+    "treatment": "Headless screenshot of the actual multi-source course builder UI"
+  },
+  "microgrid-data-trace.svg": {
+    "source": "fader2077/Smart-Microgrid-System.../smart_city_energy_dataset.csv",
+    "treatment": "Deterministic SVG trace from the repository CSV; last 480 records and the repo anomaly rule"
+  },
+  "traffic-baseline-results.svg": {
+    "source": "fader2077/Delay_aware_traffic_forecasting/results/pems08_baselines.json",
+    "treatment": "Deterministic SVG chart from the checked-out baseline result JSON"
+  },
+  "nycu-honor-certificate.png": {
+    "source": "Gmail: official NYCU 114-1 Excellent Student Award certificate PDF",
+    "treatment": "Rendered locally and redacted to cover student ID before portfolio use"
+  },
+  "evidence/nycu-honor-certificate.png": {
+    "source": "Official NYCU 114-1 excellent-student award PDF supplied through Gmail",
+    "treatment": "Rendered excerpt; student identifier covered; source email and PDF remain outside this workspace."
+  },
+  "evidence/itaoi-2025-award.jpg": {
+    "source": "????????.docx, image2.jpeg",
+    "treatment": "Award certificate image copied as a local preview asset."
+  },
+  "evidence/app-competition-2024.jpg": {
+    "source": "????????.docx, image3.jpeg",
+    "treatment": "Certificate shows Special Excellence, Best Programming, and Best UI awards."
+  },
+  "evidence/twsc2-gps-recycling-2024.png": {
+    "source": "????????.docx, image11.png",
+    "treatment": "Poster presentation certificate; no account or student identifiers."
+  },
+  "evidence/twsc2-smart-nutrition-2024.png": {
+    "source": "????????.docx, image12.png",
+    "treatment": "Poster presentation certificate."
+  },
+  "evidence/ai-forum-2024.png": {
+    "source": "????????.docx, image13.png",
+    "treatment": "Presentation certificate."
+  },
+  "evidence/itaoi-presentation-2024.png": {
+    "source": "????????.docx, image15.png",
+    "treatment": "Presentation certificate for the agriculture expert-system paper."
+  },
+  "evidence/iet-iceta-acceptance-2024.png": {
+    "source": "????????.docx, image9.png",
+    "treatment": "Acceptance email excerpt; sender/recipient header covered."
+  },
+  "evidence/mlpr-acceptance-2024.png": {
+    "source": "????????.docx, image10.png",
+    "treatment": "Acceptance email excerpt; private mail header and recipient addresses covered."
+  },
+  "evidence/tanet-acceptance-2024.png": {
+    "source": "????????.docx, image14.png",
+    "treatment": "Acceptance email excerpt; mail header covered."
+  },
+  "evidence/book-award-2022.png": {
+    "source": "??114????.pdf, page 23",
+    "treatment": "Cropped from the Book Award section; rank certificates and identifiers excluded."
+  },
+  "evidence/book-award-2023.png": {
+    "source": "??114????.pdf, page 23",
+    "treatment": "Cropped Book Award certificate."
+  },
+  "evidence/book-award-2024.png": {
+    "source": "??114????.pdf, page 23",
+    "treatment": "Cropped Book Award certificate."
+  },
+  "evidence/kaggle-rank-86-2740.png": {
+    "source": "??114????.pdf, page 27",
+    "treatment": "Cropped leaderboard only; adjacent certificates and student identifier excluded."
+  },
+  "evidence/toeic-2021-redacted.png": {
+    "source": "????????.docx, image16.png",
+    "treatment": "Cropped score panel; portrait, birth date, registration number, and address covered. Caption dates score to 2021."
+  },
+  "evidence/fortinet-associate-expired-redacted.png": {
+    "source": "????????.docx, image17.png",
+    "treatment": "Validation number and QR code covered; page caption states expired 2025-11-04."
+  },
+  "evidence/fortinet-fundamentals-expired-redacted.png": {
+    "source": "????????.docx, image18.png",
+    "treatment": "Validation number and QR code covered; page caption states expired 2025-11-04."
+  },
+  "evidence/iet-autumn-school.png": {
+    "source": "??114????.pdf, page 30",
+    "treatment": "Cropped IET Autumn School certificate; adjacent packet pages excluded."
+  },
+  "evidence/research-talk.webp": {
+    "source": "User-provided IMG_20241029_012601_463.webp",
+    "treatment": "Research presentation photo used in the homepage visual reel."
+  },
+  "evidence/evidence-admission-proposal.png": {
+    "source": "User-provided paperbanana-diagram.png",
+    "treatment": "Research design concept; watermark retained and captioned as a proposal, not a verified implementation."
+  },
+  "evidence/animal-rag-ui.png": {
+    "source": "fader2077/animal_disease_assistant public repository, locally served frontend",
+    "treatment": "Static UI screenshot; RAG, API, Ollama, vector-store, and voice services were not started."
+  },
+  "evidence/iet-iceta-presentation-2025.png": {
+    "source": "User's Gmail attachment ICETA2025_paper_59.pdf",
+    "treatment": "Cropped to the presentation certificate title, paper ID, authors, paper title, and presentation statement; chair signatures and lower organizer row excluded."
+  },
+  "evidence/lgx-audit-results.png": {
+    "source": "fader2077/abs_detect public repository, docs/paper/figure1_lgx_audit_compact.png",
+    "treatment": "Copied repository figure; AUROC and cleanup claims are limited to the figure/repo experiment setting."
+  },
+  "jie-xin-taipei-station.webp": {
+    "source": "User-provided travel photo attached in the conversation.",
+    "treatment": "Metadata stripped and converted to optimized WebP; image content and framing preserved.",
+    "usage": "Field-notes carousel and real-life photograph."
+  },
+  "interface-icons": {
+    "source": "Site-authored category SVGs plus Lucide (BookOpen and Mail) and Simple Icons (GitHub).",
+    "treatment": "Inline decorative SVG paths with visible adjacent text. Third-party license texts are in docs/third-party/.",
+    "usage": "Project cards, About profile links, and shared footer."
+  },
+  "hydroponic-prototype.webp": {
+    "source": "Physical prototype photograph extracted from user-provided 專題研究成果.docx (word/media/image6.jpeg).",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "hydroponic-controller.webp": {
+    "source": "Sensor and controller close-up extracted from user-provided 專題研究成果.docx (word/media/image7.jpeg).",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "bottle-sorter-device.webp": {
+    "source": "Device photo/CAD excerpt cropped from user-provided 備審資料交大 (1) (自動儲存).docx, image2.png AI Forum poster.",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "bottle-sorter-poster.webp": {
+    "source": "Full AI Forum 2024 bottle-sorter poster extracted from the same DOCX.",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "gps-recycling-dashboard.webp": {
+    "source": "Map and charts excerpt cropped from TWSC2 2024 GPS recycling poster in the same DOCX.",
+    "treatment": "Cropped to the poster figure containing GPS map and analysis charts, padded to 16:9, and converted to WebP.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "gps-recycling-device.webp": {
+    "source": "3D-printed device excerpt cropped from the same GPS recycling poster.",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "gps-recycling-poster.webp": {
+    "source": "Full TWSC2 2024 GPS recycling poster extracted from the same DOCX.",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "smart-nutrition-demo.webp": {
+    "source": "Food detection and assistant excerpt cropped from TWSC2 2024 smart nutrition poster in the same DOCX.",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "smart-nutrition-agent.webp": {
+    "source": "Nutrition agent excerpt cropped from the same smart nutrition poster.",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "smart-nutrition-poster.webp": {
+    "source": "Full TWSC2 2024 smart nutrition poster extracted from the same DOCX.",
+    "treatment": "Converted to optimized WebP; full posters retained separately for detail view.",
+    "usage": "Project cards, rotating evidence images, and detail dialogs."
+  },
+  "jie-xin-portrait.webp": {
+    "source": "User-provided 備審資料交大 (1) (自動儲存).docx, embedded word/media/image1.jpg portrait photograph.",
+    "treatment": "Cropped to a square headshot, metadata stripped, and optimized as WebP.",
+    "usage": "Circular About-page profile portrait."
+  },
+  "evidence/assistant-avatar-v4.webp": {
+    "source": "New AI-generated original assistant portrait. The user-supplied fan-art was considered for mood only; it was not passed as an image input to generation.",
+    "treatment": "Original celestial-archivist character with short midnight-blue hair, silver streak, amber eyes, high-collar scholar jacket, and star-map/prism accessories; optimized to 800 px WebP. Distinct from the reference character in silhouette, costume, face, and accessories.",
+    "usage": "Archived local candidate; current pages use assistant-avatar-v5-hatless.webp."
+  },
+  "evidence/assistant-avatar-v3.webp": {
+    "source": "Earlier AI-generated original assistant portrait.",
+    "treatment": "Short deep-teal hair, amber eyes, mint earpiece, and research-themed clothing; optimized as 800 px WebP.",
+    "usage": "Archived local candidate; current pages use assistant-avatar-v5-hatless.webp."
+  },
+  "pixel-weaver/spritesheet.webp": {
+    "source": "User-provided C:/Users/user/.codex/pets/pixel-weaver-chibi-v2/spritesheet.webp and pet.json (Pixel Weaver Q).",
+    "treatment": "Copied the 1536×2288 transparent 8-column × 11-row WebP sprite sheet without altering frames. Animated locally with canvas; no Cubism rig or Live2D model is implied.",
+    "usage": "Optional Pixel Weaver Q sprite companion; the model-based mode was removed on 2026-10-21."
+  },
+  "evidence/assistant-avatar-v5-hatless.webp": {
+    "source": "User-attached illustration in chat; edited with built-in imagegen on 2026-10-15.",
+    "usage": "Current assistant launcher and research guide panel avatar.",
+    "modifications": "Removed witch hat and its attached ornaments; reconstructed crown hair and background; preserved character face, pose, outfit and purple palette. Encoded as WebP.",
+    "prompt": "Remove only the hat and attached hat decorations; reconstruct matching silver-lavender hair and violet background. Preserve the same face, eyes, expression, hand-on-cheek pose, earrings, outfit and square composition.",
+    "originalGeneratedFile": "C:/Users/user/.codex/generated_images/01a1343f-2d24-7580-8789-23551dc15c03/exec-b1ce07f1-ef07-48ff-af16-baaa2e3d5e95.png"
+  },
+  "paper-results/ocular-table3.png": {
+    "source": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf",
+    "locator": "Printed p.20, Table 3",
+    "treatment": "Rendered a cropped table excerpt at 3× resolution; the numeric table is unchanged. Author/publication attribution is shown in the caption.",
+    "license": "CC BY-NC 4.0, per publisher article page",
+    "usage": "Original evidence for the accessible ocular-results table; displayed in the publication research note."
+  },
+  "assets/img/shares/pub-*.png": {
+    "source": "Canonical assets/data/portfolio.json records and their existing source figures; assets/img/jie-xin-portrait.webp is the labeled fallback.",
+    "treatment": "18 deterministic code-native 1200 x 630 covers, prepared by build_share_cards.py and rasterized with local Chrome via render_share_cards.mjs. No AI generation or fabricated experimental imagery. Original source images are not edited.",
+    "checked": "2026-10-21"
+  },
+  "paper-details/mhtr-author-architecture.png": {
+    "source": "Author-provided MHTR_DGWN_TANET2026_Poster_v3_official_compliant.pptx, slide 1, ppt/media/image1.png; exact title, three authors and paper ID matched.",
+    "treatment": "Original embedded PNG extracted byte-for-byte. Architecture only; no poster contact information is served. Its qualitative four-candidate design matches the author-supplied abstract. Other poster graphs were excluded because their 60-minute value does not match that version’s summary.",
+    "checked": "2026-10-23"
+  },
+  "assets/vendor/three/three.module.mjs": {
+    "source": "https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.min.js",
+    "license": "MIT",
+    "retrieved": "2026-10-23",
+    "mediaType": "text/javascript",
+    "size": 392831,
+    "sha256": "6a238d5d0c711f1f008488aff06a2ab9ab478959842044d243e89c316f6a5fc2",
+    "usage": "Local Research Evidence Atlas runtime"
+  },
+  "assets/vendor/three/LICENSE": {
+    "source": "https://cdn.jsdelivr.net/npm/three@0.186.0/LICENSE",
+    "license": "MIT",
+    "retrieved": "2026-10-23",
+    "mediaType": "text/plain",
+    "size": 1081,
+    "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "usage": "Local Research Evidence Atlas runtime"
+  },
+  "assets/img/atlas/aux-publication.webp": {
+    "source": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/65d841-file-text/dynamic/200/color.webp",
+    "license": "CC0-1.0",
+    "retrieved": "2026-10-23",
+    "mediaType": "image/webp",
+    "size": 7492,
+    "sha256": "44ddc9bd59613090007d21219ca5a15d72e637bd68f2957401ee29444e59b600",
+    "usage": "Research Evidence Atlas auxiliary asset"
+  },
+  "assets/img/atlas/aux-project.webp": {
+    "source": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/56180e-lab/dynamic/200/color.webp",
+    "license": "CC0-1.0",
+    "retrieved": "2026-10-23",
+    "mediaType": "image/webp",
+    "size": 6844,
+    "sha256": "b82ef15ec2cc1b0fefb39064647aad0f8347f8752c9e7c7faaeceb69941a1b4b",
+    "usage": "Research Evidence Atlas auxiliary asset"
+  },
+  "assets/img/atlas/aux-result.webp": {
+    "source": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4a4275-chart/dynamic/200/color.webp",
+    "license": "CC0-1.0",
+    "retrieved": "2026-10-23",
+    "mediaType": "image/webp",
+    "size": 7736,
+    "sha256": "e10fa9633c1b96641f57db06ccdd50267e982fcbf6ae363f68481d4b5b94dee1",
+    "usage": "Research Evidence Atlas auxiliary asset"
+  },
+  "assets/img/atlas/aux-code.webp": {
+    "source": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ff5be0-tools/dynamic/200/color.webp",
+    "license": "CC0-1.0",
+    "retrieved": "2026-10-23",
+    "mediaType": "image/webp",
+    "size": 8050,
+    "sha256": "9bc4a531c0d9019deade968486cfddc52a201205c60e1a1146b5a6218f905b61",
+    "usage": "Research Evidence Atlas auxiliary asset"
+  },
+  "assets/img/atlas/aux-evidence.webp": {
+    "source": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/39121b-medal/dynamic/200/color.webp",
+    "license": "CC0-1.0",
+    "retrieved": "2026-10-23",
+    "mediaType": "image/webp",
+    "size": 10212,
+    "sha256": "b4665ea8df0ecdfb8d2d2cf4a48efed13e3810b69d244575ec2b1ec04f5b0966",
+    "usage": "Research Evidence Atlas auxiliary asset"
+  },
+  "assets/img/atlas/atlas-poster.webp": {
+    "source": "Generated from assets/data/atlas.json and the five locally stored 3dicons V1 CC0 auxiliary renders.",
+    "license": "Site-authored composition; auxiliary icons CC0-1.0",
+    "retrieved": "2026-10-23",
+    "mediaType": "image/webp",
+    "size": 73896,
+    "sha256": "8c3746e492da755575b3af1e92b3d1f33f49fb93fcbded37785a9a120d106e0e",
+    "usage": "No-WebGL and no-JavaScript Research Evidence Atlas poster fallback."
+  },
+  "assets/vendor/three/three.core.js": {
+    "source": "https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.core.min.js",
+    "license": "MIT",
+    "retrieved": "2026-10-23",
+    "mediaType": "text/javascript",
+    "size": 415816,
+    "sha256": "f3556fb8c9aff8fc6f8e090b918ae5d4e6b45152afb93815002d3319d875cdec",
+    "usage": "Local Research Evidence Atlas runtime"
+  }
+}

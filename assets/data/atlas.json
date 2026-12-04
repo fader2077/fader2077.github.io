@@ -1,0 +1,1148 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-10-23",
+  "counts": {
+    "publication": 18,
+    "project": 12,
+    "result": 4,
+    "code": 9,
+    "evidence": 20
+  },
+  "nodes": [
+    {
+      "id": "pub-1",
+      "kind": "publication",
+      "title": "ZELPHA: A Zoom-Equivariant Lipschitz Prototype Framework for Remote Sensing Aerial Scene Classification",
+      "year": "2026",
+      "summary": "A scale-robust aerial-scene classifier designed to keep its predictions stable as remote-sensing images are zoomed in or out.",
+      "url": "paper-zelpha.html",
+      "parentIds": [],
+      "position": {
+        "x": 6.30313,
+        "y": -3.044759,
+        "z": -0.519194
+      }
+    },
+    {
+      "id": "pub-10",
+      "kind": "publication",
+      "title": "A Potential Study on the Application of Data Cartography Techniques to Tree-Based Models: A Methodological Approach",
+      "year": "2024",
+      "summary": "A methodological study of applying data cartography to tree-based machine-learning models.",
+      "url": "paper-tree-model-data-cartography.html",
+      "parentIds": [],
+      "position": {
+        "x": -6.785611,
+        "y": -1.719153,
+        "z": -1.022881
+      }
+    },
+    {
+      "id": "pub-11",
+      "kind": "publication",
+      "title": "Natural Language-Driven Hydroponic Farm Management: Interactive Problem Solving and Control System",
+      "year": "2024",
+      "summary": "A natural-language interface for monitoring and controlling a hydroponic farm, with agricultural question answering.",
+      "url": "paper-natural-language-hydroponics.html",
+      "parentIds": [],
+      "position": {
+        "x": -5.788403,
+        "y": -3.936291,
+        "z": 0.644082
+      }
+    },
+    {
+      "id": "pub-12",
+      "kind": "publication",
+      "title": "A Knowledge Graph- and PEFT-Based Agricultural Expert System",
+      "year": "2024",
+      "summary": "An agricultural question-answering system that combines structured knowledge with parameter-efficient adaptation.",
+      "url": "paper-agricultural-knowledge-graph-peft.html",
+      "parentIds": [],
+      "position": {
+        "x": -4.093029,
+        "y": -5.678654,
+        "z": 0.220916
+      }
+    },
+    {
+      "id": "pub-13",
+      "kind": "publication",
+      "title": "Design and Research of a Smart Nutrition Management System Based on Large Language Models and YOLOv5",
+      "year": "2024",
+      "summary": "A food-recognition and nutrition interface that pairs computer vision with a conversational advice component.",
+      "url": "paper-smart-nutrition-llm-yolo.html",
+      "parentIds": [],
+      "position": {
+        "x": -1.903975,
+        "y": -6.736088,
+        "z": 1.128829
+      }
+    },
+    {
+      "id": "pub-14",
+      "kind": "publication",
+      "title": "Lightweight GPS-Aided Recycling Analysis System in Edge Computing Based on Green Computing",
+      "year": "2024",
+      "summary": "A lightweight edge-computing workflow that records recycling events alongside GPS position for later analysis.",
+      "url": "paper-gps-edge-recycling.html",
+      "parentIds": [],
+      "position": {
+        "x": 0.514726,
+        "y": -6.98105,
+        "z": 0.662454
+      }
+    },
+    {
+      "id": "pub-15",
+      "kind": "publication",
+      "title": "Design of an AI-Assisted Bottle Classification and Visualization System with 3D Printing",
+      "year": "2024",
+      "summary": "A bottle-and-can sorting prototype that links visual recognition to a 3D-printed mechanism and live collection statistics.",
+      "url": "paper-ai-bottle-sorting.html",
+      "parentIds": [],
+      "position": {
+        "x": 2.871344,
+        "y": -6.383994,
+        "z": -0.296936
+      }
+    },
+    {
+      "id": "pub-16",
+      "kind": "publication",
+      "title": "Lightweight Physics-Informed Self-Supervised Edge Intelligence for Resilient EEG Monitoring under Resource and Signal Constraints",
+      "year": "2026",
+      "summary": "An under-review manuscript on resilient EEG monitoring when compute resources and signal quality are constrained.",
+      "url": "paper-resilient-eeg-edge-intelligence.html",
+      "parentIds": [],
+      "position": {
+        "x": 6.964373,
+        "y": -0.70534,
+        "z": 1.030148
+      }
+    },
+    {
+      "id": "pub-17",
+      "kind": "publication",
+      "title": "Development of a Generative AI-Based System for Early Childhood Educational Material Creation and Effectiveness Analysis",
+      "year": "2026",
+      "summary": "An under-review system study on generating early-childhood educational materials with generative AI.",
+      "url": "paper-generative-early-childhood-materials.html",
+      "parentIds": [],
+      "position": {
+        "x": 6.785611,
+        "y": 1.719153,
+        "z": -0.003285
+      }
+    },
+    {
+      "id": "pub-18",
+      "kind": "publication",
+      "title": "MHTR-DGWN: Multi-Hypothesis Temporal Routing with Delay-Aware Graph WaveNet for Traffic Forecasting",
+      "year": "2026",
+      "summary": "A traffic-forecasting manuscript that learns when to trust a neural forecast, the latest reading, or periodic historical values.",
+      "url": "paper-mhtr-dgwn-traffic-forecasting.html",
+      "parentIds": [],
+      "position": {
+        "x": 5.788403,
+        "y": 3.936291,
+        "z": -0.007157
+      }
+    },
+    {
+      "id": "pub-2",
+      "kind": "publication",
+      "title": "Development of an Industrial IoT-Based Intelligent Human-Machine Interaction System for Maintenance and Inspection",
+      "year": "2026",
+      "summary": "An industrial Internet of Things system for maintenance and inspection tasks with a human-machine interface for operational guidance.",
+      "url": "paper-industrial-maintenance-iot.html",
+      "parentIds": [],
+      "position": {
+        "x": 4.093029,
+        "y": 5.678654,
+        "z": -0.584559
+      }
+    },
+    {
+      "id": "pub-3",
+      "kind": "publication",
+      "title": "Application of Deep Learning Neural Network Architectures in Ocular Disease Classification Models",
+      "year": "2025",
+      "summary": "A five-model comparison of accuracy and training cost for ten-class ocular-image classification.",
+      "url": "paper-ocular-disease-classification.html",
+      "parentIds": [],
+      "position": {
+        "x": -0.514726,
+        "y": 6.98105,
+        "z": -0.217057
+      }
+    },
+    {
+      "id": "pub-4",
+      "kind": "publication",
+      "title": "Building a Sustainable Development Education System for Large Organizations Based on Artificial Intelligence of Things",
+      "year": "2024",
+      "summary": "An AIoT sustainability system demonstrated through an intelligent hydroponic prototype and an operational-question evaluation.",
+      "url": "paper-sustainable-aiot-education.html",
+      "parentIds": [],
+      "position": {
+        "x": 4.881636,
+        "y": -5.016935,
+        "z": 0.103452
+      }
+    },
+    {
+      "id": "pub-5",
+      "kind": "publication",
+      "title": "Deep Learning-Based Ocular Disease Classification: Multi-Model Comparison and Optimization",
+      "year": "2025",
+      "summary": "A conference comparison of deep-learning approaches for ocular disease classification and model optimization.",
+      "url": "paper-ocular-model-optimization.html",
+      "parentIds": [],
+      "position": {
+        "x": -2.871344,
+        "y": 6.383994,
+        "z": -1.14814
+      }
+    },
+    {
+      "id": "pub-6",
+      "kind": "publication",
+      "title": "Weakly Supervised Watermark Removal Using Multi-View Visual Models and Inpainting",
+      "year": "2026",
+      "summary": "A weak-supervision approach to removing visual watermarks while preserving underlying image content.",
+      "url": "paper-weakly-supervised-watermark-removal.html",
+      "parentIds": [],
+      "position": {
+        "x": 1.903975,
+        "y": 6.736088,
+        "z": -0.767794
+      }
+    },
+    {
+      "id": "pub-7",
+      "kind": "publication",
+      "title": "Data Correlation and Machine Learning Applications for Power Usage in the Steel Industry",
+      "year": "2025",
+      "summary": "A study of how correlated industrial data can support machine-learning analysis of electricity use in steel production.",
+      "url": "paper-steel-power-machine-learning.html",
+      "parentIds": [],
+      "position": {
+        "x": -4.881636,
+        "y": 5.016935,
+        "z": -0.378275
+      }
+    },
+    {
+      "id": "pub-8",
+      "kind": "publication",
+      "title": "A Multi-Task Deep Learning Framework for Medical Image Analysis Based on Global and Local Feature Extraction",
+      "year": "2025",
+      "summary": "A medical-image framework that combines global context with local detail for more than one analysis task.",
+      "url": "paper-global-local-medical-imaging.html",
+      "parentIds": [],
+      "position": {
+        "x": -6.30313,
+        "y": 3.044759,
+        "z": -0.929933
+      }
+    },
+    {
+      "id": "pub-9",
+      "kind": "publication",
+      "title": "A Study of Multi-Task Learning Using a VoVNet-OSA Block Enhanced U-Net on the Med++ MNIST Dataset",
+      "year": "2025",
+      "summary": "A multi-task medical-image study using a U-Net augmented with VoVNet one-shot aggregation blocks.",
+      "url": "paper-vovnet-osa-unet.html",
+      "parentIds": [],
+      "position": {
+        "x": -6.964373,
+        "y": 0.70534,
+        "z": -0.255851
+      }
+    },
+    {
+      "id": "aimooc",
+      "kind": "project",
+      "title": "AIMOOC: Multi-Source Course Generation",
+      "year": "2026",
+      "summary": "Plan lessons, quizzes, revisions, and educational video packages from multiple source types.",
+      "url": "projects.html#dialog-aimooc",
+      "parentIds": [],
+      "position": {
+        "x": 10.876482,
+        "y": 1.643819,
+        "z": 0.499286
+      }
+    },
+    {
+      "id": "animal-rag",
+      "kind": "project",
+      "title": "Animal Medicine RAG & Goat GraphRAG",
+      "year": "2024–2025",
+      "summary": "Animal-medicine retrieval, reranking, and tool-using agents, extended to a goat-disease knowledge graph.",
+      "url": "projects.html#dialog-animal-rag",
+      "parentIds": [],
+      "position": {
+        "x": -8.5974,
+        "y": -6.86183,
+        "z": 0.096803
+      }
+    },
+    {
+      "id": "bottle-sorter",
+      "kind": "project",
+      "title": "AI & 3D-Printed Bottle Sorter",
+      "year": "2024",
+      "summary": "Image classification linked to a physical recycling device and collection dashboard.",
+      "url": "projects.html#dialog-bottle-sorter",
+      "parentIds": [],
+      "position": {
+        "x": 1.643819,
+        "y": -10.876482,
+        "z": -0.116224
+      }
+    },
+    {
+      "id": "gps-recycling",
+      "kind": "project",
+      "title": "GPS-Aided Recycling Analysis",
+      "year": "2024",
+      "summary": "Connect edge classification, location data, and carbon-impact visualization.",
+      "url": "projects.html#dialog-gps-recycling",
+      "parentIds": [],
+      "position": {
+        "x": 6.86183,
+        "y": -8.5974,
+        "z": 0.946032
+      }
+    },
+    {
+      "id": "graphrag",
+      "kind": "project",
+      "title": "Verifier-Guided Agentic GraphRAG",
+      "year": "2025–2026",
+      "summary": "An auditable retrieval pipeline that checks evidence sufficiency before generating answers.",
+      "url": "projects.html#dialog-graphrag",
+      "parentIds": [],
+      "position": {
+        "x": 8.5974,
+        "y": 6.86183,
+        "z": 1.059112
+      }
+    },
+    {
+      "id": "hydroponics",
+      "kind": "project",
+      "title": "AIoT Hydroponics & Food-Education System",
+      "year": "2023–2025",
+      "summary": "Connect natural-language interaction with sensors, knowledge graphs, and physical control.",
+      "url": "projects.html#dialog-hydroponics",
+      "parentIds": [],
+      "position": {
+        "x": -4.014652,
+        "y": -10.241219,
+        "z": 0.846143
+      }
+    },
+    {
+      "id": "lgx-audit",
+      "kind": "project",
+      "title": "LGX-Audit: Loss-Guided Label-Flip Auditing",
+      "year": "2026",
+      "summary": "Rank suspicious labels from training-loss dynamics, then measure the effect of clean retraining.",
+      "url": "projects.html#dialog-lgx-audit",
+      "parentIds": [],
+      "position": {
+        "x": 4.014652,
+        "y": 10.241219,
+        "z": -1.175521
+      }
+    },
+    {
+      "id": "microgrid",
+      "kind": "project",
+      "title": "Smart Microgrid AI System",
+      "year": "2026",
+      "summary": "A local language model supports anomaly detection, root-cause analysis, and energy decisions.",
+      "url": "projects.html#dialog-microgrid",
+      "parentIds": [],
+      "position": {
+        "x": -1.643819,
+        "y": 10.876482,
+        "z": 0.989656
+      }
+    },
+    {
+      "id": "smart-nutrition",
+      "kind": "project",
+      "title": "Smart Nutrition Management",
+      "year": "2024",
+      "summary": "Food-object detection feeds a nutrition database and a language-model assistant.",
+      "url": "projects.html#dialog-smart-nutrition",
+      "parentIds": [],
+      "position": {
+        "x": 10.241219,
+        "y": -4.014652,
+        "z": 0.214077
+      }
+    },
+    {
+      "id": "storytelling",
+      "kind": "project",
+      "title": "Scientific Storytelling",
+      "year": "2026",
+      "summary": "Convert scientific papers into inspectable presentation videos.",
+      "url": "projects.html#dialog-storytelling",
+      "parentIds": [],
+      "position": {
+        "x": -6.86183,
+        "y": 8.5974,
+        "z": 1.043093
+      }
+    },
+    {
+      "id": "traffic",
+      "kind": "project",
+      "title": "MHTR-DGWN: Reproducible Traffic Forecasting Baselines",
+      "year": "2026",
+      "summary": "Multi-hypothesis temporal routing addresses delays and spatial-temporal change in traffic graphs.",
+      "url": "projects.html#dialog-traffic",
+      "parentIds": [],
+      "position": {
+        "x": -10.241219,
+        "y": 4.014652,
+        "z": -1.130885
+      }
+    },
+    {
+      "id": "zelpha",
+      "kind": "project",
+      "title": "ZELPHA: Scale-Robust Aerial Classification",
+      "year": "2026",
+      "summary": "Zoom-equivariant prototypes and Lipschitz regularization test robustness to changes in aerial-image scale.",
+      "url": "projects.html#dialog-zelpha",
+      "parentIds": [],
+      "position": {
+        "x": -10.876482,
+        "y": -1.643819,
+        "z": -0.176536
+      }
+    },
+    {
+      "id": "result:pub-1",
+      "kind": "result",
+      "title": "ZELPHA results",
+      "year": "2026",
+      "summary": "All 14 backbones are retained. Across all 14, mean robust accuracy changes by +5.670 percentage points; 9 improve, 4 remain near chance, and RepVGG-B2 declines.",
+      "url": "paper-zelpha.html",
+      "parentIds": [
+        "pub-1"
+      ],
+      "position": {
+        "x": 5.545188,
+        "y": -1.927609,
+        "z": -0.176826
+      }
+    },
+    {
+      "id": "result:pub-3",
+      "kind": "result",
+      "title": "Ocular disease classification results",
+      "year": "2025",
+      "summary": "EfficientNet-B7 has the highest accuracy in this comparison.",
+      "url": "paper-ocular-disease-classification.html",
+      "parentIds": [
+        "pub-3"
+      ],
+      "position": {
+        "x": -1.074045,
+        "y": 8.209733,
+        "z": -0.126662
+      }
+    },
+    {
+      "id": "result:pub-4",
+      "kind": "result",
+      "title": "Sustainable AIoT education results",
+      "year": "2024",
+      "summary": "Technical-operation questions Q2–Q4 have reported p-values below 0.05.",
+      "url": "paper-sustainable-aiot-education.html",
+      "parentIds": [
+        "pub-4"
+      ],
+      "position": {
+        "x": 3.808934,
+        "y": -5.836575,
+        "z": 0.361905
+      }
+    },
+    {
+      "id": "result:pub-9",
+      "kind": "result",
+      "title": "VoVNet-OSA U-Net results",
+      "year": "2025",
+      "summary": "Classification accuracy across all nine sub-datasets listed in the author copy.",
+      "url": "paper-vovnet-osa-unet.html",
+      "parentIds": [
+        "pub-9"
+      ],
+      "position": {
+        "x": -7.818419,
+        "y": -0.340177,
+        "z": -0.64328
+      }
+    },
+    {
+      "id": "code:081d67e77f21",
+      "kind": "code",
+      "title": "LGX-Audit source",
+      "year": "2026",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/abs_detect",
+      "parentIds": [
+        "lgx-audit"
+      ],
+      "position": {
+        "x": 4.028493,
+        "y": 8.89129,
+        "z": -1.356854
+      }
+    },
+    {
+      "id": "code:47ce41070044",
+      "kind": "code",
+      "title": "Smart Microgrid source",
+      "year": "2026",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/Smart-Microgrid-System-Based-on-Multi-Agent-Automated-Anomaly-Attribution-and-Decision-Support",
+      "parentIds": [
+        "microgrid"
+      ],
+      "position": {
+        "x": -2.642156,
+        "y": 11.78523,
+        "z": 1.004351
+      }
+    },
+    {
+      "id": "code:5e7ddfb49f1b",
+      "kind": "code",
+      "title": "Goat Disease GraphRAG source",
+      "year": "2024–2025",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/llmkbnew",
+      "parentIds": [
+        "animal-rag"
+      ],
+      "position": {
+        "x": -9.946963,
+        "y": -6.896176,
+        "z": 0.350344
+      }
+    },
+    {
+      "id": "code:70fcd9939044",
+      "kind": "code",
+      "title": "Scientific Storytelling source",
+      "year": "2026",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/Agentic-Automating-Scientific-Storytelling-into-Presentation-Videos",
+      "parentIds": [
+        "storytelling"
+      ],
+      "position": {
+        "x": -8.17712,
+        "y": 8.293242,
+        "z": 1.362003
+      }
+    },
+    {
+      "id": "code:9aaa0284dd17",
+      "kind": "code",
+      "title": "Verifier-guided GraphRAG source",
+      "year": "2025–2026",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/agenticg_raphrag",
+      "parentIds": [
+        "graphrag"
+      ],
+      "position": {
+        "x": 9.094564,
+        "y": 8.116951,
+        "z": 1.252763
+      }
+    },
+    {
+      "id": "code:9b17f1e67b1e",
+      "kind": "code",
+      "title": "AIMOOC source",
+      "year": "2026",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/AIMOOC",
+      "parentIds": [
+        "aimooc"
+      ],
+      "position": {
+        "x": 9.551214,
+        "y": 1.386594,
+        "z": 0.810028
+      }
+    },
+    {
+      "id": "code:c798f49d3631",
+      "kind": "code",
+      "title": "ZELPHA author repository",
+      "year": "2026",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/Zelpha",
+      "parentIds": [
+        "pub-1",
+        "zelpha"
+      ],
+      "position": {
+        "x": 6.974068,
+        "y": -4.216229,
+        "z": -0.407244
+      }
+    },
+    {
+      "id": "code:f27c23764392",
+      "kind": "code",
+      "title": "Public forecasting baseline source",
+      "year": "2026",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/Delay_aware_traffic_forecasting",
+      "parentIds": [
+        "traffic"
+      ],
+      "position": {
+        "x": -9.959142,
+        "y": 5.334854,
+        "z": -1.404882
+      }
+    },
+    {
+      "id": "code:f9ac44a5d22c",
+      "kind": "code",
+      "title": "Animal Medicine RAG source",
+      "year": "2024–2025",
+      "summary": "Public source repository connected to this research record.",
+      "url": "https://github.com/fader2077/animal_disease_assistant",
+      "parentIds": [
+        "animal-rag"
+      ],
+      "position": {
+        "x": -9.275018,
+        "y": -5.694211,
+        "z": 0.423932
+      }
+    },
+    {
+      "id": "material-1",
+      "kind": "evidence",
+      "title": "NYCU Outstanding Student Award · Fall 2025",
+      "year": "2026",
+      "summary": "Official e-certificate excerpt; student identifiers and validation code are redacted.",
+      "url": "evidence.html#material-1",
+      "parentIds": [],
+      "position": {
+        "x": 11.277086,
+        "y": 9.89077,
+        "z": 0.225345
+      }
+    },
+    {
+      "id": "material-10",
+      "kind": "evidence",
+      "title": "ACM MLPR 2024 Acceptance Notice",
+      "year": "2024",
+      "summary": "Acceptance notice excerpt; sender and recipient details are removed.",
+      "url": "evidence.html#material-10",
+      "parentIds": [],
+      "position": {
+        "x": -12.891493,
+        "y": 7.66873,
+        "z": 1.0793
+      }
+    },
+    {
+      "id": "material-11",
+      "kind": "evidence",
+      "title": "TANET 2024 Oral Presentation Acceptance",
+      "year": "2024",
+      "summary": "Hydroponic farm-management research; private email headers are removed.",
+      "url": "evidence.html#material-11",
+      "parentIds": [],
+      "position": {
+        "x": -14.630306,
+        "y": 3.309705,
+        "z": -0.966825
+      }
+    },
+    {
+      "id": "material-12",
+      "kind": "evidence",
+      "title": "Undergraduate Academic Record Summary",
+      "year": "2021–2025",
+      "summary": "Class rank 3/53 · Department rank 6/101 · GPA 3.85/4.0 · Cumulative average 91.36/100.",
+      "url": "evidence.html#material-12",
+      "parentIds": [],
+      "position": {
+        "x": 7.66873,
+        "y": 12.891493,
+        "z": -1.100619
+      }
+    },
+    {
+      "id": "material-13",
+      "kind": "evidence",
+      "title": "NTTU Book Award · 2022",
+      "year": "2022",
+      "summary": "One of three Book Awards earned during undergraduate study.",
+      "url": "evidence.html#material-13",
+      "parentIds": [],
+      "position": {
+        "x": 14.630306,
+        "y": -3.309705,
+        "z": 0.752162
+      }
+    },
+    {
+      "id": "material-14",
+      "kind": "evidence",
+      "title": "NTTU Book Award · 2023",
+      "year": "2023",
+      "summary": "One of three Book Awards earned during undergraduate study.",
+      "url": "evidence.html#material-14",
+      "parentIds": [],
+      "position": {
+        "x": 12.891493,
+        "y": -7.66873,
+        "z": -0.543949
+      }
+    },
+    {
+      "id": "material-15",
+      "kind": "evidence",
+      "title": "NTTU Book Award · 2024",
+      "year": "2024",
+      "summary": "One of three Book Awards earned during undergraduate study.",
+      "url": "evidence.html#material-15",
+      "parentIds": [],
+      "position": {
+        "x": -14.937003,
+        "y": -1.373296,
+        "z": 0.51825
+      }
+    },
+    {
+      "id": "material-16",
+      "kind": "evidence",
+      "title": "Kaggle ISIC 2024 · Rank 86 of 2,740",
+      "year": "2024",
+      "summary": "Competition leaderboard record; unrelated personal details are excluded.",
+      "url": "evidence.html#material-16",
+      "parentIds": [],
+      "position": {
+        "x": -13.781562,
+        "y": -5.92187,
+        "z": -0.660499
+      }
+    },
+    {
+      "id": "material-17",
+      "kind": "evidence",
+      "title": "TOEIC Listening & Reading · 655",
+      "year": "2021",
+      "summary": "2021 score report; portrait, birth date, registration number, and address are redacted.",
+      "url": "evidence.html#material-17",
+      "parentIds": [],
+      "position": {
+        "x": 14.937003,
+        "y": 1.373296,
+        "z": 0.857425
+      }
+    },
+    {
+      "id": "material-18",
+      "kind": "evidence",
+      "title": "Fortinet Certified Associate in Cybersecurity",
+      "year": "2023–2025",
+      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
+      "url": "evidence.html#material-18",
+      "parentIds": [],
+      "position": {
+        "x": 3.309705,
+        "y": 14.630306,
+        "z": -0.684476
+      }
+    },
+    {
+      "id": "material-19",
+      "kind": "evidence",
+      "title": "Fortinet Certified Fundamentals in Cybersecurity",
+      "year": "2023–2025",
+      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
+      "url": "evidence.html#material-19",
+      "parentIds": [],
+      "position": {
+        "x": -1.373296,
+        "y": 14.937003,
+        "z": -1.007293
+      }
+    },
+    {
+      "id": "material-2",
+      "kind": "evidence",
+      "title": "ITAOI 2025 Honorable Mention Paper Award",
+      "year": "2025",
+      "summary": "Award for research on ocular-disease image classification.",
+      "url": "evidence.html#material-2",
+      "parentIds": [],
+      "position": {
+        "x": -5.92187,
+        "y": 13.781562,
+        "z": -0.813687
+      }
+    },
+    {
+      "id": "material-20",
+      "kind": "evidence",
+      "title": "IET Autumn School · Intelligent Computing and IoT Applications",
+      "year": "2021",
+      "summary": "Six-hour training certificate excerpt; personal student identifiers are excluded.",
+      "url": "evidence.html#material-20",
+      "parentIds": [],
+      "position": {
+        "x": 13.781562,
+        "y": 5.92187,
+        "z": 1.19779
+      }
+    },
+    {
+      "id": "material-3",
+      "kind": "evidence",
+      "title": "IET ICETA 2025 Paper Presentation",
+      "year": "2025",
+      "summary": "Paper 59. Cropped to retain the title and presentation details; signatures are excluded.",
+      "url": "evidence.html#material-3",
+      "parentIds": [],
+      "position": {
+        "x": -9.89077,
+        "y": 11.277086,
+        "z": -0.952385
+      }
+    },
+    {
+      "id": "material-4",
+      "kind": "evidence",
+      "title": "Health App Design Competition",
+      "year": "2024",
+      "summary": "Excellence Award · Best Programming · Best User Interface.",
+      "url": "evidence.html#material-4",
+      "parentIds": [],
+      "position": {
+        "x": -11.277086,
+        "y": -9.89077,
+        "z": 0.418423
+      }
+    },
+    {
+      "id": "material-5",
+      "kind": "evidence",
+      "title": "TWSC2 2024 Poster · GPS-Aided Recycling Analysis",
+      "year": "2024",
+      "summary": "Lightweight GPS-Aided Recycling Analysis System in Edge Computing Based on Green Computing.",
+      "url": "evidence.html#material-5",
+      "parentIds": [],
+      "position": {
+        "x": -7.66873,
+        "y": -12.891493,
+        "z": -0.890869
+      }
+    },
+    {
+      "id": "material-6",
+      "kind": "evidence",
+      "title": "TWSC2 2024 Poster · Smart Nutrition Management",
+      "year": "2024",
+      "summary": "Design and Research of a Smart Nutrition Management System Based on Large Language Models and YOLOv5.",
+      "url": "evidence.html#material-6",
+      "parentIds": [],
+      "position": {
+        "x": -3.309705,
+        "y": -14.630306,
+        "z": -0.847084
+      }
+    },
+    {
+      "id": "material-7",
+      "kind": "evidence",
+      "title": "26th Taiwan AI Forum Presentation",
+      "year": "2024",
+      "summary": "Research presentation at the 26th Taiwan AI Forum.",
+      "url": "evidence.html#material-7",
+      "parentIds": [],
+      "position": {
+        "x": 1.373296,
+        "y": -14.937003,
+        "z": 0.303666
+      }
+    },
+    {
+      "id": "material-8",
+      "kind": "evidence",
+      "title": "ITAOI 2024 · Agricultural Expert System",
+      "year": "2024",
+      "summary": "Oral presentation of “A Knowledge Graph- and PEFT-Based Agricultural Expert System.”",
+      "url": "evidence.html#material-8",
+      "parentIds": [],
+      "position": {
+        "x": 5.92187,
+        "y": -13.781562,
+        "z": -0.461439
+      }
+    },
+    {
+      "id": "material-9",
+      "kind": "evidence",
+      "title": "IET ICETA 2024 Acceptance Notice",
+      "year": "2024",
+      "summary": "Acceptance notice excerpt with the private email header removed.",
+      "url": "evidence.html#material-9",
+      "parentIds": [],
+      "position": {
+        "x": 9.89077,
+        "y": -11.277086,
+        "z": -0.208877
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "publication-project:pub-11:hydroponics",
+      "source": "pub-11",
+      "target": "hydroponics",
+      "kind": "publication-project",
+      "label": "Related publication and project"
+    },
+    {
+      "id": "publication-project:pub-12:hydroponics",
+      "source": "pub-12",
+      "target": "hydroponics",
+      "kind": "publication-project",
+      "label": "Related publication and project"
+    },
+    {
+      "id": "publication-project:pub-13:smart-nutrition",
+      "source": "pub-13",
+      "target": "smart-nutrition",
+      "kind": "publication-project",
+      "label": "Related publication and project"
+    },
+    {
+      "id": "publication-project:pub-14:gps-recycling",
+      "source": "pub-14",
+      "target": "gps-recycling",
+      "kind": "publication-project",
+      "label": "Related publication and project"
+    },
+    {
+      "id": "publication-project:pub-15:bottle-sorter",
+      "source": "pub-15",
+      "target": "bottle-sorter",
+      "kind": "publication-project",
+      "label": "Related publication and project"
+    },
+    {
+      "id": "publication-project:pub-18:traffic",
+      "source": "pub-18",
+      "target": "traffic",
+      "kind": "publication-project",
+      "label": "Related publication and project"
+    },
+    {
+      "id": "publication-project:pub-1:zelpha",
+      "source": "pub-1",
+      "target": "zelpha",
+      "kind": "publication-project",
+      "label": "Related publication and project"
+    },
+    {
+      "id": "record-code:aimooc:code:9b17f1e67b1e",
+      "source": "aimooc",
+      "target": "code:9b17f1e67b1e",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:animal-rag:code:5e7ddfb49f1b",
+      "source": "animal-rag",
+      "target": "code:5e7ddfb49f1b",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:animal-rag:code:f9ac44a5d22c",
+      "source": "animal-rag",
+      "target": "code:f9ac44a5d22c",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:graphrag:code:9aaa0284dd17",
+      "source": "graphrag",
+      "target": "code:9aaa0284dd17",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:lgx-audit:code:081d67e77f21",
+      "source": "lgx-audit",
+      "target": "code:081d67e77f21",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:microgrid:code:47ce41070044",
+      "source": "microgrid",
+      "target": "code:47ce41070044",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:pub-1:code:c798f49d3631",
+      "source": "pub-1",
+      "target": "code:c798f49d3631",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:storytelling:code:70fcd9939044",
+      "source": "storytelling",
+      "target": "code:70fcd9939044",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:traffic:code:f27c23764392",
+      "source": "traffic",
+      "target": "code:f27c23764392",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:zelpha:code:c798f49d3631",
+      "source": "zelpha",
+      "target": "code:c798f49d3631",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-evidence:gps-recycling:material-5",
+      "source": "gps-recycling",
+      "target": "material-5",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:hydroponics:material-11",
+      "source": "hydroponics",
+      "target": "material-11",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:hydroponics:material-8",
+      "source": "hydroponics",
+      "target": "material-8",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:pub-11:material-11",
+      "source": "pub-11",
+      "target": "material-11",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:pub-12:material-8",
+      "source": "pub-12",
+      "target": "material-8",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:pub-13:material-6",
+      "source": "pub-13",
+      "target": "material-6",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:pub-14:material-5",
+      "source": "pub-14",
+      "target": "material-5",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:pub-5:material-2",
+      "source": "pub-5",
+      "target": "material-2",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:pub-6:material-3",
+      "source": "pub-6",
+      "target": "material-3",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:pub-9:material-9",
+      "source": "pub-9",
+      "target": "material-9",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-evidence:smart-nutrition:material-6",
+      "source": "smart-nutrition",
+      "target": "material-6",
+      "kind": "record-evidence",
+      "label": "Related material"
+    },
+    {
+      "id": "record-result:pub-1:result:pub-1",
+      "source": "pub-1",
+      "target": "result:pub-1",
+      "kind": "record-result",
+      "label": "Explorable results"
+    },
+    {
+      "id": "record-result:pub-3:result:pub-3",
+      "source": "pub-3",
+      "target": "result:pub-3",
+      "kind": "record-result",
+      "label": "Explorable results"
+    },
+    {
+      "id": "record-result:pub-4:result:pub-4",
+      "source": "pub-4",
+      "target": "result:pub-4",
+      "kind": "record-result",
+      "label": "Explorable results"
+    },
+    {
+      "id": "record-result:pub-9:result:pub-9",
+      "source": "pub-9",
+      "target": "result:pub-9",
+      "kind": "record-result",
+      "label": "Explorable results"
+    }
+  ]
+}

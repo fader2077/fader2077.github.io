@@ -1,0 +1,32 @@
+{
+  "pub-1": {
+    "text": "Cho, H.-H., Li, S.-H., Li, J.-X., Wu, H.-T. (2026). ZELPHA: A Zoom-Equivariant Lipschitz Prototype Framework for Remote Sensing Aerial Scene Classification. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (J-STARS), Vol. 19, pp. 9409-9424. https://doi.org/10.1109/JSTARS.2026.3669661",
+    "bibtex": "@article{Li2026pub1,\n  title = {ZELPHA: A Zoom-Equivariant Lipschitz Prototype Framework for Remote Sensing Aerial Scene Classification},\n  author = {Cho, H.-H. and Li, S.-H. and Li, J.-X. and Wu, H.-T.},\n  year = {2026},\n  journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (J-STARS)},\n  doi = {10.1109/JSTARS.2026.3669661},\n  url = {https://doi.org/10.1109/JSTARS.2026.3669661},\n  volume = {19},\n  pages = {9409--9424}\n}\n",
+    "download": "assets/citations/pub-1.bib"
+  },
+  "pub-6": {
+    "text": "Huang, Y.-J., Liu, C.-C., Li, S.-H., Li, J.-X. (2026). Weakly Supervised Watermark Removal Using Multi-View Visual Models and Inpainting. IET Conference Proceedings, 2025(53), 95–96. ICETA 2025; published online 1 June 2026. https://doi.org/10.1049/icp.2026.1954",
+    "bibtex": "@inproceedings{Li2026pub6,\n  title = {Weakly Supervised Watermark Removal Using Multi-View Visual Models and Inpainting},\n  author = {Huang, Y.-J. and Liu, C.-C. and Li, S.-H. and Li, J.-X.},\n  year = {2026},\n  booktitle = {IET Conference Proceedings},\n  doi = {10.1049/icp.2026.1954},\n  url = {https://doi.org/10.1049/icp.2026.1954},\n  volume = {2025},\n  number = {53},\n  pages = {95--96},\n  note = {Conference edition 2025; publication year 2026}\n}\n",
+    "download": "assets/citations/pub-6.bib"
+  },
+  "pub-3": {
+    "text": "Jie-Xin Li, Syuan-Hao Li, Po-Sen Tsou (2025). Application of Deep Learning Neural Network Architectures in Ocular Disease Classification Models. Journal of Information and Computing, 3(2), 14-22. Published August 5, 2025. https://doi.org/10.30211/JIC.202503.007",
+    "bibtex": "@article{Li2025pub3,\n  title = {Application of Deep Learning Neural Network Architectures in Ocular Disease Classification Models},\n  author = {Li, Jie-Xin and Li, Syuan-Hao and Tsou, Po-Sen},\n  year = {2025},\n  journal = {Journal of Information and Computing},\n  doi = {10.30211/JIC.202503.007},\n  url = {https://www.itip-submit.com/index.php/JIC/article/view/161},\n  volume = {3},\n  number = {2},\n  pages = {14--22},\n  note = {DOI as printed in the official publisher PDF}\n}\n",
+    "download": "assets/citations/pub-3.bib"
+  },
+  "pub-9": {
+    "text": "Li, S.-H., Li, J.-X., Ting, J.-Y. (2025). A Study of Multi-Task Learning Using a VoVNet-OSA Block Enhanced U-Net on the Med++ MNIST Dataset. IET Conference Proceedings, 2024(22), 94–95. ICETA 2024; Crossref publication date November 2025. https://doi.org/10.1049/icp.2024.4192",
+    "bibtex": "@inproceedings{Li2025pub9,\n  title = {A Study of Multi-Task Learning Using a VoVNet-OSA Block Enhanced U-Net on the Med++ MNIST Dataset},\n  author = {Li, S.-H. and Li, J.-X. and Ting, J.-Y.},\n  year = {2025},\n  booktitle = {IET Conference Proceedings},\n  doi = {10.1049/icp.2024.4192},\n  url = {https://doi.org/10.1049/icp.2024.4192},\n  volume = {2024},\n  number = {22},\n  pages = {94--95},\n  note = {Conference edition 2024; publication year 2025}\n}\n",
+    "download": "assets/citations/pub-9.bib"
+  },
+  "pub-4": {
+    "text": "Wu, H.-T., Li, J.-X., Chen, M.-Y. (2024). Building a Sustainable Development Education System for Large Organizations Based on Artificial Intelligence of Things. Journal of Organizational and End User Computing (JOEUC), 36(1). https://doi.org/10.4018/JOEUC.361716",
+    "bibtex": "@article{Li2024pub4,\n  title = {Building a Sustainable Development Education System for Large Organizations Based on Artificial Intelligence of Things},\n  author = {Wu, H.-T. and Li, J.-X. and Chen, M.-Y.},\n  year = {2024},\n  journal = {Journal of Organizational and End User Computing (JOEUC)},\n  doi = {10.4018/JOEUC.361716},\n  url = {https://doi.org/10.4018/JOEUC.361716},\n  volume = {36},\n  number = {1},\n  pages = {1--19}\n}\n",
+    "download": "assets/citations/pub-4.bib"
+  },
+  "pub-10": {
+    "text": "Li, S.-H., Huang, Y.-J., Li, J.-X., Ting, J.-Y. (2024). A Potential Study on the Application of Data Cartography Techniques to Tree-Based Models: A Methodological Approach. ACM MLPR 2024. https://doi.org/10.1145/3698263.3698266",
+    "bibtex": "@inproceedings{Li2024pub10,\n  title = {A Potential Study on the Application of Data Cartography Techniques to Tree-Based Models: A Methodological Approach},\n  author = {Li, S.-H. and Huang, Y.-J. and Li, J.-X. and Ting, J.-Y.},\n  year = {2024},\n  booktitle = {ACM MLPR 2024},\n  doi = {10.1145/3698263.3698266},\n  url = {https://doi.org/10.1145/3698263.3698266},\n  pages = {15--19}\n}\n",
+    "download": "assets/citations/pub-10.bib"
+  }
+}
