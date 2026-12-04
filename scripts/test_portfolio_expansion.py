@@ -66,8 +66,8 @@ class ExpansionChecks(unittest.TestCase):
 
     def test_full_search_covers_canonical_records_and_valid_routes(self):
         index=json.loads((ROOT/'assets/data/search-index.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(index['records']),50)
-        self.assertEqual(len({r['kind']+':'+r['id'] for r in index['records']}),50)
+        self.assertEqual(len(index['records']),49)
+        self.assertEqual(len({r['kind']+':'+r['id'] for r in index['records']}),49)
         for record in index['records']:
             self.assertTrue((ROOT/record['url'].split('#')[0]).is_file(),record['url'])
         search=(ROOT/'search.html').read_text(encoding='utf-8')

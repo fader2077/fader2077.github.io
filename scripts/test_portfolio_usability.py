@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class UsabilityChecks(unittest.TestCase):
     def test_one_project_source_and_complete_case_studies(self):
         data = json.loads((ROOT/'assets/data/portfolio.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(data['projects']), 12)
+        self.assertEqual(len(data['projects']), 11)
         self.assertEqual(len(data['related_materials']), 20)
         builder = (ROOT/'scripts/build_site.py').read_text(encoding='utf-8')
         self.assertTrue('PROJECT_COPY_EN=' not in builder, 'Project copy must have one canonical source')
@@ -17,7 +17,7 @@ class UsabilityChecks(unittest.TestCase):
             self.assertEqual(set(record['case_study']), {'problem','contribution','method','evidence','limitations'})
             self.assertTrue(all(record['case_study'].values()))
         page = (ROOT/'projects.html').read_text(encoding='utf-8')
-        self.assertEqual(page.count('class="project-case-study"'), 12)
+        self.assertEqual(page.count('class="project-case-study"'), 11)
 
     def test_thumbnails_keep_original_viewer_targets(self):
         variants = json.loads((ROOT/'assets/data/image-variants.json').read_text(encoding='utf-8'))

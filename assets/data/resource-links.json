@@ -233,6 +233,11 @@
           "kind": "code",
           "label": "Scientific Storytelling source",
           "url": "https://github.com/fader2077/Agentic-Automating-Scientific-Storytelling-into-Presentation-Videos"
+        },
+        {
+          "kind": "code",
+          "label": "AIMOOC source",
+          "url": "https://github.com/fader2077/AIMOOC"
         }
       ]
     },
@@ -295,17 +300,6 @@
           "kind": "code",
           "label": "LGX-Audit source",
           "url": "https://github.com/fader2077/abs_detect"
-        }
-      ]
-    },
-    "aimooc": {
-      "publications": [],
-      "materials": [],
-      "links": [
-        {
-          "kind": "code",
-          "label": "AIMOOC source",
-          "url": "https://github.com/fader2077/AIMOOC"
         }
       ]
     },

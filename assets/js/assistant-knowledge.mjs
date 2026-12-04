@@ -46,7 +46,7 @@ export function findResearchAnswer(data, question) {
   if (/publication|paper/.test(q)) return { kind: 'index', title: 'Publications and manuscripts', href: 'publications.html', source: 'Current publication records.',
     text: 'There are ' + data.publications.length + ' research records. Published work, accepted articles, conference contributions, and manuscripts under review have separate status labels. Ask about ZELPHA, ocular disease, hydroponics, or traffic forecasting to see a specific research note.' };
   if (preferProject) return { kind: 'index', title: 'Research and engineering projects', href: 'projects.html', source: 'Current illustrated project catalog.',
-    text: 'Explore ' + data.projects.length + ' projects, including verifier-guided GraphRAG, Animal Medicine RAG, Scientific Storytelling, AIMOOC, hydroponics, microgrid analysis, and edge recycling. Ask for a project by name to see its implementation and evidence.' };
+    text: 'Explore ' + data.projects.length + ' projects, including verifier-guided GraphRAG, Animal Medicine RAG, Scientific Storytelling & AIMOOC, hydroponics, microgrid analysis, and edge recycling. Ask for a project by name to see its implementation and evidence.' };
   return { kind: 'fallback', title: 'Explore a documented topic', href: 'projects.html', source: '',
     text: 'I could not match that question to a documented topic. Try ZELPHA, Animal RAG, MHTR-DGWN, hydroponics, nutrition, education, or awards. My answers come from the research records on this site.' };
 }

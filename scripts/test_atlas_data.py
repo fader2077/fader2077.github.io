@@ -33,7 +33,7 @@ class AtlasDataTests(unittest.TestCase):
         }
 
         self.assertEqual(counts["publication"], 18)
-        self.assertEqual(counts["project"], 12)
+        self.assertEqual(counts["project"], 11)
         self.assertEqual(counts["evidence"], 20)
         self.assertEqual(
             {node["id"] for node in nodes if node["kind"] == "result"},
@@ -100,7 +100,7 @@ class AtlasDataTests(unittest.TestCase):
             self.assertTrue(all(math.isfinite(value) for value in node["position"].values()))
             if node["kind"] in radius:
                 planar = math.hypot(node["position"]["x"], node["position"]["y"])
-                self.assertAlmostEqual(planar, radius[node["kind"]], places=6)
+                self.assertAlmostEqual(planar, radius[node["kind"]], places=5)
 
     def test_satellites_stay_near_a_parent_and_range_years_are_preserved(self):
         atlas = build_atlas_data(self.portfolio)

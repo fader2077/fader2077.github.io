@@ -3,7 +3,7 @@
   "updated": "2026-10-23",
   "counts": {
     "publication": 18,
-    "project": 12,
+    "project": 11,
     "result": 4,
     "code": 9,
     "evidence": 20
@@ -21,7 +21,19 @@
         "x": 6.30313,
         "y": -3.044759,
         "z": -0.519194
-      }
+      },
+      "resources": [
+        {
+          "kind": "paper",
+          "label": "Published article and open full text",
+          "url": "https://ieeexplore.ieee.org/document/11419757/"
+        },
+        {
+          "kind": "data",
+          "label": "Pinned experiment CSV",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/results/final_results.csv"
+        }
+      ]
     },
     {
       "id": "pub-10",
@@ -35,7 +47,14 @@
         "x": -6.785611,
         "y": -1.719153,
         "z": -1.022881
-      }
+      },
+      "resources": [
+        {
+          "kind": "paper",
+          "label": "ACM published DOI record",
+          "url": "https://doi.org/10.1145/3698263.3698266"
+        }
+      ]
     },
     {
       "id": "pub-11",
@@ -77,7 +96,14 @@
         "x": -1.903975,
         "y": -6.736088,
         "z": 1.128829
-      }
+      },
+      "resources": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/smart-nutrition-poster.webp"
+        }
+      ]
     },
     {
       "id": "pub-14",
@@ -91,7 +117,14 @@
         "x": 0.514726,
         "y": -6.98105,
         "z": 0.662454
-      }
+      },
+      "resources": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/gps-recycling-poster.webp"
+        }
+      ]
     },
     {
       "id": "pub-15",
@@ -105,7 +138,14 @@
         "x": 2.871344,
         "y": -6.383994,
         "z": -0.296936
-      }
+      },
+      "resources": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/bottle-sorter-poster.webp"
+        }
+      ]
     },
     {
       "id": "pub-16",
@@ -175,7 +215,19 @@
         "x": -0.514726,
         "y": 6.98105,
         "z": -0.217057
-      }
+      },
+      "resources": [
+        {
+          "kind": "paper",
+          "label": "JIC publisher record",
+          "url": "https://www.itip-submit.com/index.php/JIC/article/view/161"
+        },
+        {
+          "kind": "paper",
+          "label": "Official full-text PDF",
+          "url": "https://www.itiptw.com/JIC/JIC-161-DOI-007.pdf"
+        }
+      ]
     },
     {
       "id": "pub-4",
@@ -189,7 +241,14 @@
         "x": 4.881636,
         "y": -5.016935,
         "z": 0.103452
-      }
+      },
+      "resources": [
+        {
+          "kind": "paper",
+          "label": "Published DOI record",
+          "url": "https://doi.org/10.4018/JOEUC.361716"
+        }
+      ]
     },
     {
       "id": "pub-5",
@@ -217,7 +276,14 @@
         "x": 1.903975,
         "y": 6.736088,
         "z": -0.767794
-      }
+      },
+      "resources": [
+        {
+          "kind": "paper",
+          "label": "Official proceedings abstract",
+          "url": "https://ieeexplore.ieee.org/document/11550015"
+        }
+      ]
     },
     {
       "id": "pub-7",
@@ -231,7 +297,14 @@
         "x": -4.881636,
         "y": 5.016935,
         "z": -0.378275
-      }
+      },
+      "resources": [
+        {
+          "kind": "paper",
+          "label": "Official conference program · paper 89",
+          "url": "https://ncwia.org.tw/resource/datas/NCWIA2025_%E5%A4%A7%E6%9C%83%E8%AD%B0%E7%A8%8B_V5.pdf"
+        }
+      ]
     },
     {
       "id": "pub-8",
@@ -259,21 +332,14 @@
         "x": -6.964373,
         "y": 0.70534,
         "z": -0.255851
-      }
-    },
-    {
-      "id": "aimooc",
-      "kind": "project",
-      "title": "AIMOOC: Multi-Source Course Generation",
-      "year": "2026",
-      "summary": "Plan lessons, quizzes, revisions, and educational video packages from multiple source types.",
-      "url": "projects.html#dialog-aimooc",
-      "parentIds": [],
-      "position": {
-        "x": 10.876482,
-        "y": 1.643819,
-        "z": 0.499286
-      }
+      },
+      "resources": [
+        {
+          "kind": "paper",
+          "label": "Official proceedings abstract",
+          "url": "https://ieeexplore.ieee.org/document/10853025"
+        }
+      ]
     },
     {
       "id": "animal-rag",
@@ -284,8 +350,8 @@
       "url": "projects.html#dialog-animal-rag",
       "parentIds": [],
       "position": {
-        "x": -8.5974,
-        "y": -6.86183,
+        "x": -9.97279,
+        "y": -4.641492,
         "z": 0.096803
       }
     },
@@ -298,10 +364,17 @@
       "url": "projects.html#dialog-bottle-sorter",
       "parentIds": [],
       "position": {
-        "x": 1.643819,
-        "y": -10.876482,
+        "x": 0.079203,
+        "y": -10.999715,
         "z": -0.116224
-      }
+      },
+      "resources": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/bottle-sorter-poster.webp"
+        }
+      ]
     },
     {
       "id": "gps-recycling",
@@ -312,10 +385,17 @@
       "url": "projects.html#dialog-gps-recycling",
       "parentIds": [],
       "position": {
-        "x": 6.86183,
-        "y": -8.5974,
+        "x": 6.013525,
+        "y": -9.210729,
         "z": 0.946032
-      }
+      },
+      "resources": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/gps-recycling-poster.webp"
+        }
+      ]
     },
     {
       "id": "graphrag",
@@ -326,8 +406,8 @@
       "url": "projects.html#dialog-graphrag",
       "parentIds": [],
       "position": {
-        "x": 8.5974,
-        "y": 6.86183,
+        "x": 10.876482,
+        "y": 1.643819,
         "z": 1.059112
       }
     },
@@ -340,8 +420,8 @@
       "url": "projects.html#dialog-hydroponics",
       "parentIds": [],
       "position": {
-        "x": -4.014652,
-        "y": -10.241219,
+        "x": -5.880265,
+        "y": -9.296369,
         "z": 0.846143
       }
     },
@@ -354,8 +434,8 @@
       "url": "projects.html#dialog-lgx-audit",
       "parentIds": [],
       "position": {
-        "x": 4.014652,
-        "y": 10.241219,
+        "x": 8.261163,
+        "y": 7.263139,
         "z": -1.175521
       }
     },
@@ -368,8 +448,8 @@
       "url": "projects.html#dialog-microgrid",
       "parentIds": [],
       "position": {
-        "x": -1.643819,
-        "y": 10.876482,
+        "x": 3.022983,
+        "y": 10.576463,
         "z": 0.989656
       }
     },
@@ -382,22 +462,29 @@
       "url": "projects.html#dialog-smart-nutrition",
       "parentIds": [],
       "position": {
-        "x": 10.241219,
-        "y": -4.014652,
+        "x": 10.038595,
+        "y": -4.497401,
         "z": 0.214077
-      }
+      },
+      "resources": [
+        {
+          "kind": "poster",
+          "label": "Full author poster",
+          "url": "assets/img/smart-nutrition-poster.webp"
+        }
+      ]
     },
     {
       "id": "storytelling",
       "kind": "project",
-      "title": "Scientific Storytelling",
+      "title": "Scientific Storytelling & AIMOOC",
       "year": "2026",
-      "summary": "Convert scientific papers into inspectable presentation videos.",
+      "summary": "Turn scientific papers and multi-source material into inspectable presentation videos and courses.",
       "url": "projects.html#dialog-storytelling",
       "parentIds": [],
       "position": {
-        "x": -6.86183,
-        "y": 8.5974,
+        "x": -3.174973,
+        "y": 10.531835,
         "z": 1.043093
       }
     },
@@ -410,8 +497,8 @@
       "url": "projects.html#dialog-traffic",
       "parentIds": [],
       "position": {
-        "x": -10.241219,
-        "y": 4.014652,
+        "x": -8.364897,
+        "y": 7.143424,
         "z": -1.130885
       }
     },
@@ -424,10 +511,17 @@
       "url": "projects.html#dialog-zelpha",
       "parentIds": [],
       "position": {
-        "x": -10.876482,
-        "y": -1.643819,
+        "x": -10.899025,
+        "y": 1.487026,
         "z": -0.176536
-      }
+      },
+      "resources": [
+        {
+          "kind": "data",
+          "label": "Pinned experiment CSV",
+          "url": "https://github.com/fader2077/Zelpha/blob/2fc13525808d9097bd01b9f3644ad642a1fd14dd/docs/results/final_results.csv"
+        }
+      ]
     },
     {
       "id": "result:pub-1",
@@ -504,8 +598,8 @@
         "lgx-audit"
       ],
       "position": {
-        "x": 4.028493,
-        "y": 8.89129,
+        "x": 8.275004,
+        "y": 5.91321,
         "z": -1.356854
       }
     },
@@ -520,8 +614,8 @@
         "microgrid"
       ],
       "position": {
-        "x": -2.642156,
-        "y": 11.78523,
+        "x": 2.024646,
+        "y": 11.485211,
         "z": 1.004351
       }
     },
@@ -536,8 +630,8 @@
         "animal-rag"
       ],
       "position": {
-        "x": -9.946963,
-        "y": -6.896176,
+        "x": -11.322353,
+        "y": -4.675838,
         "z": 0.350344
       }
     },
@@ -552,8 +646,8 @@
         "storytelling"
       ],
       "position": {
-        "x": -8.17712,
-        "y": 8.293242,
+        "x": -4.490263,
+        "y": 10.227677,
         "z": 1.362003
       }
     },
@@ -568,8 +662,8 @@
         "graphrag"
       ],
       "position": {
-        "x": 9.094564,
-        "y": 8.116951,
+        "x": 11.373646,
+        "y": 2.89894,
         "z": 1.252763
       }
     },
@@ -581,12 +675,12 @@
       "summary": "Public source repository connected to this research record.",
       "url": "https://github.com/fader2077/AIMOOC",
       "parentIds": [
-        "aimooc"
+        "storytelling"
       ],
       "position": {
-        "x": 9.551214,
-        "y": 1.386594,
-        "z": 0.810028
+        "x": -4.500241,
+        "y": 10.27461,
+        "z": 1.353835
       }
     },
     {
@@ -617,8 +711,8 @@
         "traffic"
       ],
       "position": {
-        "x": -9.959142,
-        "y": 5.334854,
+        "x": -8.08282,
+        "y": 8.463626,
         "z": -1.404882
       }
     },
@@ -633,8 +727,8 @@
         "animal-rag"
       ],
       "position": {
-        "x": -9.275018,
-        "y": -5.694211,
+        "x": -10.650408,
+        "y": -3.473873,
         "z": 0.423932
       }
     },
@@ -970,13 +1064,6 @@
       "label": "Related publication and project"
     },
     {
-      "id": "record-code:aimooc:code:9b17f1e67b1e",
-      "source": "aimooc",
-      "target": "code:9b17f1e67b1e",
-      "kind": "record-code",
-      "label": "Source repository"
-    },
-    {
       "id": "record-code:animal-rag:code:5e7ddfb49f1b",
       "source": "animal-rag",
       "target": "code:5e7ddfb49f1b",
@@ -1022,6 +1109,13 @@
       "id": "record-code:storytelling:code:70fcd9939044",
       "source": "storytelling",
       "target": "code:70fcd9939044",
+      "kind": "record-code",
+      "label": "Source repository"
+    },
+    {
+      "id": "record-code:storytelling:code:9b17f1e67b1e",
+      "source": "storytelling",
+      "target": "code:9b17f1e67b1e",
       "kind": "record-code",
       "label": "Source repository"
     },

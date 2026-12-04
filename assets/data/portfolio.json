@@ -674,20 +674,12 @@
     },
     {
       "title": "NYCU × Telecom Technology Center (TTC)",
-      "date": "2026–Present",
-      "subtitle": "Project Manager / AI Research Contributor · Industry–Academia Research Project",
+      "date": "2025–Present",
+      "subtitle": "Industry–Academia Research Projects",
       "bullets": [
-        "Project: Real-Time Red Supply Chain Compliance Detection Using Large Language Model Fine-Tuning and Knowledge Distillation Techniques (publicly listed on the NYCU AINT Lab project page).",
-        "Research focus: trustworthy AI, LLM fine-tuning, knowledge distillation, and supply chain compliance detection. Technical details and unpublished results remain confidential under NDA."
-      ],
-      "description": ""
-    },
-    {
-      "title": "Confidential Industry-Academia Research Project",
-      "date": "2025",
-      "subtitle": "AI System Security Assessment Contributor",
-      "bullets": [
-        "Contributed to AI/AIoT security-assessment documentation, threat modeling, and trustworthy-AI evaluation using NIST AI RMF, STRIDE, and MITRE ATLAS under NDA constraints."
+        "AI Research Assistant & Project Manager (2026–Present) · Real-Time Red Supply Chain Compliance Detection Using Large Language Model Fine-Tuning and Knowledge Distillation Techniques: coordinated project planning, task allocation, progress tracking and technical documentation; contributed to LLM fine-tuning, knowledge distillation, model compression and edge-oriented development.",
+        "AI System Security Assessment Research Assistant (2025) · Security Assessment Guidelines for AI-Enabled IoT Applications: supported AI/AIoT risk assessment, threat modeling and evaluation documentation using NIST AI RMF, STRIDE and MITRE ATLAS.",
+        "Both project titles are publicly listed on the NYCU AINT Lab project page; technical details and unpublished results remain confidential under NDA."
       ],
       "description": ""
     },
@@ -781,22 +773,13 @@
       "description": ""
     },
     {
-      "title": "Agentic Scientific Storytelling / Scientific Paper-to-Video Multi-Agent System",
+      "title": "Agentic Scientific Storytelling & AIMOOC · Paper-to-Video and Course Generation",
       "date": "2026",
       "subtitle": "",
       "bullets": [
         "Built an end-to-end PDF-to-video pipeline with OCR, local LLM planning, slide generation, visual grounding, script/speech, subtitles, cursor routing, TTS, and FFmpeg MP4 composition.",
-        "Implemented an inspectable LangGraph handoff graph with parallel agents, tool traces, repair cycles, artifact verification, and local/cloud model options."
-      ],
-      "description": ""
-    },
-    {
-      "title": "AIMOOC · Multi-Source Multi-Agent Course & Educational Video Generation",
-      "date": "2026",
-      "subtitle": "",
-      "bullets": [
-        "Extended the scientific-storytelling stack to multi-source course generation: source roles, course/module/lesson planning, quizzes, feedback mapping, versioned revisions, avatar modes, manifests, and final video packaging.",
-        "Implemented React/Tailwind UI, SQLite project state, and selectable LangGraph/Hermes/OpenClaw adapter traces."
+        "Implemented an inspectable LangGraph handoff graph with parallel agents, tool traces, repair cycles, artifact verification, and local/cloud model options.",
+        "Extended the stack (AIMOOC) to multi-source course generation: course/module/lesson planning, quizzes, feedback mapping, versioned revisions, avatar modes, and video packaging, with a React/Tailwind UI and SQLite project state."
       ],
       "description": ""
     },
@@ -1133,24 +1116,26 @@
       "tags": [
         "LangGraph",
         "React",
-        "FFmpeg"
+        "FFmpeg",
+        "SQLite"
       ],
       "repo": "Agentic-Automating-Scientific-Storytelling-into-Presentation-Videos",
       "extra_repo": "AIMOOC",
       "detail_image": "aimooc-real-ui.png",
-      "title": "Scientific Storytelling",
-      "subtitle": "Convert scientific papers into inspectable presentation videos.",
+      "title": "Scientific Storytelling & AIMOOC",
+      "subtitle": "Turn scientific papers and multi-source material into inspectable presentation videos and courses.",
       "alt": "Scientific Storytelling Control Room running locally.",
       "image_note": "Locally running repository: Control Room interface",
       "bullets": [
         "Ran the FastAPI Control Room. Its interface covers PDF and archive upload, Ollama settings, agent workflows, slide styles, and artifact controls.",
-        "The pipeline covers PDF-to-video stages: OCR, local LLM planning, slide generation, visual grounding, script and speech, subtitles, cursor routing, TTS, and FFmpeg composition. The repository exposes LangGraph handoffs, traces, repair loops, and artifact checks. Final video generation depends on local model and GPU services."
+        "The pipeline covers PDF-to-video stages: OCR, local LLM planning, slide generation, visual grounding, script and speech, subtitles, cursor routing, TTS, and FFmpeg composition, with LangGraph handoffs, traces, repair loops, and artifact checks.",
+        "AIMOOC extends the same stack to multi-source course generation: source roles, course/module/lesson planning, quizzes, feedback mapping, versioned revisions, avatar modes, manifests, and video packaging, using a React/Tailwind interface, SQLite project state, and selectable LangGraph, Hermes, and OpenClaw adapter traces. Final renders depend on local model, media, and GPU services."
       ],
       "case_study": {
         "problem": "Turning a research paper into a presentation video involves multiple stages that must remain inspectable and correctable.",
-        "contribution": "Built the PDF-to-video pipeline and inspectable LangGraph handoffs, with tool traces, repair cycles and artifact verification.",
-        "method": "OCR, local LLM planning, visual grounding, slides, script/speech, subtitles, cursor routing, TTS and FFmpeg video composition.",
-        "evidence": "The FastAPI Control Room was opened locally; the repository exposes workflow, artifact and trace controls.",
+        "contribution": "Built the PDF-to-video pipeline and inspectable LangGraph handoffs, then extended it to multi-source course generation (AIMOOC) with a React/Tailwind interface, SQLite project state and selectable adapter traces.",
+        "method": "OCR, local LLM planning, visual grounding, slides, script/speech, subtitles, cursor routing, TTS and FFmpeg composition; for courses, source roles, course/module/lesson planning, quizzes, feedback mapping, revisions and video packaging.",
+        "evidence": "The FastAPI Control Room and the AIMOOC course-generation interface were opened locally; both repositories expose workflow, artifact and trace controls.",
         "limitations": "A complete video render requires configured model, media and GPU services. A working control interface alone is not an end-to-end render benchmark."
       }
     },
@@ -1322,35 +1307,6 @@
         "method": "Probe ResNet18 loss dynamics on label-flipped CIFAR-10, rank top-k suspicious samples, then evaluate retraining and model sensitivity.",
         "evidence": "Repository results report AUROC 0.9902 (about 0.987 across seeds); removing suspicious samples adds about 0.0006 in the recorded setting.",
         "limitations": "A strong audit score is not evidence of strong recovery. LIME is used for case review; the manuscript is not recorded as accepted."
-      }
-    },
-    {
-      "id": "aimooc",
-      "category": "agents",
-      "category_label": "Learning Agents",
-      "year": "2026",
-      "role": "Full-stack AI system implementation",
-      "image": "aimooc-real-ui.png",
-      "tags": [
-        "React",
-        "SQLite",
-        "Multi-agent"
-      ],
-      "repo": "AIMOOC",
-      "title": "AIMOOC: Multi-Source Course Generation",
-      "subtitle": "Plan lessons, quizzes, revisions, and educational video packages from multiple source types.",
-      "alt": "AIMOOC locally running course-generation interface.",
-      "image_note": "Public repository interface opened locally",
-      "bullets": [
-        "The system covers source roles and course/module/lesson planning, quiz creation, feedback mapping, versioned revisions, avatar modes, manifests, and video packaging.",
-        "The implementation combines a React/Tailwind interface, SQLite project state, and selectable LangGraph, Hermes, and OpenClaw adapter traces. A complete video render requires the configured model and media services."
-      ],
-      "case_study": {
-        "problem": "Multi-source teaching material needs coherent lesson plans, quizzes, revisions and traceable final media.",
-        "contribution": "Extended the scientific-storytelling stack to course generation; implemented the React/Tailwind interface, SQLite project state and selectable adapter traces.",
-        "method": "Assign source roles, plan course/module/lesson structure, generate quizzes, map feedback, track revisions and package video artifacts.",
-        "evidence": "Locally opened course-generation interface and repository workflow, manifest and trace implementations.",
-        "limitations": "A complete media render requires the configured model and media services; interface screenshots do not measure educational effectiveness."
       }
     },
     {
@@ -1685,7 +1641,7 @@
     {
       "image": "aimooc-real-ui.png",
       "alt": "AIMOOC course-generation interface running locally.",
-      "title": "AIMOOC",
+      "title": "Scientific Storytelling & AIMOOC",
       "caption": "Multi-source course generation"
     },
     {

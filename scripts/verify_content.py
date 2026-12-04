@@ -162,7 +162,7 @@ class ContentChecks(unittest.TestCase):
             self.assertEqual(years, sorted(years, reverse=True), name)
         page = (ROOT / 'projects.html').read_text(encoding='utf-8')
         archive = re.findall(r'<details data-project-year="([^"]+)"', page)
-        self.assertEqual(len(archive), 19)
+        self.assertEqual(len(archive), 18)
         self.assertEqual(list(map(latest, archive)), sorted(map(latest, archive), reverse=True))
 
     def test_journal_metrics_have_sources_and_scope(self):
