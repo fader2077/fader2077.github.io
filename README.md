@@ -50,6 +50,7 @@ With the preview server above running, regenerate in another terminal:
 ```powershell
 python scripts/prepare_atlas_assets.py --check
 python scripts/build_thumbnails.py
+python scripts/build_i18n.py
 python scripts/build_site.py
 node scripts/render_share_cards.mjs
 ```

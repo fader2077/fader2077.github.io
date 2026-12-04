@@ -1894,3 +1894,10 @@ body.no-motion .click-effects-layer{display:none}
 .pub-metric-note{margin:10px 0 24px;color:var(--muted);font-size:11px;line-height:1.7}
 @media(max-width:580px){.pub-metrics{gap:6px}.pub-metric-date{flex-basis:100%}}
 @media print{.pub-metric{padding:2px 5px;font-size:8pt}.pub-metric-date{font-size:7pt}}
+/* Light theme contrast fixes (WCAG AA 4.5:1 on --bg) */
+:root[data-theme="light"]{--subtle:#5f6b80}
+:root[data-theme="light"] .focus-intro{color:var(--muted)}
+:root[data-theme="light"] .status-published{color:#3730a3;background:#6366f114;border-color:#6366f155}
+:root[data-theme="light"] .status-accepted{color:#334155;border-color:#94a3b8}
+:root[data-theme="light"] .status-review{color:#475569}
+:root[data-theme="light"] .filter-btn.selected{color:#fff}
