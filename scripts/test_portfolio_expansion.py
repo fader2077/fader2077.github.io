@@ -53,7 +53,7 @@ class ExpansionChecks(unittest.TestCase):
             self.assertIn(data['updated'].replace('-','.'),text)
         cv=(ROOT/'cv.html').read_text(encoding='utf-8')
         self.assertIn('Updated '+data['updated'],cv)
-        self.assertEqual([m['id'] for m in data['related_materials']],[f'material-{i}' for i in range(1,21)])
+        self.assertEqual([m['id'] for m in data['related_materials']],[f'material-{i}' for i in range(1,21) if i not in (17,18,19)])
 
     def test_home_has_compact_outcomes_and_section_navigation(self):
         text=(ROOT/'index.html').read_text(encoding='utf-8')
@@ -66,8 +66,8 @@ class ExpansionChecks(unittest.TestCase):
 
     def test_full_search_covers_canonical_records_and_valid_routes(self):
         index=json.loads((ROOT/'assets/data/search-index.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(index['records']),49)
-        self.assertEqual(len({r['kind']+':'+r['id'] for r in index['records']}),49)
+        self.assertEqual(len(index['records']),45)
+        self.assertEqual(len({r['kind']+':'+r['id'] for r in index['records']}),45)
         for record in index['records']:
             self.assertTrue((ROOT/record['url'].split('#')[0]).is_file(),record['url'])
         search=(ROOT/'search.html').read_text(encoding='utf-8')

@@ -209,15 +209,6 @@
       "year": "2026"
     },
     {
-      "id": "lgx-audit",
-      "kind": "project",
-      "title": "LGX-Audit: Loss-Guided Label-Flip Auditing",
-      "summary": "Rank suspicious labels from training-loss dynamics, then measure the effect of clean retraining.",
-      "text": "Trustworthy ML Research implementation · ICETA-oriented submission Audits randomly flipped CIFAR-10 labels with ResNet18 temporal-loss probing and clean-and-retrain evaluation. The repository reports AUROC 0.9902 (about 0.987 across seeds). Removing suspicious samples adds about 0.0006, so the audit score is not presented as model recovery. LIME supports case review only. The manuscript remains a submission and is not listed as accepted. Label-flipped training data can be hard to identify, and successful detection does not automatically recover model quality. Built temporal-loss probing, suspicious-sample ranking, clean-and-retrain evaluation and LIME-assisted case review, with per-seed and protocol analysis. Probe ResNet18 loss dynamics on label-flipped CIFAR-10, rank top-k suspicious samples, then evaluate retraining and model sensitivity. Repository results report AUROC 0.9902 (about 0.987 across seeds); removing suspicious samples adds about 0.0006 in the recorded setting. A strong audit score is not evidence of strong recovery. LIME is used for case review; the manuscript is not recorded as accepted.",
-      "url": "projects.html#dialog-lgx-audit",
-      "year": "2026"
-    },
-    {
       "id": "hydroponics",
       "kind": "project",
       "title": "AIoT Hydroponics & Food-Education System",
@@ -405,33 +396,6 @@
       "text": "Competition result",
       "url": "evidence.html#material-16",
       "year": "2024"
-    },
-    {
-      "id": "material-17",
-      "kind": "material",
-      "title": "TOEIC Listening & Reading · 655",
-      "summary": "2021 score report; portrait, birth date, registration number, and address are redacted.",
-      "text": "Language score",
-      "url": "evidence.html#material-17",
-      "year": "2021"
-    },
-    {
-      "id": "material-18",
-      "kind": "material",
-      "title": "Fortinet Certified Associate in Cybersecurity",
-      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
-      "text": "Certification",
-      "url": "evidence.html#material-18",
-      "year": "2023–2025"
-    },
-    {
-      "id": "material-19",
-      "kind": "material",
-      "title": "Fortinet Certified Fundamentals in Cybersecurity",
-      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
-      "text": "Certification",
-      "url": "evidence.html#material-19",
-      "year": "2023–2025"
     },
     {
       "id": "material-20",

@@ -770,7 +770,8 @@
         "Built Neo4j vector/full-text/graph retrieval, strict-grounding, evidence-selection, trace/audit tooling, and reproducible evaluation; benchmarked LLM-only, RAG, GraphRAG, IRCoT, and agentic variants.",
         "Performed systematic failure analysis instead of reporting only aggregate scores, isolating retrieval, filtering, reranking, grounding, and generation bottlenecks."
       ],
-      "description": ""
+      "description": "",
+      "category": "LLM & Agentic AI"
     },
     {
       "title": "Agentic Scientific Storytelling & AIMOOC · Paper-to-Video and Course Generation",
@@ -781,7 +782,8 @@
         "Implemented an inspectable LangGraph handoff graph with parallel agents, tool traces, repair cycles, artifact verification, and local/cloud model options.",
         "Extended the stack (AIMOOC) to multi-source course generation: course/module/lesson planning, quizzes, feedback mapping, versioned revisions, avatar modes, and video packaging, with a React/Tailwind UI and SQLite project state."
       ],
-      "description": ""
+      "description": "",
+      "category": "LLM & Agentic AI"
     },
     {
       "title": "Smart Microgrid AI System · Enterprise Prototype",
@@ -791,7 +793,8 @@
         "Built a FastAPI + Chainlit + LangChain + local Llama 3.1 system over 72,960 records and 61 features for anomaly detection, root-cause analysis, and decision support.",
         "Implemented 8+ REST APIs, Swagger/OpenAPI, async I/O, caching, WebSocket interaction, testing, and privacy-first local inference."
       ],
-      "description": ""
+      "description": "",
+      "category": "LLM & Agentic AI"
     },
     {
       "title": "MHTR-DGWN · Multi-Hypothesis Temporal Routing with Delay-Aware Graph WaveNet",
@@ -801,17 +804,8 @@
         "Developed a PEMS08 spatio-temporal forecasting pipeline over 170 sensors with 12-step input / 12-step forecast and chronological 60/20/20 splitting.",
         "Three-seed result in the research record: 60-min MAE 16.69±0.06 → 14.49±0.03; Peak MAE 21.96 → 18.19; F1 0.702 → 0.741. First/corresponding-author IET-ICETA 2026 poster submission."
       ],
-      "description": ""
-    },
-    {
-      "title": "LGX-Audit · Loss-Guided Explainable Data Auditing for Label-Flipping Poisoning",
-      "date": "2026",
-      "subtitle": "",
-      "bullets": [
-        "Built an ICETA-oriented CIFAR-10 label-flip auditing pipeline with ResNet18 temporal-loss probing, suspicious-sample ranking, clean-and-retrain evaluation, and ConvNeXt-Tiny sensitivity checks.",
-        "Added LIME-assisted case review, per-epoch/per-ratio/per-seed analysis, top-k sensitivity, protocol checks, and paper-ready tables/figures."
-      ],
-      "description": ""
+      "description": "",
+      "category": "Deep Learning & Computer Vision"
     },
     {
       "title": "Ultra-FGVC / SHIT · Fine-Grained Visual Classification & Reproducible Training Framework",
@@ -821,17 +815,19 @@
         "Explored a Swin-V2 + Bi-LSTM dual-stream micro-texture architecture with cross-attention and metric-learning losses for SoyGene/SoyAgeing ultra-fine-grained classification.",
         "Built a modular PyTorch/timm framework with deterministic seeds, automatic model preprocessing, FLOPs/MACs/memory reporting, best-checkpoint tracking, classification reports, hard-example mining, and resume support."
       ],
-      "description": ""
+      "description": "",
+      "category": "Deep Learning & Computer Vision"
     },
     {
       "title": "DueHeadNet · High-Efficiency Dual-Head CNN Architecture",
       "date": "2025",
-      "subtitle": "",
+      "subtitle": "NYCU course project · Group 5",
       "bullets": [
         "Designed a dual-head SE-ResNet architecture with feature-diversity regularization; achieved 77.83% CIFAR-10 accuracy vs. 77.88% for SE-ResNet152 while using about 33% fewer parameters.",
         "Validated the architecture across CIFAR-10, Caltech-101, and Flowers-102."
       ],
-      "description": ""
+      "description": "",
+      "category": "Deep Learning & Computer Vision"
     },
     {
       "title": "SpatialInsight · Open-Source 3D Spatial Reasoning System",
@@ -840,7 +836,8 @@
       "bullets": [
         "Combined COLMAP/NerfStudio, 3D Gaussian Splatting/LERF, CLIP semantic fields, and local LLaVA/Ollama for 3D spatial reasoning with a FastAPI + React/Three.js interface."
       ],
-      "description": ""
+      "description": "",
+      "category": "Deep Learning & Computer Vision"
     },
     {
       "title": "AIoT Hydroponic Agricultural Management & Agri-Food Education System",
@@ -850,7 +847,8 @@
         "Integrated weather API, sensors/actuators, MQTT, Raspberry Pi, Svelte HMI, Cassandra, LangChain agents, and GraphRAG/LLM services for monitoring and natural-language control.",
         "Research outputs contributed to ITAOI 2024 and TANET 2024 papers."
       ],
-      "description": ""
+      "description": "",
+      "category": "AIoT & Edge AI"
     },
     {
       "title": "Edge AI Fruit Recognition on Xilinx KV260",
@@ -859,7 +857,8 @@
       "bullets": [
         "Trained and INT8-quantized a YOLO fruit-recognition model and deployed real-time inference through Xilinx Vitis AI / KV260 under embedded-resource constraints."
       ],
-      "description": ""
+      "description": "",
+      "category": "AIoT & Edge AI"
     },
     {
       "title": "EcoGrid Audit Predict · Green-Energy Optimization & Power Audit",
@@ -868,7 +867,8 @@
       "bullets": [
         "Designed ETL/forecasting modules using XGBoost, LightGBM, Prophet, and Transformer models; integrated MILP-based time-of-use optimization and an LLM analyst layer for automated energy-audit reporting."
       ],
-      "description": ""
+      "description": "",
+      "category": "Software & Data Systems"
     },
     {
       "title": "AI Job Radar · AI/Software Career Opportunity Tracking System",
@@ -877,7 +877,8 @@
       "bullets": [
         "Built a FastAPI + SQLModel + SQLite + React application for AI/software job, campus-recruiting, pre-hire, and application-status tracking."
       ],
-      "description": ""
+      "description": "",
+      "category": "Software & Data Systems"
     },
     {
       "title": "Cryptocurrency Trading Platform · Full-Stack Database Project",
@@ -886,7 +887,8 @@
       "bullets": [
         "Built a Dockerized Vue.js + FastAPI + MongoDB/Firebase platform with authentication, order placement/matching, trade analytics, exchange settings, and webhook integration."
       ],
-      "description": ""
+      "description": "",
+      "category": "Software & Data Systems"
     },
     {
       "title": "AI & 3D-Printed Bottle/Can Sorting System",
@@ -896,7 +898,8 @@
         "Combined ResNet18 classification, a 3D-printed sorting device, Raspberry Pi/IoT integration, SQLite records, and a Streamlit collection dashboard.",
         "The prototype, architecture, and analytics are documented in the 2024 research poster."
       ],
-      "description": ""
+      "description": "",
+      "category": "AIoT & Edge AI"
     },
     {
       "title": "GPS-Aided Recycling Analysis System",
@@ -905,7 +908,8 @@
       "bullets": [
         "Combined Raspberry Pi edge classification, GPS location, Socket messaging, SQLite storage, and Streamlit maps and recycling/carbon-estimate charts."
       ],
-      "description": ""
+      "description": "",
+      "category": "AIoT & Edge AI"
     },
     {
       "title": "Smart Nutrition Management System",
@@ -914,14 +918,16 @@
       "bullets": [
         "Developed a YOLOv5 food-recognition workflow with SQLite nutrition records, Streamlit visualization, and a Llama 2/LangChain question-answering assistant."
       ],
-      "description": ""
+      "description": "",
+      "category": "Deep Learning & Computer Vision"
     },
     {
       "title": "Additional Engineering / Course Projects",
       "date": "2022–2026",
       "subtitle": "",
       "bullets": [],
-      "description": "BELKA big-data drug-discovery analysis (PySpark/Hadoop); intelligent drone research on Xilinx KV260/PetaLinux; AIoT mask detection with TensorFlow Lite + IFTTT/LINE; OpenCV DNN object recognition; MLP breast-cancer classification; RSA implementation. Also completed RNN/Transformer coursework and other reproducible deep-learning experiments maintained in GitHub repositories."
+      "description": "BELKA big-data drug-discovery analysis (PySpark/Hadoop); intelligent drone research on Xilinx KV260/PetaLinux; AIoT mask detection with TensorFlow Lite + IFTTT/LINE; OpenCV DNN object recognition; MLP breast-cancer classification; RSA implementation. Also completed RNN/Transformer coursework and other reproducible deep-learning experiments maintained in GitHub repositories.",
+      "category": "Software & Data Systems"
     },
     {
       "title": "Animal Medicine RAG / Goat Disease GraphRAG",
@@ -932,7 +938,8 @@
         "Goat disease GraphRAG: Neo4j graph/vector retrieval with Ollama and Nomic embeddings; repository includes indexing and retrieval ablations.",
         "Frontend was opened locally for review; this preview did not start the API, vector database, Ollama, or speech services."
       ],
-      "description": ""
+      "description": "",
+      "category": "LLM & Agentic AI"
     }
   ],
   "awards": [
@@ -1036,7 +1043,7 @@
     },
     {
       "name": "Languages",
-      "items": "Mandarin Chinese (Native), English (TOEIC 655)"
+      "items": "Mandarin Chinese (Native), English"
     }
   ],
   "projects": [
@@ -1273,36 +1280,6 @@
         "method": "256-token chunks with 32-token overlap, Nomic embeddings, FAISS, reranking, FastAPI and tool-using agents; Neo4j graph/vector retrieval for goat diseases.",
         "evidence": "Public source code, indexing/retrieval ablations and a locally opened frontend.",
         "limitations": "The local preview did not run Ollama, the vector database, API or voice services. This prototype is not a validated veterinary decision service."
-      }
-    },
-    {
-      "id": "lgx-audit",
-      "category": "learning",
-      "category_label": "Trustworthy ML",
-      "year": "2026",
-      "role": "Research implementation · ICETA-oriented submission",
-      "image": "evidence/lgx-audit-results.png",
-      "tags": [
-        "CIFAR-10",
-        "ResNet18",
-        "LIME"
-      ],
-      "repo": "abs_detect",
-      "title": "LGX-Audit: Loss-Guided Label-Flip Auditing",
-      "subtitle": "Rank suspicious labels from training-loss dynamics, then measure the effect of clean retraining.",
-      "alt": "LGX-Audit results figure from the public repository.",
-      "image_note": "Public repository: label-flip audit results",
-      "bullets": [
-        "Audits randomly flipped CIFAR-10 labels with ResNet18 temporal-loss probing and clean-and-retrain evaluation.",
-        "The repository reports AUROC 0.9902 (about 0.987 across seeds). Removing suspicious samples adds about 0.0006, so the audit score is not presented as model recovery.",
-        "LIME supports case review only. The manuscript remains a submission and is not listed as accepted."
-      ],
-      "case_study": {
-        "problem": "Label-flipped training data can be hard to identify, and successful detection does not automatically recover model quality.",
-        "contribution": "Built temporal-loss probing, suspicious-sample ranking, clean-and-retrain evaluation and LIME-assisted case review, with per-seed and protocol analysis.",
-        "method": "Probe ResNet18 loss dynamics on label-flipped CIFAR-10, rank top-k suspicious samples, then evaluate retraining and model sensitivity.",
-        "evidence": "Repository results report AUROC 0.9902 (about 0.987 across seeds); removing suspicious samples adds about 0.0006 in the recorded setting.",
-        "limitations": "A strong audit score is not evidence of strong recovery. LIME is used for case review; the manuscript is not recorded as accepted."
       }
     },
     {
@@ -1561,36 +1538,6 @@
       "description": "Competition leaderboard record; unrelated personal details are excluded.",
       "alt": "Kaggle ISIC 2024 leaderboard excerpt showing rank 86.",
       "id": "material-16"
-    },
-    {
-      "category": "credentials",
-      "year": "2021",
-      "image": "evidence/toeic-2021-redacted.png",
-      "category_label": "Language score",
-      "title": "TOEIC Listening & Reading · 655",
-      "description": "2021 score report; portrait, birth date, registration number, and address are redacted.",
-      "alt": "Redacted TOEIC Listening and Reading score report showing 655.",
-      "id": "material-17"
-    },
-    {
-      "category": "credentials",
-      "year": "2023–2025",
-      "image": "evidence/fortinet-associate-expired-redacted.png",
-      "category_label": "Certification",
-      "title": "Fortinet Certified Associate in Cybersecurity",
-      "description": "Expired on 2025-11-04; validation code and QR code are redacted.",
-      "alt": "Fortinet Certified Associate in Cybersecurity certificate excerpt marked expired.",
-      "id": "material-18"
-    },
-    {
-      "category": "credentials",
-      "year": "2023–2025",
-      "image": "evidence/fortinet-fundamentals-expired-redacted.png",
-      "category_label": "Certification",
-      "title": "Fortinet Certified Fundamentals in Cybersecurity",
-      "description": "Expired on 2025-11-04; validation code and QR code are redacted.",
-      "alt": "Fortinet Certified Fundamentals in Cybersecurity certificate excerpt marked expired.",
-      "id": "material-19"
     },
     {
       "category": "events",

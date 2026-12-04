@@ -33,8 +33,8 @@ class AtlasDataTests(unittest.TestCase):
         }
 
         self.assertEqual(counts["publication"], 18)
-        self.assertEqual(counts["project"], 11)
-        self.assertEqual(counts["evidence"], 20)
+        self.assertEqual(counts["project"], 10)
+        self.assertEqual(counts["evidence"], 17)
         self.assertEqual(
             {node["id"] for node in nodes if node["kind"] == "result"},
             {"result:pub-1", "result:pub-3", "result:pub-4", "result:pub-9"},

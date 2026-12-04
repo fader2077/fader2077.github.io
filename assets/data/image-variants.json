@@ -181,46 +181,6 @@
       }
     ]
   },
-  "evidence/fortinet-associate-expired-redacted.png": {
-    "sha256": "286098078fe2e6265ee2a70310e0376a5e58925201c529044a006b97ee7cd3ee",
-    "width": 1206,
-    "height": 863,
-    "original_bytes": 109953,
-    "variants": [
-      {
-        "path": "thumbs/fortinet-associate-expired-redacted-286098078f-480.webp",
-        "width": 480,
-        "height": 343,
-        "bytes": 14440
-      },
-      {
-        "path": "thumbs/fortinet-associate-expired-redacted-286098078f-960.webp",
-        "width": 960,
-        "height": 687,
-        "bytes": 36952
-      }
-    ]
-  },
-  "evidence/fortinet-fundamentals-expired-redacted.png": {
-    "sha256": "f33f5890b4219e0c68b63a7a77af66c6ddfd6c4a321704f492ad5629c9e25d46",
-    "width": 1221,
-    "height": 865,
-    "original_bytes": 108801,
-    "variants": [
-      {
-        "path": "thumbs/fortinet-fundamentals-expired-redacted-f33f5890b4-480.webp",
-        "width": 480,
-        "height": 340,
-        "bytes": 14762
-      },
-      {
-        "path": "thumbs/fortinet-fundamentals-expired-redacted-f33f5890b4-960.webp",
-        "width": 960,
-        "height": 680,
-        "bytes": 36774
-      }
-    ]
-  },
   "evidence/iet-autumn-school.png": {
     "sha256": "7273f8d95f14a00bef2f3fd9783331d89c59269c550852deb31763702d432f76",
     "width": 667,
@@ -341,26 +301,6 @@
       }
     ]
   },
-  "evidence/lgx-audit-results.png": {
-    "sha256": "3b3f69b1a9527180833d808d4bb826b6004e5d5653e0017dc958a0b943084d50",
-    "width": 897,
-    "height": 1209,
-    "original_bytes": 69239,
-    "variants": [
-      {
-        "path": "thumbs/lgx-audit-results-3b3f69b1a9-480.webp",
-        "width": 480,
-        "height": 647,
-        "bytes": 14118
-      },
-      {
-        "path": "thumbs/lgx-audit-results-3b3f69b1a9-960.webp",
-        "width": 897,
-        "height": 1209,
-        "bytes": 27334
-      }
-    ]
-  },
   "evidence/mlpr-acceptance-2024.png": {
     "sha256": "7a4eb407e7266fd903b8186e7f9d69e80cecda73ccb7646bdc0e2696cd320d7c",
     "width": 1728,
@@ -438,26 +378,6 @@
         "width": 882,
         "height": 578,
         "bytes": 34014
-      }
-    ]
-  },
-  "evidence/toeic-2021-redacted.png": {
-    "sha256": "657e0e12ede6e14effbf01bf28790448dec3d9cf1c8570ae9a72bdb926ad8164",
-    "width": 783,
-    "height": 350,
-    "original_bytes": 182538,
-    "variants": [
-      {
-        "path": "thumbs/toeic-2021-redacted-657e0e12ed-480.webp",
-        "width": 480,
-        "height": 215,
-        "bytes": 10464
-      },
-      {
-        "path": "thumbs/toeic-2021-redacted-657e0e12ed-960.webp",
-        "width": 783,
-        "height": 350,
-        "bytes": 20690
       }
     ]
   },

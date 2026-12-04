@@ -292,17 +292,6 @@
         }
       ]
     },
-    "lgx-audit": {
-      "publications": [],
-      "materials": [],
-      "links": [
-        {
-          "kind": "code",
-          "label": "LGX-Audit source",
-          "url": "https://github.com/fader2077/abs_detect"
-        }
-      ]
-    },
     "bottle-sorter": {
       "publications": [
         "pub-15"

@@ -29,8 +29,8 @@ class PaperDetailsTests(unittest.TestCase):
         self.assertEqual(set(self.resources['publications']), set(self.pubs))
         self.assertEqual(set(self.resources['projects']), set(self.projects))
         self.assertEqual(len(self.pubs), 18)
-        self.assertEqual(len(self.projects), 11)
-        self.assertEqual(len(self.materials), 20)
+        self.assertEqual(len(self.projects), 10)
+        self.assertEqual(len(self.materials), 17)
 
     def test_attribution_and_summary_labels(self):
         for pid, detail in self.details['papers'].items():

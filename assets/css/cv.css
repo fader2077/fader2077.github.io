@@ -503,3 +503,11 @@
         padding-right: 1rem;
     }
 }
+
+.cv-group-title {
+    margin: 1.75rem 0 0.75rem;
+    font: 600 0.78rem/1.4 var(--mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+}

@@ -3,10 +3,10 @@
   "updated": "2026-10-23",
   "counts": {
     "publication": 18,
-    "project": 11,
+    "project": 10,
     "result": 4,
-    "code": 9,
-    "evidence": 20
+    "code": 8,
+    "evidence": 17
   },
   "nodes": [
     {
@@ -350,8 +350,8 @@
       "url": "projects.html#dialog-animal-rag",
       "parentIds": [],
       "position": {
-        "x": -9.97279,
-        "y": -4.641492,
+        "x": -10.876482,
+        "y": -1.643819,
         "z": 0.096803
       }
     },
@@ -364,8 +364,8 @@
       "url": "projects.html#dialog-bottle-sorter",
       "parentIds": [],
       "position": {
-        "x": 0.079203,
-        "y": -10.999715,
+        "x": -1.797653,
+        "y": -10.852117,
         "z": -0.116224
       },
       "resources": [
@@ -385,8 +385,8 @@
       "url": "projects.html#dialog-gps-recycling",
       "parentIds": [],
       "position": {
-        "x": 6.013525,
-        "y": -9.210729,
+        "x": 4.924383,
+        "y": -9.836181,
         "z": 0.946032
       },
       "resources": [
@@ -420,23 +420,9 @@
       "url": "projects.html#dialog-hydroponics",
       "parentIds": [],
       "position": {
-        "x": -5.880265,
-        "y": -9.296369,
+        "x": -7.833046,
+        "y": -7.722914,
         "z": 0.846143
-      }
-    },
-    {
-      "id": "lgx-audit",
-      "kind": "project",
-      "title": "LGX-Audit: Loss-Guided Label-Flip Auditing",
-      "year": "2026",
-      "summary": "Rank suspicious labels from training-loss dynamics, then measure the effect of clean retraining.",
-      "url": "projects.html#dialog-lgx-audit",
-      "parentIds": [],
-      "position": {
-        "x": 8.261163,
-        "y": 7.263139,
-        "z": -1.175521
       }
     },
     {
@@ -448,8 +434,8 @@
       "url": "projects.html#dialog-microgrid",
       "parentIds": [],
       "position": {
-        "x": 3.022983,
-        "y": 10.576463,
+        "x": 7.833046,
+        "y": 7.722914,
         "z": 0.989656
       }
     },
@@ -462,8 +448,8 @@
       "url": "projects.html#dialog-smart-nutrition",
       "parentIds": [],
       "position": {
-        "x": 10.038595,
-        "y": -4.497401,
+        "x": 9.765471,
+        "y": -5.063158,
         "z": 0.214077
       },
       "resources": [
@@ -483,8 +469,8 @@
       "url": "projects.html#dialog-storytelling",
       "parentIds": [],
       "position": {
-        "x": -3.174973,
-        "y": 10.531835,
+        "x": 1.797653,
+        "y": 10.852117,
         "z": 1.043093
       }
     },
@@ -497,8 +483,8 @@
       "url": "projects.html#dialog-traffic",
       "parentIds": [],
       "position": {
-        "x": -8.364897,
-        "y": 7.143424,
+        "x": -4.924383,
+        "y": 9.836181,
         "z": -1.130885
       }
     },
@@ -511,8 +497,8 @@
       "url": "projects.html#dialog-zelpha",
       "parentIds": [],
       "position": {
-        "x": -10.899025,
-        "y": 1.487026,
+        "x": -9.765471,
+        "y": 5.063158,
         "z": -0.176536
       },
       "resources": [
@@ -588,22 +574,6 @@
       }
     },
     {
-      "id": "code:081d67e77f21",
-      "kind": "code",
-      "title": "LGX-Audit source",
-      "year": "2026",
-      "summary": "Public source repository connected to this research record.",
-      "url": "https://github.com/fader2077/abs_detect",
-      "parentIds": [
-        "lgx-audit"
-      ],
-      "position": {
-        "x": 8.275004,
-        "y": 5.91321,
-        "z": -1.356854
-      }
-    },
-    {
       "id": "code:47ce41070044",
       "kind": "code",
       "title": "Smart Microgrid source",
@@ -614,8 +584,8 @@
         "microgrid"
       ],
       "position": {
-        "x": 2.024646,
-        "y": 11.485211,
+        "x": 6.834709,
+        "y": 8.631662,
         "z": 1.004351
       }
     },
@@ -630,8 +600,8 @@
         "animal-rag"
       ],
       "position": {
-        "x": -11.322353,
-        "y": -4.675838,
+        "x": -12.226045,
+        "y": -1.678165,
         "z": 0.350344
       }
     },
@@ -646,8 +616,8 @@
         "storytelling"
       ],
       "position": {
-        "x": -4.490263,
-        "y": 10.227677,
+        "x": 0.482363,
+        "y": 10.547959,
         "z": 1.362003
       }
     },
@@ -678,8 +648,8 @@
         "storytelling"
       ],
       "position": {
-        "x": -4.500241,
-        "y": 10.27461,
+        "x": 0.472385,
+        "y": 10.594892,
         "z": 1.353835
       }
     },
@@ -711,8 +681,8 @@
         "traffic"
       ],
       "position": {
-        "x": -8.08282,
-        "y": 8.463626,
+        "x": -4.642306,
+        "y": 11.156383,
         "z": -1.404882
       }
     },
@@ -727,8 +697,8 @@
         "animal-rag"
       ],
       "position": {
-        "x": -10.650408,
-        "y": -3.473873,
+        "x": -11.5541,
+        "y": -0.4762,
         "z": 0.423932
       }
     },
@@ -755,8 +725,8 @@
       "url": "evidence.html#material-10",
       "parentIds": [],
       "position": {
-        "x": -12.891493,
-        "y": 7.66873,
+        "x": -8.80806,
+        "y": 12.141585,
         "z": 1.0793
       }
     },
@@ -769,8 +739,8 @@
       "url": "evidence.html#material-11",
       "parentIds": [],
       "position": {
-        "x": -14.630306,
-        "y": 3.309705,
+        "x": -12.599317,
+        "y": 8.139853,
         "z": -0.966825
       }
     },
@@ -783,8 +753,8 @@
       "url": "evidence.html#material-12",
       "parentIds": [],
       "position": {
-        "x": 7.66873,
-        "y": 12.891493,
+        "x": 6.942611,
+        "y": 13.296622,
         "z": -1.100619
       }
     },
@@ -797,8 +767,8 @@
       "url": "evidence.html#material-13",
       "parentIds": [],
       "position": {
-        "x": 14.630306,
-        "y": -3.309705,
+        "x": 14.997236,
+        "y": -0.287956,
         "z": 0.752162
       }
     },
@@ -811,8 +781,8 @@
       "url": "evidence.html#material-14",
       "parentIds": [],
       "position": {
-        "x": 12.891493,
-        "y": -7.66873,
+        "x": 13.880484,
+        "y": -5.686138,
         "z": -0.543949
       }
     },
@@ -825,8 +795,8 @@
       "url": "evidence.html#material-15",
       "parentIds": [],
       "position": {
-        "x": -14.937003,
-        "y": -1.373296,
+        "x": -14.688967,
+        "y": 3.038788,
         "z": 0.51825
       }
     },
@@ -839,51 +809,9 @@
       "url": "evidence.html#material-16",
       "parentIds": [],
       "position": {
-        "x": -13.781562,
-        "y": -5.92187,
+        "x": -14.794791,
+        "y": -2.472681,
         "z": -0.660499
-      }
-    },
-    {
-      "id": "material-17",
-      "kind": "evidence",
-      "title": "TOEIC Listening & Reading · 655",
-      "year": "2021",
-      "summary": "2021 score report; portrait, birth date, registration number, and address are redacted.",
-      "url": "evidence.html#material-17",
-      "parentIds": [],
-      "position": {
-        "x": 14.937003,
-        "y": 1.373296,
-        "z": 0.857425
-      }
-    },
-    {
-      "id": "material-18",
-      "kind": "evidence",
-      "title": "Fortinet Certified Associate in Cybersecurity",
-      "year": "2023–2025",
-      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
-      "url": "evidence.html#material-18",
-      "parentIds": [],
-      "position": {
-        "x": 3.309705,
-        "y": 14.630306,
-        "z": -0.684476
-      }
-    },
-    {
-      "id": "material-19",
-      "kind": "evidence",
-      "title": "Fortinet Certified Fundamentals in Cybersecurity",
-      "year": "2023–2025",
-      "summary": "Expired on 2025-11-04; validation code and QR code are redacted.",
-      "url": "evidence.html#material-19",
-      "parentIds": [],
-      "position": {
-        "x": -1.373296,
-        "y": 14.937003,
-        "z": -1.007293
       }
     },
     {
@@ -895,8 +823,8 @@
       "url": "evidence.html#material-2",
       "parentIds": [],
       "position": {
-        "x": -5.92187,
-        "y": 13.781562,
+        "x": 1.670498,
+        "y": 14.906691,
         "z": -0.813687
       }
     },
@@ -909,8 +837,8 @@
       "url": "evidence.html#material-20",
       "parentIds": [],
       "position": {
-        "x": 13.781562,
-        "y": 5.92187,
+        "x": 14.088528,
+        "y": 5.149115,
         "z": 1.19779
       }
     },
@@ -923,8 +851,8 @@
       "url": "evidence.html#material-3",
       "parentIds": [],
       "position": {
-        "x": -9.89077,
-        "y": 11.277086,
+        "x": -3.827225,
+        "y": 14.503529,
         "z": -0.952385
       }
     },
@@ -937,8 +865,8 @@
       "url": "evidence.html#material-4",
       "parentIds": [],
       "position": {
-        "x": -11.277086,
-        "y": -9.89077,
+        "x": -12.902496,
+        "y": -7.650202,
         "z": 0.418423
       }
     },
@@ -951,8 +879,8 @@
       "url": "evidence.html#material-5",
       "parentIds": [],
       "position": {
-        "x": -7.66873,
-        "y": -12.891493,
+        "x": -9.267648,
+        "y": -11.79452,
         "z": -0.890869
       }
     },
@@ -965,8 +893,8 @@
       "url": "evidence.html#material-6",
       "parentIds": [],
       "position": {
-        "x": -3.309705,
-        "y": -14.630306,
+        "x": -4.381152,
+        "y": -14.345923,
         "z": -0.847084
       }
     },
@@ -979,8 +907,8 @@
       "url": "evidence.html#material-7",
       "parentIds": [],
       "position": {
-        "x": 1.373296,
-        "y": -14.937003,
+        "x": 1.097042,
+        "y": -14.959829,
         "z": 0.303666
       }
     },
@@ -993,8 +921,8 @@
       "url": "evidence.html#material-8",
       "parentIds": [],
       "position": {
-        "x": 5.92187,
-        "y": -13.781562,
+        "x": 6.427075,
+        "y": -13.553328,
         "z": -0.461439
       }
     },
@@ -1007,8 +935,8 @@
       "url": "evidence.html#material-9",
       "parentIds": [],
       "position": {
-        "x": 9.89077,
-        "y": -11.277086,
+        "x": 10.889096,
+        "y": -10.316375,
         "z": -0.208877
       }
     }
@@ -1081,13 +1009,6 @@
       "id": "record-code:graphrag:code:9aaa0284dd17",
       "source": "graphrag",
       "target": "code:9aaa0284dd17",
-      "kind": "record-code",
-      "label": "Source repository"
-    },
-    {
-      "id": "record-code:lgx-audit:code:081d67e77f21",
-      "source": "lgx-audit",
-      "target": "code:081d67e77f21",
       "kind": "record-code",
       "label": "Source repository"
     },

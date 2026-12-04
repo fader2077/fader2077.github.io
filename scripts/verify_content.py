@@ -104,7 +104,7 @@ class ContentChecks(unittest.TestCase):
     def test_related_materials_use_viewer_before_download(self):
         materials = (ROOT / 'evidence.html').read_text(encoding='utf-8')
         cards = re.findall(r'<a class="evidence-card"[^>]+>', materials)
-        self.assertEqual(len(cards), 19)
+        self.assertEqual(len(cards), 16)
         self.assertTrue(all('data-evidence-open' in card for card in cards))
         self.assertTrue(all(' download' not in card for card in cards))
         self.assertIn('data-evidence-dialog', materials)
@@ -162,7 +162,7 @@ class ContentChecks(unittest.TestCase):
             self.assertEqual(years, sorted(years, reverse=True), name)
         page = (ROOT / 'projects.html').read_text(encoding='utf-8')
         archive = re.findall(r'<details data-project-year="([^"]+)"', page)
-        self.assertEqual(len(archive), 18)
+        self.assertEqual(len(archive), 17)
         self.assertEqual(list(map(latest, archive)), sorted(map(latest, archive), reverse=True))
 
     def test_journal_metrics_have_sources_and_scope(self):
