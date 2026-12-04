@@ -673,12 +673,12 @@
       "description": ""
     },
     {
-      "title": "NYCU – TTC Industry-Academia AI Project",
+      "title": "NYCU × Telecom Technology Center (TTC)",
       "date": "2026–Present",
-      "subtitle": "Project Manager / AI Research Contributor",
+      "subtitle": "Project Manager / AI Research Contributor · Industry–Academia Research Project",
       "bullets": [
-        "Coordinate experiment planning, model/data workstreams, progress consolidation, documentation, and technical follow-up for a confidential industry-academia AI project.",
-        "Develop noisy-OCR text/origin classification using SFT, soft-label knowledge distillation, teacher-student models, confidence-gated human review, model compression, and edge-oriented inference while protecting partner data and internal settings."
+        "Project: Real-Time Red Supply Chain Compliance Detection Using Large Language Model Fine-Tuning and Knowledge Distillation Techniques (publicly listed on the NYCU AINT Lab project page).",
+        "Research focus: trustworthy AI, LLM fine-tuning, knowledge distillation, and supply chain compliance detection. Technical details and unpublished results remain confidential under NDA."
       ],
       "description": ""
     },
