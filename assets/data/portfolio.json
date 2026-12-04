@@ -821,7 +821,7 @@
     {
       "title": "DueHeadNet · High-Efficiency Dual-Head CNN Architecture",
       "date": "2025",
-      "subtitle": "NYCU course project · Group 5",
+      "subtitle": "",
       "bullets": [
         "Designed a dual-head SE-ResNet architecture with feature-diversity regularization; achieved 77.83% CIFAR-10 accuracy vs. 77.88% for SE-ResNet152 while using about 33% fewer parameters.",
         "Validated the architecture across CIFAR-10, Caltech-101, and Flowers-102."
