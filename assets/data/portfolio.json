@@ -1012,35 +1012,31 @@
   "skills": [
     {
       "name": "Programming",
-      "items": "Python, C/C++, SQL, HTML/CSS, JavaScript"
+      "items": "Python, C/C++, SQL"
     },
     {
-      "name": "AI / ML",
-      "items": "PyTorch, TensorFlow/Keras, scikit-learn, computer vision, deep learning, reinforcement learning, XAI/LIME, model evaluation and ablation"
+      "name": "Domain Expertise",
+      "items": "Trustworthy AI, Computer Vision, AIoT System Integration"
     },
     {
-      "name": "LLM / Agentic AI",
-      "items": "RAG, GraphRAG, LangChain, LangGraph, PEFT/LoRA, SFT, knowledge distillation, knowledge graphs, Ollama, local LLM/VLM workflows"
+      "name": "AI & Big Data",
+      "items": "PyTorch, TensorFlow, Keras, scikit-learn, Hadoop, PySpark, Data Pipeline Design"
     },
     {
-      "name": "Backend / Web",
-      "items": "FastAPI, Flask, REST API, Vue.js, React, Chainlit, Streamlit, Swagger/OpenAPI, WebSocket, Webhook"
+      "name": "LLM & Retrieval",
+      "items": "RAG, GraphRAG, Agentic Workflows, PEFT/LoRA, SFT, Knowledge Distillation, Knowledge Graphs, LangChain, LangGraph, Ollama"
     },
     {
-      "name": "Data / Infra",
-      "items": "Neo4j, MongoDB, Firebase, SQLite, Cassandra, Hadoop/PySpark, Pandas, Docker, Git, Linux"
+      "name": "DevOps & Systems",
+      "items": "Docker, Linux, Git, Containerization"
     },
     {
-      "name": "Edge / IoT / Media",
-      "items": "Xilinx Vitis AI/KV260, Raspberry Pi, MQTT, Arduino, IoT sensors, model quantization, MinerU/Chandra OCR, python-pptx/Beamer, TTS, FFmpeg/MoviePy"
-    },
-    {
-      "name": "Trustworthy AI / Security",
-      "items": "NIST AI RMF, STRIDE, MITRE ATLAS, AI/AIoT security assessment, poisoned-data analysis"
+      "name": "Hardware & Edge AI",
+      "items": "Xilinx Vitis AI, MQTT, Raspberry Pi, IoT Sensors, Model Quantization"
     },
     {
       "name": "Languages",
-      "items": "Mandarin Chinese (native), English (TOEIC 655), Japanese (beginner)"
+      "items": "Mandarin Chinese (Native), English (TOEIC 655)"
     }
   ],
   "projects": [
